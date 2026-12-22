@@ -1,0 +1,16 @@
+interface,route,target,source
+from scipy import odr,module import,scipy.odr,scipy/odr/__init__.py#L1
+from scipy.linalg import interpolative,module import,scipy.linalg.interpolative,scipy/linalg/interpolative.py#L1
+from scipy.optimize import cython_optimize,module import,scipy.optimize.cython_optimize,scipy/optimize/cython_optimize/__init__.py#L1
+from scipy.optimize import elementwise,module import,scipy.optimize.elementwise,scipy/optimize/elementwise.py#L1
+from scipy.special import cython_special,module import,scipy.special.cython_special,scipy/special/cython_special.pyx#L1
+from scipy.stats import _result_classes,module import,scipy.stats._result_classes,scipy/stats/_result_classes.py#L1
+from scipy.stats import sampling,module import,scipy.stats.sampling,scipy/stats/sampling.py#L1
+python -m scipy.datasets._download_all [path],module script,main,scipy/datasets/_download_all.py#L64
+scipy.test(coverage=...),test runner,coverage,scipy/__init__.py#L92
+scipy.test(doctests=...),test runner,doctests,scipy/__init__.py#L92
+scipy.test(extra_argv=...),test runner,extra_argv,scipy/__init__.py#L92
+scipy.test(label=...),test runner,label,scipy/__init__.py#L92
+scipy.test(parallel=...),test runner,parallel,scipy/__init__.py#L92
+scipy.test(tests=...),test runner,tests,scipy/__init__.py#L92
+scipy.test(verbose=...),test runner,verbose,scipy/__init__.py#L92

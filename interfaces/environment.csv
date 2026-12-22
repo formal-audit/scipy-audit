@@ -1,0 +1,18 @@
+variable,area,purpose,source,scope
+OMP_NUM_THREADS,Test configuration,Thread limits in test workers,scipy/conftest.py#L146,exposed
+PYTEST_XDIST_WORKER_COUNT,Test configuration,Test worker concurrency,scipy/conftest.py#L141,exposed
+PYTEST_XDIST_WORKER_COUNT,Test configuration,Test worker concurrency,scipy/sparse/tests/test_sparsetools.py#L111,exposed
+SCIPY_ARRAY_API,Array backends,Array API dispatch and backend selection,scipy/_lib/_array_api_override.py#L27,documented
+SCIPY_AVAILABLE_MEM,Test configuration,Memory threshold for large tests,scipy/_lib/_testutils.py#L227,exposed
+SCIPY_AVAILABLE_MEM,Test configuration,Memory threshold for large tests,scipy/_lib/_testutils.py#L229,exposed
+SCIPY_DEFAULT_DTYPE,Test configuration,Default tensor dtype in backend tests,scipy/conftest.py#L212,documented
+SCIPY_DEFAULT_DTYPE,Test configuration,Default tensor dtype in backend tests,scipy/signal/tests/test_filter_design.py#L40,documented
+SCIPY_DEVICE,Array backends,Device for backend-dependent operations and tests,scipy/_lib/_array_api_override.py#L29,documented
+SCIPY_HYPOTHESIS_PROFILE,Test configuration,Property-based test profile,scipy/conftest.py#L571,documented
+SCIPY_XFAIL,Test configuration,Expected-failure selection for distribution fit tests,scipy/stats/tests/test_fit.py#L112,exposed
+SCIPY_XSLOW,Test configuration,Selection of very slow tests,scipy/conftest.py#L112,documented
+SCIPY_XSLOW,Test configuration,Selection of very slow tests,scipy/integrate/tests/test_tanhsinh.py#L265,documented
+SCIPY_XSLOW,Test configuration,Selection of very slow tests,scipy/special/_mptestutils.py#L193,documented
+SCIPY_XSLOW,Test configuration,Selection of very slow tests,scipy/stats/tests/test_axis_nan_policy.py#L26,documented
+SCIPY_XSLOW,Test configuration,Selection of very slow tests,scipy/stats/tests/test_continuous.py#L1142,documented
+SCIPY_XSLOW,Test configuration,Selection of very slow tests,scipy/stats/tests/test_fit.py#L113,documented

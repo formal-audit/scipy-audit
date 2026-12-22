@@ -1,0 +1,392 @@
+symbol,parameter,form,type,reference
+scipy.LowLevelCallable,function,,"{PyCapsule, ctypes function pointer, cffi function pointer}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.LowLevelCallable.html#scipy.LowLevelCallable
+scipy.cluster.hierarchy.ClusterNode.pre_order,func,func(n[i]),function,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.cluster.hierarchy.ClusterNode.pre_order.html#scipy.cluster.hierarchy.ClusterNode.pre_order
+scipy.cluster.hierarchy.dendrogram,leaf_label_func,,"lambda or function, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.cluster.hierarchy.dendrogram.html#scipy.cluster.hierarchy.dendrogram
+scipy.cluster.hierarchy.dendrogram,link_color_func,,"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.cluster.hierarchy.dendrogram.html#scipy.cluster.hierarchy.dendrogram
+scipy.cluster.hierarchy.fclusterdata,metric,,"str or function, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.cluster.hierarchy.fclusterdata.html#scipy.cluster.hierarchy.fclusterdata
+scipy.cluster.hierarchy.linkage,metric,,"str or function, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.cluster.hierarchy.linkage.html#scipy.cluster.hierarchy.linkage
+scipy.cluster.hierarchy.optimal_leaf_ordering,metric,,"str or function, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.cluster.hierarchy.optimal_leaf_ordering.html#scipy.cluster.hierarchy.optimal_leaf_ordering
+scipy.datasets.clear_cache,datasets,,callable or list/tuple of callable or None,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.datasets.clear_cache.html#scipy.datasets.clear_cache
+scipy.differentiate.derivative,callback,callback(res),"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.differentiate.derivative.html#scipy.differentiate.derivative
+scipy.differentiate.derivative,f,f(xi),callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.differentiate.derivative.html#scipy.differentiate.derivative
+scipy.differentiate.derivative,f,"f(xi: ndarray, *argsi)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.differentiate.derivative.html#scipy.differentiate.derivative
+scipy.differentiate.derivative,f,f(xi[j]),callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.differentiate.derivative.html#scipy.differentiate.derivative
+scipy.differentiate.hessian,f,f(xi: ndarray),callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.differentiate.hessian.html#scipy.differentiate.hessian
+scipy.differentiate.jacobian,f,f(xi: ndarray),callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.differentiate.jacobian.html#scipy.differentiate.jacobian
+scipy.fftpack.convolve.init_convolution_kernel,kernel_func,,call-back function,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fftpack.convolve.init_convolution_kernel.html#scipy.fftpack.convolve.init_convolution_kernel
+scipy.integrate.BDF,fun,"fun(t, y)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.BDF.html#scipy.integrate.BDF
+scipy.integrate.BDF,jac,,"{None, array_like, sparse array or matrix, callable}, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.BDF.html#scipy.integrate.BDF
+scipy.integrate.DOP853,fun,"fun(t, y)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.DOP853.html#scipy.integrate.DOP853
+scipy.integrate.LSODA,fun,"fun(t, y)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.LSODA.html#scipy.integrate.LSODA
+scipy.integrate.LSODA,jac,"jac(t, y)","None or callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.LSODA.html#scipy.integrate.LSODA
+scipy.integrate.OdeSolver,fun,"fun(t, y)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.OdeSolver.html#scipy.integrate.OdeSolver
+scipy.integrate.RK23,fun,"fun(t, y)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.RK23.html#scipy.integrate.RK23
+scipy.integrate.RK45,fun,"fun(t, y)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.RK45.html#scipy.integrate.RK45
+scipy.integrate.Radau,fun,"fun(t, y)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.Radau.html#scipy.integrate.Radau
+scipy.integrate.Radau,jac,,"{None, array_like, sparse array or matrix, callable}, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.Radau.html#scipy.integrate.Radau
+scipy.integrate.complex_ode,f,"f(t, y, *f_args)","callable f(t, y, *f_args)",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.complex_ode.html#scipy.integrate.complex_ode
+scipy.integrate.complex_ode,jac,"jac(t, y, *jac_args)","callable jac(t, y, *jac_args)",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.complex_ode.html#scipy.integrate.complex_ode
+scipy.integrate.complex_ode.set_solout,solout,"solout(t, y)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.complex_ode.set_solout.html#scipy.integrate.complex_ode.set_solout
+scipy.integrate.cubature,f,"f(x : ndarray, *args)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.cubature.html#scipy.integrate.cubature
+scipy.integrate.cubature,workers,"workers(func, iterable)","int or map-like callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.cubature.html#scipy.integrate.cubature
+scipy.integrate.dblquad,func,,callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.dblquad.html#scipy.integrate.dblquad
+scipy.integrate.dblquad,gfun,,callable or float,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.dblquad.html#scipy.integrate.dblquad
+scipy.integrate.dblquad,hfun,,callable or float,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.dblquad.html#scipy.integrate.dblquad
+scipy.integrate.fixed_quad,func,,callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.fixed_quad.html#scipy.integrate.fixed_quad
+scipy.integrate.nquad,func,"func(int n, double *xx)","{callable, scipy.LowLevelCallable}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.nquad.html#scipy.integrate.nquad
+scipy.integrate.nquad,func,"func(int n, double *xx, void *user_data)","{callable, scipy.LowLevelCallable}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.nquad.html#scipy.integrate.nquad
+scipy.integrate.nquad,func,"func(x0, x1, ..., xn, t0, t1, ..., tm)","{callable, scipy.LowLevelCallable}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.nquad.html#scipy.integrate.nquad
+scipy.integrate.nsum,f,f(x),callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.nsum.html#scipy.integrate.nsum
+scipy.integrate.nsum,f,"f(x: ndarray, *args)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.nsum.html#scipy.integrate.nsum
+scipy.integrate.nsum,f,f(x[i]),callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.nsum.html#scipy.integrate.nsum
+scipy.integrate.ode,f,"f(t, y, *f_args)","callable f(t, y, *f_args)",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.ode.html#scipy.integrate.ode
+scipy.integrate.ode,jac,"jac(t, y, *jac_args)","callable jac(t, y, *jac_args), optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.ode.html#scipy.integrate.ode
+scipy.integrate.ode.set_solout,solout,"solout(t, y)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.ode.set_solout.html#scipy.integrate.ode.set_solout
+scipy.integrate.odeint,Dfun,,"callable(y, t, ...) or callable(t, y, ...)",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.odeint.html#scipy.integrate.odeint
+scipy.integrate.odeint,func,,"callable(y, t, ...) or callable(t, y, ...)",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.odeint.html#scipy.integrate.odeint
+scipy.integrate.qmc_quad,func,,callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.qmc_quad.html#scipy.integrate.qmc_quad
+scipy.integrate.quad,func,func(double x),"{function, scipy.LowLevelCallable}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.quad.html#scipy.integrate.quad
+scipy.integrate.quad,func,"func(double x, void *user_data)","{function, scipy.LowLevelCallable}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.quad.html#scipy.integrate.quad
+scipy.integrate.quad,func,"func(int n, double *xx)","{function, scipy.LowLevelCallable}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.quad.html#scipy.integrate.quad
+scipy.integrate.quad,func,"func(int n, double *xx, void *user_data)","{function, scipy.LowLevelCallable}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.quad.html#scipy.integrate.quad
+scipy.integrate.quad_vec,f,f(x),callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.quad_vec.html#scipy.integrate.quad_vec
+scipy.integrate.quad_vec,workers,"workers(func, iterable)","int or map-like callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.quad_vec.html#scipy.integrate.quad_vec
+scipy.integrate.solve_bvp,bc,"bc(ya, yb)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.solve_bvp.html#scipy.integrate.solve_bvp
+scipy.integrate.solve_bvp,bc,"bc(ya, yb, p)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.solve_bvp.html#scipy.integrate.solve_bvp
+scipy.integrate.solve_bvp,bc_jac,"bc_jac(ya, yb)","callable or None, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.solve_bvp.html#scipy.integrate.solve_bvp
+scipy.integrate.solve_bvp,bc_jac,"bc_jac(ya, yb, p)","callable or None, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.solve_bvp.html#scipy.integrate.solve_bvp
+scipy.integrate.solve_bvp,fun,"fun(x, y)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.solve_bvp.html#scipy.integrate.solve_bvp
+scipy.integrate.solve_bvp,fun,"fun(x, y, p)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.solve_bvp.html#scipy.integrate.solve_bvp
+scipy.integrate.solve_bvp,fun_jac,"fun_jac(x, y)","callable or None, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.solve_bvp.html#scipy.integrate.solve_bvp
+scipy.integrate.solve_bvp,fun_jac,"fun_jac(x, y, p)","callable or None, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.solve_bvp.html#scipy.integrate.solve_bvp
+scipy.integrate.solve_ivp,events,"event(t, y)","callable, or list of callables, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.solve_ivp.html#scipy.integrate.solve_ivp
+scipy.integrate.solve_ivp,fun,"fun(t, y)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.solve_ivp.html#scipy.integrate.solve_ivp
+scipy.integrate.tanhsinh,callback,callback(res),"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.tanhsinh.html#scipy.integrate.tanhsinh
+scipy.integrate.tanhsinh,f,"f(xi: ndarray, *argsi)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.tanhsinh.html#scipy.integrate.tanhsinh
+scipy.integrate.tplquad,func,,function,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.tplquad.html#scipy.integrate.tplquad
+scipy.integrate.tplquad,gfun,,function or float,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.tplquad.html#scipy.integrate.tplquad
+scipy.integrate.tplquad,hfun,,function or float,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.tplquad.html#scipy.integrate.tplquad
+scipy.integrate.tplquad,qfun,,function or float,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.tplquad.html#scipy.integrate.tplquad
+scipy.integrate.tplquad,rfun,,function or float,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.tplquad.html#scipy.integrate.tplquad
+scipy.interpolate.Rbf,function,,"str or callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.interpolate.Rbf.html#scipy.interpolate.Rbf
+scipy.interpolate.Rbf,norm,,"str, callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.interpolate.Rbf.html#scipy.interpolate.Rbf
+scipy.interpolate.RegularGridInterpolator,solver,,"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.interpolate.RegularGridInterpolator.html#scipy.interpolate.RegularGridInterpolator
+scipy.interpolate.approximate_taylor_polynomial,f,,callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.interpolate.approximate_taylor_polynomial.html#scipy.interpolate.approximate_taylor_polynomial
+scipy.linalg.funm,func,,callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.funm.html#scipy.linalg.funm
+scipy.linalg.interpolative.estimate_rank,A,method(to apply the matrix adjoint),numpy.ndarray or scipy.sparse.linalg.LinearOperator,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.interpolative.estimate_rank.html#scipy.linalg.interpolative.estimate_rank
+scipy.linalg.interpolative.estimate_spectral_norm,A,,scipy.sparse.linalg.LinearOperator,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.interpolative.estimate_spectral_norm.html#scipy.linalg.interpolative.estimate_spectral_norm
+scipy.linalg.interpolative.estimate_spectral_norm_diff,A,,scipy.sparse.linalg.LinearOperator,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.interpolative.estimate_spectral_norm_diff.html#scipy.linalg.interpolative.estimate_spectral_norm_diff
+scipy.linalg.interpolative.estimate_spectral_norm_diff,B,,scipy.sparse.linalg.LinearOperator,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.interpolative.estimate_spectral_norm_diff.html#scipy.linalg.interpolative.estimate_spectral_norm_diff
+scipy.linalg.interpolative.interp_decomp,A,,numpy.ndarray or scipy.sparse.linalg.LinearOperator with rmatvec,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.interpolative.interp_decomp.html#scipy.linalg.interpolative.interp_decomp
+scipy.linalg.interpolative.svd,A,,numpy.ndarray or scipy.sparse.linalg.LinearOperator,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.interpolative.svd.html#scipy.linalg.interpolative.svd
+scipy.linalg.lapack.cgees,cselect,,call-back function,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.lapack.cgees.html#scipy.linalg.lapack.cgees
+scipy.linalg.lapack.cgges,cselect,,call-back function,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.lapack.cgges.html#scipy.linalg.lapack.cgges
+scipy.linalg.lapack.dgees,dselect,,call-back function,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.lapack.dgees.html#scipy.linalg.lapack.dgees
+scipy.linalg.lapack.dgges,dselect,,call-back function,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.lapack.dgges.html#scipy.linalg.lapack.dgges
+scipy.linalg.lapack.sgees,sselect,,call-back function,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.lapack.sgees.html#scipy.linalg.lapack.sgees
+scipy.linalg.lapack.sgges,sselect,,call-back function,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.lapack.sgges.html#scipy.linalg.lapack.sgges
+scipy.linalg.lapack.zgees,zselect,,call-back function,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.lapack.zgees.html#scipy.linalg.lapack.zgees
+scipy.linalg.lapack.zgges,zselect,,call-back function,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.lapack.zgges.html#scipy.linalg.lapack.zgges
+scipy.linalg.ordqz,sort,,"{callable, 'lhp', 'rhp', 'iuc', 'ouc'}, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.ordqz.html#scipy.linalg.ordqz
+scipy.linalg.qz,sort,,"{None, callable, 'lhp', 'rhp', 'iuc', 'ouc'}, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.qz.html#scipy.linalg.qz
+scipy.linalg.schur,sort,,"{None, callable, 'lhp', 'rhp', 'iuc', 'ouc'}, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.schur.html#scipy.linalg.schur
+scipy.ndimage.generic_filter,function,,"{callable, scipy.LowLevelCallable}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.generic_filter.html#scipy.ndimage.generic_filter
+scipy.ndimage.generic_filter1d,function,,"{callable, scipy.LowLevelCallable}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.generic_filter1d.html#scipy.ndimage.generic_filter1d
+scipy.ndimage.generic_gradient_magnitude,derivative,"derivative(input, axis, output, mode, cval, *extra_arguments, **extra_keywords)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.generic_gradient_magnitude.html#scipy.ndimage.generic_gradient_magnitude
+scipy.ndimage.generic_laplace,derivative2,"derivative2(input, axis, output, mode, cval, *extra_arguments, **extra_keywords)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.generic_laplace.html#scipy.ndimage.generic_laplace
+scipy.ndimage.geometric_transform,mapping,,"{callable, scipy.LowLevelCallable}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.geometric_transform.html#scipy.ndimage.geometric_transform
+scipy.ndimage.labeled_comprehension,func,,callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.labeled_comprehension.html#scipy.ndimage.labeled_comprehension
+scipy.ndimage.vectorized_filter,function,"function(window: ndarray, *, axis: int | tuple)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.vectorized_filter.html#scipy.ndimage.vectorized_filter
+scipy.odr.Model,fcn,"fcn(beta, x)",function,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.odr.Model.html#scipy.odr.Model
+scipy.odr.Model,fjacb,"fjacb(beta, x)",function,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.odr.Model.html#scipy.odr.Model
+scipy.odr.Model,fjacd,"fjacd(beta, x)",function,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.odr.Model.html#scipy.odr.Model
+scipy.optimize.KrylovJacobian,inner_M,,LinearOperator or InverseJacobian,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.KrylovJacobian.html#scipy.optimize.KrylovJacobian
+scipy.optimize.KrylovJacobian,method,,"str or callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.KrylovJacobian.html#scipy.optimize.KrylovJacobian
+scipy.optimize.LbfgsInvHessProduct.dot,x,,array_like or LinearOperator or scalar,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.LbfgsInvHessProduct.dot.html#scipy.optimize.LbfgsInvHessProduct.dot
+scipy.optimize.LbfgsInvHessProduct.rdot,x,,array_like or LinearOperator or scalar,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.LbfgsInvHessProduct.rdot.html#scipy.optimize.LbfgsInvHessProduct.rdot
+scipy.optimize.NonlinearConstraint,fun,fun(x),callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.NonlinearConstraint.html#scipy.optimize.NonlinearConstraint
+scipy.optimize.NonlinearConstraint,hess,"hess(x, v)","{callable, '2-point', '3-point', 'cs', HessianUpdateStrategy, None}, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.NonlinearConstraint.html#scipy.optimize.NonlinearConstraint
+scipy.optimize.NonlinearConstraint,jac,jac(x),"{callable, '2-point', '3-point', 'cs'}, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.NonlinearConstraint.html#scipy.optimize.NonlinearConstraint
+scipy.optimize.anderson,F,,function(x) -> f,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.anderson.html#scipy.optimize.anderson
+scipy.optimize.anderson,callback,"callback(x, f)","function, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.anderson.html#scipy.optimize.anderson
+scipy.optimize.anderson,tol_norm,,"function(vector) -> scalar, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.anderson.html#scipy.optimize.anderson
+scipy.optimize.approx_fprime,f,"f(xk, *args)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.approx_fprime.html#scipy.optimize.approx_fprime
+scipy.optimize.basinhopping,accept_test,"accept_test(f_new=f_new, x_new=x_new, f_old=fold, x_old=x_old)","callable, accept_test(f_new=f_new, x_new=x_new, f_old=fold, x_old=x_old), optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.basinhopping.html#scipy.optimize.basinhopping
+scipy.optimize.basinhopping,callback,"callback(x, f, accept)","callable, callback(x, f, accept), optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.basinhopping.html#scipy.optimize.basinhopping
+scipy.optimize.basinhopping,func,"f(x, *args)","callable f(x, *args)",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.basinhopping.html#scipy.optimize.basinhopping
+scipy.optimize.basinhopping,take_step,take_step(x),"callable take_step(x), optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.basinhopping.html#scipy.optimize.basinhopping
+scipy.optimize.bisect,f,f(a),function,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.bisect.html#scipy.optimize.bisect
+scipy.optimize.bisect,f,f(b),function,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.bisect.html#scipy.optimize.bisect
+scipy.optimize.bracket,func,"f(x,*args)","callable f(x,*args)",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.bracket.html#scipy.optimize.bracket
+scipy.optimize.brent,func,"f(x,*args)","callable f(x,*args)",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.brent.html#scipy.optimize.brent
+scipy.optimize.brenth,f,f(a),function,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.brenth.html#scipy.optimize.brenth
+scipy.optimize.brenth,f,f(b),function,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.brenth.html#scipy.optimize.brenth
+scipy.optimize.brentq,f,f(a),function,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.brentq.html#scipy.optimize.brentq
+scipy.optimize.brentq,f,f(b),function,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.brentq.html#scipy.optimize.brentq
+scipy.optimize.broyden1,F,,function(x) -> f,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.broyden1.html#scipy.optimize.broyden1
+scipy.optimize.broyden1,callback,"callback(x, f)","function, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.broyden1.html#scipy.optimize.broyden1
+scipy.optimize.broyden1,tol_norm,,"function(vector) -> scalar, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.broyden1.html#scipy.optimize.broyden1
+scipy.optimize.broyden2,F,,function(x) -> f,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.broyden2.html#scipy.optimize.broyden2
+scipy.optimize.broyden2,callback,"callback(x, f)","function, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.broyden2.html#scipy.optimize.broyden2
+scipy.optimize.broyden2,tol_norm,,"function(vector) -> scalar, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.broyden2.html#scipy.optimize.broyden2
+scipy.optimize.brute,finish,,"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.brute.html#scipy.optimize.brute
+scipy.optimize.brute,func,"f(x, *args)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.brute.html#scipy.optimize.brute
+scipy.optimize.brute,workers,"workers(func, iterable)","int or map-like callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.brute.html#scipy.optimize.brute
+scipy.optimize.check_grad,func,"func(x0, *args)","callable func(x0, *args)",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.check_grad.html#scipy.optimize.check_grad
+scipy.optimize.check_grad,grad,"grad(x0, *args)","callable grad(x0, *args)",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.check_grad.html#scipy.optimize.check_grad
+scipy.optimize.curve_fit,f,"f(x, ...)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.curve_fit.html#scipy.optimize.curve_fit
+scipy.optimize.curve_fit,jac,"jac(x, ...)","callable, str or None, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.curve_fit.html#scipy.optimize.curve_fit
+scipy.optimize.diagbroyden,F,,function(x) -> f,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.diagbroyden.html#scipy.optimize.diagbroyden
+scipy.optimize.diagbroyden,callback,"callback(x, f)","function, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.diagbroyden.html#scipy.optimize.diagbroyden
+scipy.optimize.diagbroyden,tol_norm,,"function(vector) -> scalar, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.diagbroyden.html#scipy.optimize.diagbroyden
+scipy.optimize.differential_evolution,callback,callback(intermediate_result: OptimizeResult),"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.differential_evolution.html#scipy.optimize.differential_evolution
+scipy.optimize.differential_evolution,callback,"callback(x, convergence: float=val)","callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.differential_evolution.html#scipy.optimize.differential_evolution
+scipy.optimize.differential_evolution,func,"f(x, *args)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.differential_evolution.html#scipy.optimize.differential_evolution
+scipy.optimize.differential_evolution,polish,,"{bool, callable}, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.differential_evolution.html#scipy.optimize.differential_evolution
+scipy.optimize.differential_evolution,strategy,"strategy(candidate: int, population: np.ndarray, rng=None)","{str, callable}, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.differential_evolution.html#scipy.optimize.differential_evolution
+scipy.optimize.differential_evolution,workers,"workers(func, iterable)","int or map-like callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.differential_evolution.html#scipy.optimize.differential_evolution
+scipy.optimize.direct,callback,callback(xk),"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.direct.html#scipy.optimize.direct
+scipy.optimize.direct,func,"func(x, *args)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.direct.html#scipy.optimize.direct
+scipy.optimize.dual_annealing,callback,"callback(x, f, context)","callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.dual_annealing.html#scipy.optimize.dual_annealing
+scipy.optimize.dual_annealing,func,"f(x, *args)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.dual_annealing.html#scipy.optimize.dual_annealing
+scipy.optimize.elementwise.bracket_minimum,f,f(x),callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.elementwise.bracket_minimum.html#scipy.optimize.elementwise.bracket_minimum
+scipy.optimize.elementwise.bracket_minimum,f,"f(x: array, *args)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.elementwise.bracket_minimum.html#scipy.optimize.elementwise.bracket_minimum
+scipy.optimize.elementwise.bracket_minimum,f,f(x[i]),callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.elementwise.bracket_minimum.html#scipy.optimize.elementwise.bracket_minimum
+scipy.optimize.elementwise.bracket_root,f,f(x),callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.elementwise.bracket_root.html#scipy.optimize.elementwise.bracket_root
+scipy.optimize.elementwise.bracket_root,f,"f(x: array, *args)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.elementwise.bracket_root.html#scipy.optimize.elementwise.bracket_root
+scipy.optimize.elementwise.bracket_root,f,f(x[i]),callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.elementwise.bracket_root.html#scipy.optimize.elementwise.bracket_root
+scipy.optimize.elementwise.find_minimum,callback,callback(res),"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.elementwise.find_minimum.html#scipy.optimize.elementwise.find_minimum
+scipy.optimize.elementwise.find_minimum,f,f(x),callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.elementwise.find_minimum.html#scipy.optimize.elementwise.find_minimum
+scipy.optimize.elementwise.find_minimum,f,"f(x: array, *args)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.elementwise.find_minimum.html#scipy.optimize.elementwise.find_minimum
+scipy.optimize.elementwise.find_minimum,f,f(x[i]),callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.elementwise.find_minimum.html#scipy.optimize.elementwise.find_minimum
+scipy.optimize.elementwise.find_root,callback,callback(res),"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.elementwise.find_root.html#scipy.optimize.elementwise.find_root
+scipy.optimize.elementwise.find_root,f,f(x),callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.elementwise.find_root.html#scipy.optimize.elementwise.find_root
+scipy.optimize.elementwise.find_root,f,"f(x: array, *args)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.elementwise.find_root.html#scipy.optimize.elementwise.find_root
+scipy.optimize.elementwise.find_root,f,f(x[i]),callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.elementwise.find_root.html#scipy.optimize.elementwise.find_root
+scipy.optimize.excitingmixing,F,,function(x) -> f,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.excitingmixing.html#scipy.optimize.excitingmixing
+scipy.optimize.excitingmixing,callback,"callback(x, f)","function, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.excitingmixing.html#scipy.optimize.excitingmixing
+scipy.optimize.excitingmixing,tol_norm,,"function(vector) -> scalar, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.excitingmixing.html#scipy.optimize.excitingmixing
+scipy.optimize.fixed_point,func,,function,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fixed_point.html#scipy.optimize.fixed_point
+scipy.optimize.fmin,callback,callback(xk),"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fmin.html#scipy.optimize.fmin
+scipy.optimize.fmin,func,"func(x,*args)","callable func(x,*args)",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fmin.html#scipy.optimize.fmin
+scipy.optimize.fmin_bfgs,callback,callback(xk),"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fmin_bfgs.html#scipy.optimize.fmin_bfgs
+scipy.optimize.fmin_bfgs,f,"f(x,*args)","callable f(x,*args)",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fmin_bfgs.html#scipy.optimize.fmin_bfgs
+scipy.optimize.fmin_bfgs,fprime,,"callable f'(x,*args), optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fmin_bfgs.html#scipy.optimize.fmin_bfgs
+scipy.optimize.fmin_cg,callback,callback(xk),"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fmin_cg.html#scipy.optimize.fmin_cg
+scipy.optimize.fmin_cg,f,"f(x, *args)","callable, f(x, *args)",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fmin_cg.html#scipy.optimize.fmin_cg
+scipy.optimize.fmin_cg,fprime,"fprime(x, *args)","callable, fprime(x, *args), optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fmin_cg.html#scipy.optimize.fmin_cg
+scipy.optimize.fmin_cobyla,callback,callback(x),"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fmin_cobyla.html#scipy.optimize.fmin_cobyla
+scipy.optimize.fmin_cobyla,func,"func(x, *args)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fmin_cobyla.html#scipy.optimize.fmin_cobyla
+scipy.optimize.fmin_l_bfgs_b,callback,callback(xk),"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fmin_l_bfgs_b.html#scipy.optimize.fmin_l_bfgs_b
+scipy.optimize.fmin_l_bfgs_b,fprime,"fprime(x,*args)","callable fprime(x,*args), optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fmin_l_bfgs_b.html#scipy.optimize.fmin_l_bfgs_b
+scipy.optimize.fmin_l_bfgs_b,fprime,"func(x, *args)","callable fprime(x,*args), optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fmin_l_bfgs_b.html#scipy.optimize.fmin_l_bfgs_b
+scipy.optimize.fmin_l_bfgs_b,func,"f(x,*args)","callable f(x,*args)",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fmin_l_bfgs_b.html#scipy.optimize.fmin_l_bfgs_b
+scipy.optimize.fmin_ncg,callback,callback(xk),"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fmin_ncg.html#scipy.optimize.fmin_ncg
+scipy.optimize.fmin_ncg,f,"f(x, *args)","callable f(x, *args)",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fmin_ncg.html#scipy.optimize.fmin_ncg
+scipy.optimize.fmin_ncg,fhess,"fhess(x, *args)","callable fhess(x, *args), optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fmin_ncg.html#scipy.optimize.fmin_ncg
+scipy.optimize.fmin_ncg,fhess_p,"fhess_p(x, p, *args)","callable fhess_p(x, p, *args), optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fmin_ncg.html#scipy.optimize.fmin_ncg
+scipy.optimize.fmin_ncg,fprime,,"callable f'(x, *args)",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fmin_ncg.html#scipy.optimize.fmin_ncg
+scipy.optimize.fmin_powell,callback,callback(xk),"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fmin_powell.html#scipy.optimize.fmin_powell
+scipy.optimize.fmin_powell,func,"f(x,*args)","callable f(x,*args)",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fmin_powell.html#scipy.optimize.fmin_powell
+scipy.optimize.fmin_slsqp,callback,callback(x),"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fmin_slsqp.html#scipy.optimize.fmin_slsqp
+scipy.optimize.fmin_slsqp,f_eqcons,"f(x,*args)","callable f(x,*args), optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fmin_slsqp.html#scipy.optimize.fmin_slsqp
+scipy.optimize.fmin_slsqp,f_ieqcons,"f(x,*args)","callable f(x,*args), optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fmin_slsqp.html#scipy.optimize.fmin_slsqp
+scipy.optimize.fmin_slsqp,fprime,"f(x,*args)","callable f(x,*args), optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fmin_slsqp.html#scipy.optimize.fmin_slsqp
+scipy.optimize.fmin_slsqp,fprime_eqcons,"f(x, *args)","callable f(x,*args), optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fmin_slsqp.html#scipy.optimize.fmin_slsqp
+scipy.optimize.fmin_slsqp,fprime_eqcons,"f(x,*args)","callable f(x,*args), optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fmin_slsqp.html#scipy.optimize.fmin_slsqp
+scipy.optimize.fmin_slsqp,fprime_ieqcons,"f(x, *args)","callable f(x,*args), optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fmin_slsqp.html#scipy.optimize.fmin_slsqp
+scipy.optimize.fmin_slsqp,fprime_ieqcons,"f(x,*args)","callable f(x,*args), optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fmin_slsqp.html#scipy.optimize.fmin_slsqp
+scipy.optimize.fmin_slsqp,func,"f(x,*args)","callable f(x,*args)",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fmin_slsqp.html#scipy.optimize.fmin_slsqp
+scipy.optimize.fmin_tnc,callback,callback(xk),"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fmin_tnc.html#scipy.optimize.fmin_tnc
+scipy.optimize.fmin_tnc,fprime,"fprime(x, *args)","callable fprime(x, *args), optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fmin_tnc.html#scipy.optimize.fmin_tnc
+scipy.optimize.fmin_tnc,fprime,"func(x, *args)","callable fprime(x, *args), optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fmin_tnc.html#scipy.optimize.fmin_tnc
+scipy.optimize.fmin_tnc,func,"func(x, *args)","callable func(x, *args)",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fmin_tnc.html#scipy.optimize.fmin_tnc
+scipy.optimize.fminbound,func,"f(x,*args)","callable f(x,*args)",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fminbound.html#scipy.optimize.fminbound
+scipy.optimize.fsolve,fprime,"f(x, *args)","callable f(x, *args), optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fsolve.html#scipy.optimize.fsolve
+scipy.optimize.fsolve,func,"f(x, *args)","callable f(x, *args)",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.fsolve.html#scipy.optimize.fsolve
+scipy.optimize.golden,func,"func(x,*args)","callable func(x,*args)",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.golden.html#scipy.optimize.golden
+scipy.optimize.least_squares,callback,callback(intermediate_result: OptimizeResult),"None or callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.least_squares.html#scipy.optimize.least_squares
+scipy.optimize.least_squares,callback,callback(x),"None or callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.least_squares.html#scipy.optimize.least_squares
+scipy.optimize.least_squares,fun,"fun(x, *args, **kwargs)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.least_squares.html#scipy.optimize.least_squares
+scipy.optimize.least_squares,jac,"jac(x, *args, **kwargs)","{'2-point', '3-point', 'cs', callable}, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.least_squares.html#scipy.optimize.least_squares
+scipy.optimize.least_squares,loss,,"str or callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.least_squares.html#scipy.optimize.least_squares
+scipy.optimize.least_squares,workers,"workers(fun, iterable)","map-like callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.least_squares.html#scipy.optimize.least_squares
+scipy.optimize.leastsq,Dfun,,"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.leastsq.html#scipy.optimize.leastsq
+scipy.optimize.leastsq,func,,callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.leastsq.html#scipy.optimize.leastsq
+scipy.optimize.line_search,extra_condition,"extra_condition(alpha, x, f, g)","callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.line_search.html#scipy.optimize.line_search
+scipy.optimize.line_search,f,"f(x,*args)","callable f(x,*args)",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.line_search.html#scipy.optimize.line_search
+scipy.optimize.line_search,myfprime,,"callable f'(x,*args)",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.line_search.html#scipy.optimize.line_search
+scipy.optimize.linearmixing,F,,function(x) -> f,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.linearmixing.html#scipy.optimize.linearmixing
+scipy.optimize.linearmixing,callback,"callback(x, f)","function, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.linearmixing.html#scipy.optimize.linearmixing
+scipy.optimize.linearmixing,tol_norm,,"function(vector) -> scalar, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.linearmixing.html#scipy.optimize.linearmixing
+scipy.optimize.linprog,callback,,"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.linprog.html#scipy.optimize.linprog
+scipy.optimize.linprog(method='interior-point'),callback,,"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-interior-point.html
+scipy.optimize.linprog(method='revised simplex'),callback,,"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-revised_simplex.html
+scipy.optimize.linprog(method='simplex'),callback,,"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-simplex.html
+scipy.optimize.lsq_linear,A,,"array_like, sparse array or LinearOperator, shape (m, n)",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.lsq_linear.html#scipy.optimize.lsq_linear
+scipy.optimize.minimize,callback,callback(intermediate_result: OptimizeResult),"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.minimize.html#scipy.optimize.minimize
+scipy.optimize.minimize,callback,callback(xk),"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.minimize.html#scipy.optimize.minimize
+scipy.optimize.minimize,fun,"fun(x, *args)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.minimize.html#scipy.optimize.minimize
+scipy.optimize.minimize,hess,"hess(x, *args)","{callable, '2-point', '3-point', 'cs', HessianUpdateStrategy}, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.minimize.html#scipy.optimize.minimize
+scipy.optimize.minimize,hessp,"hessp(x, p, *args)","callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.minimize.html#scipy.optimize.minimize
+scipy.optimize.minimize,jac,"jac(x, *args)","{callable, '2-point', '3-point', 'cs', bool}, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.minimize.html#scipy.optimize.minimize
+scipy.optimize.minimize,method,,"str or callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.minimize.html#scipy.optimize.minimize
+scipy.optimize.minimize(method='BFGS'),workers,"workers(fun, iterable)","int, map-like callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-bfgs.html
+scipy.optimize.minimize(method='CG'),workers,"workers(fun, iterable)","int, map-like callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-cg.html
+scipy.optimize.minimize(method='L-BFGS-B'),workers,"workers(fun, iterable)","int, map-like callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-lbfgsb.html
+scipy.optimize.minimize(method='Newton-CG'),workers,"workers(fun, iterable)","int, map-like callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-newtoncg.html
+scipy.optimize.minimize(method='Powell'),callback,callback(xk),"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-powell.html
+scipy.optimize.minimize(method='Powell'),fun,"fun(x, *args)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-powell.html
+scipy.optimize.minimize(method='Powell'),method,,"str or callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-powell.html
+scipy.optimize.minimize(method='SLSQP'),workers,"workers(fun, iterable)","int, map-like callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-slsqp.html
+scipy.optimize.minimize(method='TNC'),workers,"workers(fun, iterable)","int, map-like callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-tnc.html
+scipy.optimize.minimize(method='trust-constr'),workers,"workers(fun, iterable)","int, map-like callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-trustconstr.html
+scipy.optimize.minimize_scalar,fun,,callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.minimize_scalar.html#scipy.optimize.minimize_scalar
+scipy.optimize.minimize_scalar,method,,"str or callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.minimize_scalar.html#scipy.optimize.minimize_scalar
+scipy.optimize.newton,fprime,,"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.newton.html#scipy.optimize.newton
+scipy.optimize.newton,fprime2,,"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.newton.html#scipy.optimize.newton
+scipy.optimize.newton,func,"f(x,a,b,c,...)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.newton.html#scipy.optimize.newton
+scipy.optimize.newton_krylov,F,,function(x) -> f,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.newton_krylov.html#scipy.optimize.newton_krylov
+scipy.optimize.newton_krylov,callback,"callback(x, f)","function, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.newton_krylov.html#scipy.optimize.newton_krylov
+scipy.optimize.newton_krylov,inner_M,,LinearOperator or InverseJacobian,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.newton_krylov.html#scipy.optimize.newton_krylov
+scipy.optimize.newton_krylov,method,,"str or callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.newton_krylov.html#scipy.optimize.newton_krylov
+scipy.optimize.newton_krylov,tol_norm,,"function(vector) -> scalar, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.newton_krylov.html#scipy.optimize.newton_krylov
+scipy.optimize.ridder,f,f(a),function,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.ridder.html#scipy.optimize.ridder
+scipy.optimize.ridder,f,f(b),function,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.ridder.html#scipy.optimize.ridder
+scipy.optimize.root,callback,"callback(x, f)","function, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.root.html#scipy.optimize.root
+scipy.optimize.root,fun,,callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.root.html#scipy.optimize.root
+scipy.optimize.root,jac,,"bool or callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.root.html#scipy.optimize.root
+scipy.optimize.root(method='anderson'),tol_norm,,"function(vector) -> scalar, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-anderson.html
+scipy.optimize.root(method='broyden1'),tol_norm,,"function(vector) -> scalar, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-broyden1.html
+scipy.optimize.root(method='broyden2'),tol_norm,,"function(vector) -> scalar, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-broyden2.html
+scipy.optimize.root(method='df-sane'),eta_strategy,"eta_strategy(k, x, F)","callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-dfsane.html
+scipy.optimize.root(method='df-sane'),fnorm,,"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-dfsane.html
+scipy.optimize.root(method='diagbroyden'),tol_norm,,"function(vector) -> scalar, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-diagbroyden.html
+scipy.optimize.root(method='excitingmixing'),tol_norm,,"function(vector) -> scalar, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-excitingmixing.html
+scipy.optimize.root(method='krylov'),tol_norm,,"function(vector) -> scalar, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-krylov.html
+scipy.optimize.root(method='linearmixing'),tol_norm,,"function(vector) -> scalar, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-linearmixing.html
+scipy.optimize.root_scalar,f,,callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.root_scalar.html#scipy.optimize.root_scalar
+scipy.optimize.root_scalar,fprime,,"bool or callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.root_scalar.html#scipy.optimize.root_scalar
+scipy.optimize.root_scalar,fprime2,,"bool or callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.root_scalar.html#scipy.optimize.root_scalar
+scipy.optimize.root_scalar(method='halley'),fprime,,"bool or callable, required",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-halley.html
+scipy.optimize.root_scalar(method='halley'),fprime2,,"bool or callable, required",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-halley.html
+scipy.optimize.root_scalar(method='newton'),fprime,,"bool or callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-newton.html
+scipy.optimize.shgo,callback,callback(xk),"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.shgo.html#scipy.optimize.shgo
+scipy.optimize.shgo,func,"f(x, *args)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.shgo.html#scipy.optimize.shgo
+scipy.optimize.shgo,sampling_method,,"str or function, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.shgo.html#scipy.optimize.shgo
+scipy.optimize.shgo,workers,"workers(func, iterable)","int or map-like callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.shgo.html#scipy.optimize.shgo
+scipy.optimize.toms748,f,f(a),function,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.toms748.html#scipy.optimize.toms748
+scipy.optimize.toms748,f,f(b),function,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.toms748.html#scipy.optimize.toms748
+scipy.signal.ShortTimeFFT.spectrogram,detr,,"'linear' | 'constant' | Callable[[np.ndarray], np.ndarray] | None",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.ShortTimeFFT.spectrogram.html#scipy.signal.ShortTimeFFT.spectrogram
+scipy.signal.ShortTimeFFT.stft_detrend,detr,,"'linear' | 'constant' | Callable[[np.ndarray], np.ndarray] | None",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.ShortTimeFFT.stft_detrend.html#scipy.signal.ShortTimeFFT.stft_detrend
+scipy.signal.argrelextrema,comparator,,callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.argrelextrema.html#scipy.signal.argrelextrema
+scipy.signal.coherence,detrend,,"str or function or False, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.coherence.html#scipy.signal.coherence
+scipy.signal.csd,detrend,,"str or function or False, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.csd.html#scipy.signal.csd
+scipy.signal.find_peaks_cwt,wavelet,,"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.find_peaks_cwt.html#scipy.signal.find_peaks_cwt
+scipy.signal.freqs,plot,,"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.freqs.html#scipy.signal.freqs
+scipy.signal.freqz,plot,,callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.freqz.html#scipy.signal.freqz
+scipy.signal.periodogram,detrend,,"str or function or False, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.periodogram.html#scipy.signal.periodogram
+scipy.signal.resample,window,window(f_X),"array_like, callable, str, float, or tuple, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.resample.html#scipy.signal.resample
+scipy.signal.spectrogram,detrend,,"str or function or False, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.spectrogram.html#scipy.signal.spectrogram
+scipy.signal.stft,detrend,,"str or function or False, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.stft.html#scipy.signal.stft
+scipy.signal.welch,detrend,,"str or function or False, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.welch.html#scipy.signal.welch
+scipy.sparse.csgraph.laplacian,form,,"'array', or 'function', or 'lo'",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.csgraph.laplacian.html#scipy.sparse.csgraph.laplacian
+scipy.sparse.linalg.LaplacianNd.dot,x,,array_like or LinearOperator or scalar,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.LaplacianNd.dot.html#scipy.sparse.linalg.LaplacianNd.dot
+scipy.sparse.linalg.LaplacianNd.rdot,x,,array_like or LinearOperator or scalar,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.LaplacianNd.rdot.html#scipy.sparse.linalg.LaplacianNd.rdot
+scipy.sparse.linalg.LinearOperator,matmat,f(V),callable f(V),https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.LinearOperator.html#scipy.sparse.linalg.LinearOperator
+scipy.sparse.linalg.LinearOperator,matvec,f(v),callable f(v),https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.LinearOperator.html#scipy.sparse.linalg.LinearOperator
+scipy.sparse.linalg.LinearOperator,rmatmat,f(V),callable f(V),https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.LinearOperator.html#scipy.sparse.linalg.LinearOperator
+scipy.sparse.linalg.LinearOperator,rmatvec,f(v),callable f(v),https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.LinearOperator.html#scipy.sparse.linalg.LinearOperator
+scipy.sparse.linalg.LinearOperator.dot,x,,array_like or LinearOperator or scalar,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.LinearOperator.dot.html#scipy.sparse.linalg.LinearOperator.dot
+scipy.sparse.linalg.LinearOperator.rdot,x,,array_like or LinearOperator or scalar,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.LinearOperator.rdot.html#scipy.sparse.linalg.LinearOperator.rdot
+scipy.sparse.linalg.bicg,A,,"{sparse array, ndarray, LinearOperator}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.bicg.html#scipy.sparse.linalg.bicg
+scipy.sparse.linalg.bicg,M,,"{sparse array, ndarray, LinearOperator}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.bicg.html#scipy.sparse.linalg.bicg
+scipy.sparse.linalg.bicg,callback,callback(xk),function,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.bicg.html#scipy.sparse.linalg.bicg
+scipy.sparse.linalg.bicgstab,A,,"{sparse array, ndarray, LinearOperator}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.bicgstab.html#scipy.sparse.linalg.bicgstab
+scipy.sparse.linalg.bicgstab,M,,"{sparse array, ndarray, LinearOperator}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.bicgstab.html#scipy.sparse.linalg.bicgstab
+scipy.sparse.linalg.bicgstab,callback,callback(xk),function,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.bicgstab.html#scipy.sparse.linalg.bicgstab
+scipy.sparse.linalg.cg,A,,"{sparse array, ndarray, LinearOperator}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.cg.html#scipy.sparse.linalg.cg
+scipy.sparse.linalg.cg,M,,"{sparse array, ndarray, LinearOperator}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.cg.html#scipy.sparse.linalg.cg
+scipy.sparse.linalg.cg,callback,callback(xk),function,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.cg.html#scipy.sparse.linalg.cg
+scipy.sparse.linalg.cgs,A,,"{sparse array, ndarray, LinearOperator}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.cgs.html#scipy.sparse.linalg.cgs
+scipy.sparse.linalg.cgs,M,,"{sparse array, ndarray, LinearOperator}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.cgs.html#scipy.sparse.linalg.cgs
+scipy.sparse.linalg.cgs,callback,callback(xk),function,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.cgs.html#scipy.sparse.linalg.cgs
+scipy.sparse.linalg.eigs,A,,"ndarray, sparse matrix or LinearOperator",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.eigs.html#scipy.sparse.linalg.eigs
+scipy.sparse.linalg.eigs,M,,"ndarray, sparse matrix or LinearOperator, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.eigs.html#scipy.sparse.linalg.eigs
+scipy.sparse.linalg.eigs,Minv,,"ndarray, sparse matrix or LinearOperator, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.eigs.html#scipy.sparse.linalg.eigs
+scipy.sparse.linalg.eigs,OPinv,,"ndarray, sparse matrix or LinearOperator, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.eigs.html#scipy.sparse.linalg.eigs
+scipy.sparse.linalg.eigsh,A,,"ndarray, sparse matrix or LinearOperator",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.eigsh.html#scipy.sparse.linalg.eigsh
+scipy.sparse.linalg.eigsh,M,,"An N x N matrix, array, sparse matrix, or linear operator representing",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.eigsh.html#scipy.sparse.linalg.eigsh
+scipy.sparse.linalg.eigsh,Minv,,"N x N matrix, array, sparse matrix, or LinearOperator",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.eigsh.html#scipy.sparse.linalg.eigsh
+scipy.sparse.linalg.eigsh,OPinv,,"N x N matrix, array, sparse matrix, or LinearOperator",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.eigsh.html#scipy.sparse.linalg.eigsh
+scipy.sparse.linalg.expm_multiply,A,,transposable linear operator,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.expm_multiply.html#scipy.sparse.linalg.expm_multiply
+scipy.sparse.linalg.funm_multiply_krylov,A,,"{sparse array, ndarray, LinearOperator}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.funm_multiply_krylov.html#scipy.sparse.linalg.funm_multiply_krylov
+scipy.sparse.linalg.funm_multiply_krylov,f,f(X),callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.funm_multiply_krylov.html#scipy.sparse.linalg.funm_multiply_krylov
+scipy.sparse.linalg.gcrotmk,A,,"{sparse array, ndarray, LinearOperator}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.gcrotmk.html#scipy.sparse.linalg.gcrotmk
+scipy.sparse.linalg.gcrotmk,M,,"{sparse array, ndarray, LinearOperator}, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.gcrotmk.html#scipy.sparse.linalg.gcrotmk
+scipy.sparse.linalg.gcrotmk,callback,callback(xk),"function, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.gcrotmk.html#scipy.sparse.linalg.gcrotmk
+scipy.sparse.linalg.gmres,A,,"{sparse array, ndarray, LinearOperator}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.gmres.html#scipy.sparse.linalg.gmres
+scipy.sparse.linalg.gmres,M,,"{sparse array, ndarray, LinearOperator}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.gmres.html#scipy.sparse.linalg.gmres
+scipy.sparse.linalg.gmres,callback,callback(args),function,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.gmres.html#scipy.sparse.linalg.gmres
+scipy.sparse.linalg.lgmres,A,,"{sparse array, ndarray, LinearOperator}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.lgmres.html#scipy.sparse.linalg.lgmres
+scipy.sparse.linalg.lgmres,M,,"{sparse array, ndarray, LinearOperator}, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.lgmres.html#scipy.sparse.linalg.lgmres
+scipy.sparse.linalg.lgmres,callback,callback(xk),"function, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.lgmres.html#scipy.sparse.linalg.lgmres
+scipy.sparse.linalg.lobpcg,A,,"{sparse matrix, ndarray, LinearOperator, callable object}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.lobpcg.html#scipy.sparse.linalg.lobpcg
+scipy.sparse.linalg.lobpcg,B,,"{sparse matrix, ndarray, LinearOperator, callable object}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.lobpcg.html#scipy.sparse.linalg.lobpcg
+scipy.sparse.linalg.lobpcg,M,,"{sparse matrix, ndarray, LinearOperator, callable object}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.lobpcg.html#scipy.sparse.linalg.lobpcg
+scipy.sparse.linalg.lsmr,A,,"{sparse array, ndarray, LinearOperator}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.lsmr.html#scipy.sparse.linalg.lsmr
+scipy.sparse.linalg.lsqr,A,,"{sparse array, ndarray, LinearOperator}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.lsqr.html#scipy.sparse.linalg.lsqr
+scipy.sparse.linalg.minres,A,,"{sparse array, ndarray, LinearOperator}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.minres.html#scipy.sparse.linalg.minres
+scipy.sparse.linalg.minres,M,,"{sparse array, ndarray, LinearOperator}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.minres.html#scipy.sparse.linalg.minres
+scipy.sparse.linalg.minres,callback,callback(xk),function,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.minres.html#scipy.sparse.linalg.minres
+scipy.sparse.linalg.onenormest,A,,ndarray or other linear operator,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.onenormest.html#scipy.sparse.linalg.onenormest
+scipy.sparse.linalg.qmr,A,,"{sparse array, ndarray, LinearOperator}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.qmr.html#scipy.sparse.linalg.qmr
+scipy.sparse.linalg.qmr,M1,,"{sparse array, ndarray, LinearOperator}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.qmr.html#scipy.sparse.linalg.qmr
+scipy.sparse.linalg.qmr,M2,,"{sparse array, ndarray, LinearOperator}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.qmr.html#scipy.sparse.linalg.qmr
+scipy.sparse.linalg.qmr,callback,callback(xk),function,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.qmr.html#scipy.sparse.linalg.qmr
+scipy.sparse.linalg.svds,A,,"ndarray, sparse matrix, or LinearOperator",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.svds.html#scipy.sparse.linalg.svds
+scipy.sparse.linalg.svds(solver='arpack'),A,,sparse matrix or LinearOperator,https://docs.scipy.org/doc/scipy-1.18.0/reference/sparse.linalg.svds-arpack.html
+scipy.sparse.linalg.svds(solver='lobpcg'),A,,sparse matrix or LinearOperator,https://docs.scipy.org/doc/scipy-1.18.0/reference/sparse.linalg.svds-lobpcg.html
+scipy.sparse.linalg.svds(solver='propack'),A,,sparse matrix or LinearOperator,https://docs.scipy.org/doc/scipy-1.18.0/reference/sparse.linalg.svds-propack.html
+scipy.sparse.linalg.tfqmr,A,,"{sparse array, ndarray, LinearOperator}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.tfqmr.html#scipy.sparse.linalg.tfqmr
+scipy.sparse.linalg.tfqmr,M,,"{sparse array, ndarray, LinearOperator}",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.tfqmr.html#scipy.sparse.linalg.tfqmr
+scipy.sparse.linalg.tfqmr,callback,callback(xk),"function, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.tfqmr.html#scipy.sparse.linalg.tfqmr
+scipy.sparse.random,data_rvs,,"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.random.html#scipy.sparse.random
+scipy.sparse.random_array,data_sampler,,"callable, optional (default depends on dtype)",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.random_array.html#scipy.sparse.random_array
+scipy.spatial.distance.cdist,metric,,"str or callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.spatial.distance.cdist.html#scipy.spatial.distance.cdist
+scipy.spatial.distance.pdist,metric,,"str or function, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.spatial.distance.pdist.html#scipy.spatial.distance.pdist
+scipy.stats.MonteCarloMethod,rvs,,"callable or tuple of callables, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.MonteCarloMethod.html#scipy.stats.MonteCarloMethod
+scipy.stats.binned_statistic,statistic,,"str or callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.binned_statistic.html#scipy.stats.binned_statistic
+scipy.stats.binned_statistic_2d,statistic,,"str or callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.binned_statistic_2d.html#scipy.stats.binned_statistic_2d
+scipy.stats.binned_statistic_dd,statistic,,"str or callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.binned_statistic_dd.html#scipy.stats.binned_statistic_dd
+scipy.stats.bootstrap,statistic,,callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.bootstrap.html#scipy.stats.bootstrap
+scipy.stats.boxcox,optimizer,,"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.boxcox.html#scipy.stats.boxcox
+scipy.stats.boxcox_normmax,optimizer,,"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.boxcox_normmax.html#scipy.stats.boxcox_normmax
+scipy.stats.cramervonmises,cdf,"cdf(x, *args)",str or callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.cramervonmises.html#scipy.stats.cramervonmises
+scipy.stats.fit,optimizer,,"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.fit.html#scipy.stats.fit
+scipy.stats.gaussian_kde,bw_method,,"str, scalar or callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.gaussian_kde.html#scipy.stats.gaussian_kde
+scipy.stats.gaussian_kde.set_bandwidth,bw_method,,"str, scalar or callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.gaussian_kde.set_bandwidth.html#scipy.stats.gaussian_kde.set_bandwidth
+scipy.stats.goodness_of_fit,statistic,,"{""ad"", ""ks"", ""cvm"", ""filliben""} or callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.goodness_of_fit.html#scipy.stats.goodness_of_fit
+scipy.stats.ks_1samp,cdf,,callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.ks_1samp.html#scipy.stats.ks_1samp
+scipy.stats.kstest,cdf,,"str, array_like or callable",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.kstest.html#scipy.stats.kstest
+scipy.stats.kstest,rvs,,"str, array_like, or callable",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.kstest.html#scipy.stats.kstest
+scipy.stats.median_abs_deviation,center,"func(arr, axis)","callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.median_abs_deviation.html#scipy.stats.median_abs_deviation
+scipy.stats.monte_carlo_test,rvs,,callable or tuple of callables,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.monte_carlo_test.html#scipy.stats.monte_carlo_test
+scipy.stats.monte_carlo_test,statistic,statistic(sample),callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.monte_carlo_test.html#scipy.stats.monte_carlo_test
+scipy.stats.monte_carlo_test,statistic,"statistic(samples1, sample2)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.monte_carlo_test.html#scipy.stats.monte_carlo_test
+scipy.stats.mstats.ks_1samp,cdf,,str or callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.mstats.ks_1samp.html#scipy.stats.mstats.ks_1samp
+scipy.stats.mstats.kstest,data2,,"str, callable or array_like",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.mstats.kstest.html#scipy.stats.mstats.kstest
+scipy.stats.multiscale_graphcorr,compute_distance,compute_distance(x),"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.multiscale_graphcorr.html#scipy.stats.multiscale_graphcorr
+scipy.stats.multiscale_graphcorr,workers,"workers(func, iterable)","int or map-like callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.multiscale_graphcorr.html#scipy.stats.multiscale_graphcorr
+scipy.stats.permutation_test,statistic,statistic(*data),callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.permutation_test.html#scipy.stats.permutation_test
+scipy.stats.power,rvs,,callable or tuple of callables,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.power.html#scipy.stats.power
+scipy.stats.power,test,test(sample),callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.power.html#scipy.stats.power
+scipy.stats.power,test,"test(samples1, sample2)",callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.power.html#scipy.stats.power
+scipy.stats.qmc.geometric_discrepancy,metric,,"str or callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.qmc.geometric_discrepancy.html#scipy.stats.qmc.geometric_discrepancy
+scipy.stats.rv_continuous.expect,func,f(x),"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.rv_continuous.expect.html#scipy.stats.rv_continuous.expect
+scipy.stats.rv_discrete.expect,func,f(k),"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.rv_discrete.expect.html#scipy.stats.rv_discrete.expect
+scipy.stats.rv_histogram.expect,func,f(x),"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.rv_histogram.expect.html#scipy.stats.rv_histogram.expect
+scipy.stats.sampling.RatioUniforms,pdf,pdf(x),callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.sampling.RatioUniforms.html#scipy.stats.sampling.RatioUniforms
+scipy.stats.sobol_indices,func,func(x: ArrayLike),"callable or dict(str, array_like)",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.sobol_indices.html#scipy.stats.sobol_indices
+scipy.stats.sobol_indices,method,"func(f_A: np.ndarray, f_B: np.ndarray, f_AB: np.ndarray)","Callable or str, default: 'saltelli_2010'",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.sobol_indices.html#scipy.stats.sobol_indices
+scipy.stats.weightedtau,weigher,,"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.weightedtau.html#scipy.stats.weightedtau

@@ -1,0 +1,707 @@
+symbol,level,scope,flags,exceptions,skipped,xfail,warnings,dask_compute
+scipy.cluster.hierarchy.average,function,public,cpu_only jax_jit,,,,dask.array,
+scipy.cluster.hierarchy.centroid,function,public,cpu_only jax_jit,,,,dask.array,
+scipy.cluster.hierarchy.complete,function,public,cpu_only jax_jit,,,,dask.array,
+scipy.cluster.hierarchy.cophenet,function,public,cpu_only jax_jit,,,,dask.array,
+scipy.cluster.hierarchy.correspond,function,public,jax_jit,,,,,
+scipy.cluster.hierarchy.cut_tree,function,public,np_only jax_jit,,,,,
+scipy.cluster.hierarchy.dendrogram,function,public,cpu_only,,,,,True
+scipy.cluster.hierarchy.fcluster,function,public,cpu_only,,,,,True
+scipy.cluster.hierarchy.fclusterdata,function,public,cpu_only,,,,,True
+scipy.cluster.hierarchy.from_mlab_linkage,function,public,cpu_only jax_jit,,,,dask.array,
+scipy.cluster.hierarchy.inconsistent,function,public,cpu_only jax_jit,,,,dask.array,
+scipy.cluster.hierarchy.is_isomorphic,function,public,jax_jit,,,,,
+scipy.cluster.hierarchy.is_monotonic,function,public,jax_jit,,,,,
+scipy.cluster.hierarchy.is_valid_im,function,public,jax_jit,,,,dask.array jax.numpy,
+scipy.cluster.hierarchy.is_valid_linkage,function,public,jax_jit,,,,dask.array jax.numpy,
+scipy.cluster.hierarchy.leaders,function,public,cpu_only,,,,dask.array,
+scipy.cluster.hierarchy.leaves_list,function,public,cpu_only jax_jit,,,,dask.array,
+scipy.cluster.hierarchy.linkage,function,public,cpu_only jax_jit,,,,dask.array,
+scipy.cluster.hierarchy.maxRstat,function,public,cpu_only jax_jit,,,,dask.array,
+scipy.cluster.hierarchy.maxdists,function,public,cpu_only jax_jit,,,,dask.array,
+scipy.cluster.hierarchy.maxinconsts,function,public,cpu_only jax_jit,,,,dask.array,
+scipy.cluster.hierarchy.median,function,public,cpu_only jax_jit,,,,dask.array,
+scipy.cluster.hierarchy.num_obs_linkage,function,public,jax_jit,,,,,
+scipy.cluster.hierarchy.optimal_leaf_ordering,function,public,cpu_only jax_jit,,,,dask.array,
+scipy.cluster.hierarchy.set_link_color_palette,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.cluster.hierarchy.single,function,public,cpu_only jax_jit,,,,dask.array,
+scipy.cluster.hierarchy.to_mlab_linkage,function,public,jax_jit,,,,,
+scipy.cluster.hierarchy.to_tree,function,public,,,,,,True
+scipy.cluster.hierarchy.ward,function,public,cpu_only jax_jit,,,,dask.array,
+scipy.cluster.hierarchy.weighted,function,public,cpu_only jax_jit,,,,dask.array,
+scipy.cluster.vq.kmeans,function,public,cpu_only,,,,,True
+scipy.cluster.vq.kmeans2,function,public,cpu_only,,,,,True
+scipy.cluster.vq.vq,function,public,cpu_only,,,,,True
+scipy.cluster.vq.whiten,function,public,jax_jit,,,,,
+scipy.constants.convert_temperature,function,public,jax_jit,,,,,
+scipy.constants.find,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.constants.lambda2nu,function,public,jax_jit,,,,,
+scipy.constants.nu2lambda,function,public,jax_jit,,,,,
+scipy.constants.precision,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.constants.unit,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.constants.value,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.datasets.ascent,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.datasets.clear_cache,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.datasets.download_all,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.datasets.electrocardiogram,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.datasets.face,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.differentiate.derivative,function,public,,,array_api_strict dask.array,,,
+scipy.differentiate.hessian,function,public,,,array_api_strict dask.array,,,
+scipy.differentiate.jacobian,function,public,,,array_api_strict dask.array,,,
+scipy.fft.dct,function,public,cpu_only jax_jit,,jax.numpy,,,True
+scipy.fft.dctn,function,public,cpu_only jax_jit,,,,,True
+scipy.fft.dst,function,public,cpu_only jax_jit,,jax.numpy,,,True
+scipy.fft.dstn,function,public,cpu_only jax_jit,,,,,True
+scipy.fft.fft,function,public,jax_jit,,,,,True
+scipy.fft.fft2,function,public,jax_jit,,,,,True
+scipy.fft.fftfreq,function,public,jax_jit,,,,,
+scipy.fft.fftn,function,public,jax_jit,,,,,True
+scipy.fft.fftshift,function,public,jax_jit,,,,,
+scipy.fft.fht,function,public,jax_jit,,,,,True
+scipy.fft.fhtoffset,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.fft.get_workers,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.fft.hfft,function,public,jax_jit,,,,,True
+scipy.fft.hfft2,function,public,jax_jit,,,,,True
+scipy.fft.hfftn,function,public,jax_jit,,,,,True
+scipy.fft.idct,function,public,cpu_only jax_jit,,,,,True
+scipy.fft.idctn,function,public,cpu_only jax_jit,,,,,True
+scipy.fft.idst,function,public,cpu_only jax_jit,,,,,True
+scipy.fft.idstn,function,public,cpu_only jax_jit,,,,,True
+scipy.fft.ifft,function,public,jax_jit,,,,,True
+scipy.fft.ifft2,function,public,jax_jit,,,,,True
+scipy.fft.ifftn,function,public,jax_jit,,,,,True
+scipy.fft.ifftshift,function,public,jax_jit,,,,,
+scipy.fft.ifht,function,public,jax_jit,,,,,True
+scipy.fft.ihfft,function,public,jax_jit,,,,,True
+scipy.fft.ihfft2,function,public,jax_jit,,,,,True
+scipy.fft.ihfftn,function,public,jax_jit,,,,,True
+scipy.fft.irfft,function,public,jax_jit,,,,,True
+scipy.fft.irfft2,function,public,jax_jit,,,,,True
+scipy.fft.irfftn,function,public,jax_jit,,,,,True
+scipy.fft.next_fast_len,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.fft.prev_fast_len,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.fft.register_backend,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.fft.rfft,function,public,jax_jit,,,,,True
+scipy.fft.rfft2,function,public,jax_jit,,,,,True
+scipy.fft.rfftfreq,function,public,jax_jit,,,,,
+scipy.fft.rfftn,function,public,jax_jit,,,,,True
+scipy.fft.set_backend,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.fft.set_global_backend,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.fft.set_workers,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.fft.skip_backend,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.integrate.cubature,function,public,,,,,,True
+scipy.integrate.cumulative_simpson,function,public,jax_jit,,jax.numpy,,,1
+scipy.integrate.cumulative_trapezoid,function,public,jax_jit,,,,,
+scipy.integrate.dblquad,function,public,np_only jax_jit,,,,,
+scipy.integrate.fixed_quad,function,public,jax_jit,,,,,
+scipy.integrate.lebedev_rule,function,public,np_only jax_jit,,,,,
+scipy.integrate.newton_cotes,function,public,np_only jax_jit,,,,,
+scipy.integrate.nquad,function,public,np_only jax_jit,,,,,
+scipy.integrate.nsum,function,public,jax_jit,,torch array_api_strict jax.numpy dask.array,,,
+scipy.integrate.odeint,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.integrate.qmc_quad,function,public,,,dask.array,,,
+scipy.integrate.quad,function,public,np_only jax_jit,,,,,
+scipy.integrate.quad_vec,function,public,np_only jax_jit,,,,,
+scipy.integrate.romb,function,public,jax_jit,,,,,
+scipy.integrate.simpson,function,public,jax_jit,,,,,
+scipy.integrate.solve_bvp,function,public,np_only jax_jit,,,,,
+scipy.integrate.solve_ivp,function,public,np_only jax_jit,,,,,
+scipy.integrate.tanhsinh,function,public,jax_jit,,array_api_strict jax.numpy dask.array,,,
+scipy.integrate.tplquad,function,public,np_only jax_jit,,,,,
+scipy.integrate.trapezoid,function,public,jax_jit,,jax.numpy,,,
+scipy.interpolate.Akima1DInterpolator,function,public,cpu_only jax_jit,,,dask.array jax.numpy array_api_strict,,
+scipy.interpolate.BPoly,function,public,cpu_only,cupy,dask.array,,,
+scipy.interpolate.BSpline,function,public,cpu_only,cupy,dask.array,,,
+scipy.interpolate.BSpline.design_matrix,method,public,np_only jax_jit,,,,,
+scipy.interpolate.BSpline.from_power_basis,method,public,np_only jax_jit,,,,,
+scipy.interpolate.BSpline.insert_knot,method,public,cpu_only,,dask.array,,,
+scipy.interpolate.BivariateSpline,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.interpolate.CubicHermiteSpline,function,public,cpu_only,,dask.array,,,
+scipy.interpolate.CubicSpline,function,public,cpu_only,,dask.array,,,
+scipy.interpolate.InterpolatedUnivariateSpline,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.interpolate.LSQBivariateSpline,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.interpolate.LSQSphereBivariateSpline,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.interpolate.LSQUnivariateSpline,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.interpolate.NdBSpline,function,public,cpu_only,,dask.array,,,
+scipy.interpolate.PPoly,function,public,cpu_only,cupy,dask.array,,,
+scipy.interpolate.PPoly.roots,method,public,cpu_only,,dask.array,,,
+scipy.interpolate.PPoly.solve,method,public,cpu_only,,dask.array,,,
+scipy.interpolate.PchipInterpolator,function,public,np_only jax_jit,,,,,
+scipy.interpolate.RBFInterpolator,function,public,jax_jit,,dask.array array_api_strict,,,
+scipy.interpolate.Rbf,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.interpolate.RectBivariateSpline,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.interpolate.RectSphereBivariateSpline,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.interpolate.RegularGridInterpolator,function,public,cpu_only,,dask.array,,,
+scipy.interpolate.SmoothBivariateSpline,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.interpolate.SmoothSphereBivariateSpline,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.interpolate.UnivariateSpline,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.interpolate._fitpack2.SphereBivariateSpline,function,internal,np_only out_of_scope jax_jit,,,,,
+scipy.interpolate.approximate_taylor_polynomial,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.interpolate.bisplev,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.interpolate.bisplrep,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.interpolate.generate_knots,function,public,cpu_only,,,,,True
+scipy.interpolate.insert,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.interpolate.interp1d,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.interpolate.lagrange,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.interpolate.make_interp_spline,function,public,cpu_only,,,,,True
+scipy.interpolate.make_lsq_spline,function,public,cpu_only,,,,,True
+scipy.interpolate.make_smoothing_spline,function,public,cpu_only,,,,,True
+scipy.interpolate.make_splprep,function,public,cpu_only,,,,,True
+scipy.interpolate.make_splrep,function,public,cpu_only,,,,,True
+scipy.interpolate.pade,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.interpolate.spalde,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.interpolate.splantider,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.interpolate.splder,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.interpolate.splev,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.interpolate.splint,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.interpolate.splprep,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.interpolate.splrep,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.interpolate.sproot,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.linalg.block_diag,function,public,,,,,,2
+scipy.linalg.fiedler,function,public,jax_jit,,,,,
+scipy.linalg.orthogonal_procrustes,function,public,,,dask.array,,,
+scipy.ndimage.affine_transform,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.binary_closing,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.binary_dilation,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.binary_erosion,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.binary_fill_holes,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.binary_hit_or_miss,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.binary_opening,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.binary_propagation,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.black_tophat,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.center_of_mass,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.convolve,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.convolve1d,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.correlate,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.correlate1d,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.distance_transform_bf,function,public,cpu_only,,,,,True
+scipy.ndimage.distance_transform_cdt,function,public,cpu_only,,,,,True
+scipy.ndimage.distance_transform_edt,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.extrema,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.find_objects,function,public,cpu_only,,,,,True
+scipy.ndimage.fourier_ellipsoid,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.fourier_gaussian,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.fourier_shift,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.fourier_uniform,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.gaussian_filter,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.gaussian_filter1d,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.gaussian_gradient_magnitude,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.gaussian_laplace,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.generate_binary_structure,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.ndimage.generic_filter,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.generic_filter1d,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.generic_gradient_magnitude,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.generic_laplace,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.geometric_transform,function,public,cpu_only,,,,,True
+scipy.ndimage.grey_closing,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.grey_dilation,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.grey_erosion,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.grey_opening,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.histogram,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.iterate_structure,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.label,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.labeled_comprehension,function,public,np_only jax_jit,,,,,
+scipy.ndimage.laplace,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.map_coordinates,function,public,cpu_only jax_jit,cupy jax.numpy,,,,True
+scipy.ndimage.maximum,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.maximum_filter,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.maximum_filter1d,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.maximum_position,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.mean,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.median,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.median_filter,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.minimum,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.minimum_filter,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.minimum_filter1d,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.minimum_position,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.morphological_gradient,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.morphological_laplace,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.percentile_filter,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.prewitt,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.rank_filter,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.rotate,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.shift,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.sobel,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.spline_filter,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.spline_filter1d,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.standard_deviation,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.sum,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.sum_labels,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.uniform_filter,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.uniform_filter1d,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.value_indices,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.variance,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.vectorized_filter,function,public,cpu_only,,,,,True
+scipy.ndimage.watershed_ift,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.white_tophat,function,public,cpu_only,cupy,,,,True
+scipy.ndimage.zoom,function,public,cpu_only,cupy,,,,True
+scipy.optimize.elementwise.bracket_minimum,function,public,jax_jit,,dask.array array_api_strict jax.numpy torch,,,
+scipy.optimize.elementwise.bracket_root,function,public,jax_jit,,dask.array array_api_strict jax.numpy,,,
+scipy.optimize.elementwise.find_minimum,function,public,jax_jit,,dask.array array_api_strict jax.numpy,,,
+scipy.optimize.elementwise.find_root,function,public,jax_jit,,dask.array array_api_strict jax.numpy,,,
+scipy.optimize.rosen,function,public,jax_jit,,,,,
+scipy.optimize.rosen_der,function,public,jax_jit,,jax.numpy,,,
+scipy.optimize.rosen_hess,function,public,jax_jit,,,,,
+scipy.optimize.rosen_hess_prod,function,public,jax_jit,,jax.numpy,,,
+scipy.signal.BadCoefficients,function,public,np_only jax_jit,,,,,
+scipy.signal.CZT,function,public,np_only jax_jit,,,,,
+scipy.signal.ShortTimeFFT,function,public,np_only jax_jit,,,,,
+scipy.signal.StateSpace,function,public,np_only jax_jit,,,,,
+scipy.signal.TransferFunction,function,public,np_only jax_jit,,,,,
+scipy.signal.ZerosPolesGain,function,public,np_only jax_jit,,,,,
+scipy.signal.ZoomFFT,function,public,np_only jax_jit,,,,,
+scipy.signal.abcd_normalize,function,public,jax_jit,,,,,
+scipy.signal.argrelextrema,function,public,np_only jax_jit,,,,,
+scipy.signal.argrelmax,function,public,np_only jax_jit,,,,,
+scipy.signal.argrelmin,function,public,np_only jax_jit,,,,,
+scipy.signal.band_stop_obj,function,public,np_only jax_jit,,,,,
+scipy.signal.bessel,function,public,cpu_only,,,,,True
+scipy.signal.besselap,function,public,jax_jit,,,,,
+scipy.signal.bilinear,function,public,cpu_only,cupy,,,,True
+scipy.signal.bilinear_zpk,function,public,cpu_only,cupy torch,,,,True
+scipy.signal.bode,function,public,np_only jax_jit,,,,,
+scipy.signal.buttap,function,public,jax_jit,,,,,
+scipy.signal.butter,function,public,cpu_only,cupy,,,,True
+scipy.signal.buttord,function,public,cpu_only,cupy torch,,,,True
+scipy.signal.cheb1ap,function,public,jax_jit,,,,,
+scipy.signal.cheb1ord,function,public,cpu_only,cupy torch,,,,True
+scipy.signal.cheb2ap,function,public,jax_jit,,,,,
+scipy.signal.cheb2ord,function,public,cpu_only,cupy torch,,,,True
+scipy.signal.cheby1,function,public,cpu_only,cupy,,,,True
+scipy.signal.cheby2,function,public,cpu_only,cupy,,,,True
+scipy.signal.check_COLA,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.signal.check_NOLA,function,public,np_only jax_jit,,,,,
+scipy.signal.chirp,function,public,np_only jax_jit,,,,,
+scipy.signal.choose_conv_method,function,public,jax_jit,,,,,
+scipy.signal.closest_STFT_dual_window,function,public,np_only jax_jit,,,,,
+scipy.signal.coherence,function,public,np_only jax_jit,,,,,
+scipy.signal.cont2discrete,function,public,np_only jax_jit,cupy,,,,
+scipy.signal.convolve,function,public,cpu_only jax_jit,cupy jax.numpy,,,,True
+scipy.signal.convolve2d,function,public,cpu_only jax_jit,cupy jax.numpy,,,,True
+scipy.signal.correlate,function,public,cpu_only jax_jit,cupy jax.numpy,,,,True
+scipy.signal.correlate2d,function,public,cpu_only jax_jit,cupy jax.numpy,,,,True
+scipy.signal.correlation_lags,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.signal.csd,function,public,np_only jax_jit,,,,,
+scipy.signal.cspline1d,function,public,cpu_only,cupy,,,,True
+scipy.signal.cspline1d_eval,function,public,cpu_only,cupy,,,,True
+scipy.signal.cspline2d,function,public,cpu_only,cupy,,,,True
+scipy.signal.czt,function,public,np_only jax_jit,,,,,
+scipy.signal.czt_points,function,public,np_only jax_jit,,,,,
+scipy.signal.dbode,function,public,np_only jax_jit,,,,,
+scipy.signal.decimate,function,public,np_only jax_jit,cupy,,,,
+scipy.signal.deconvolve,function,public,cpu_only,cupy,,,,True
+scipy.signal.detrend,function,public,cpu_only jax_jit,cupy jax.numpy,,,,True
+scipy.signal.dfreqresp,function,public,np_only jax_jit,,,,,
+scipy.signal.dimpulse,function,public,np_only jax_jit,cupy,,,,
+scipy.signal.dlsim,function,public,np_only jax_jit,,,,,
+scipy.signal.dlti,function,public,np_only jax_jit,,,,,
+scipy.signal.dstep,function,public,np_only jax_jit,,,,,
+scipy.signal.ellip,function,public,cpu_only,cupy,,,,True
+scipy.signal.ellipap,function,public,jax_jit,,,,,
+scipy.signal.ellipord,function,public,cpu_only,cupy,,,,True
+scipy.signal.envelope,function,public,jax_jit,,,,,
+scipy.signal.fftconvolve,function,public,cpu_only jax_jit,cupy jax.numpy torch,,,,
+scipy.signal.filtfilt,function,public,jax_jit,,,,,
+scipy.signal.find_peaks,function,public,np_only jax_jit,,,,,
+scipy.signal.find_peaks_cwt,function,public,np_only jax_jit,,,,,
+scipy.signal.findfreqs,function,public,cpu_only,cupy torch,,,,True
+scipy.signal.firls,function,public,cpu_only,,,,,True
+scipy.signal.firwin,function,public,cpu_only,cupy torch,,,,True
+scipy.signal.firwin2,function,public,cpu_only,cupy,,,,True
+scipy.signal.firwin_2d,function,public,np_only jax_jit,,,,,
+scipy.signal.freqresp,function,public,np_only jax_jit,,,,,
+scipy.signal.freqs,function,public,cpu_only,cupy torch,,,,True
+scipy.signal.freqs_zpk,function,public,cpu_only,cupy torch,,,,True
+scipy.signal.freqz,function,public,cpu_only,cupy torch,,,,True
+scipy.signal.freqz_sos,function,public,cpu_only,cupy torch,,,,True
+scipy.signal.freqz_zpk,function,public,jax_jit,,,,,
+scipy.signal.gammatone,function,public,jax_jit,,,,,
+scipy.signal.gauss_spline,function,public,jax_jit,,,,,
+scipy.signal.gausspulse,function,public,np_only jax_jit,,,,,
+scipy.signal.get_window,function,public,jax_jit,,,,,
+scipy.signal.group_delay,function,public,cpu_only,cupy,,,,True
+scipy.signal.hilbert,function,public,jax_jit,,,,,
+scipy.signal.hilbert2,function,public,jax_jit,,,,,
+scipy.signal.iircomb,function,public,jax_jit,,,jax.numpy,,
+scipy.signal.iirdesign,function,public,np_only jax_jit,,,,,
+scipy.signal.iirfilter,function,public,cpu_only,cupy torch,,,,True
+scipy.signal.iirnotch,function,public,jax_jit,,,,,
+scipy.signal.iirpeak,function,public,jax_jit,,,,,
+scipy.signal.impulse,function,public,jax_jit,,,,,
+scipy.signal.invres,function,public,np_only jax_jit,cupy,,,,
+scipy.signal.invresz,function,public,np_only jax_jit,cupy,,,,
+scipy.signal.istft,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.signal.kaiser_atten,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.signal.kaiser_beta,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.signal.kaiserord,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.signal.lfilter,function,public,cpu_only,cupy,,,,True
+scipy.signal.lfilter_zi,function,public,cpu_only,,,,,True
+scipy.signal.lfiltic,function,public,cpu_only jax_jit,cupy,,,,True
+scipy.signal.lombscargle,function,public,np_only jax_jit,,,,,
+scipy.signal.lp2bp,function,public,cpu_only,cupy torch,,,,True
+scipy.signal.lp2bp_zpk,function,public,cpu_only,cupy torch,,,,True
+scipy.signal.lp2bs,function,public,cpu_only,cupy torch,,,,True
+scipy.signal.lp2bs_zpk,function,public,cpu_only,cupy torch,,,,True
+scipy.signal.lp2hp,function,public,cpu_only,cupy torch,,,,True
+scipy.signal.lp2hp_zpk,function,public,cpu_only,cupy torch,,,,True
+scipy.signal.lp2lp,function,public,cpu_only,cupy torch,,,,True
+scipy.signal.lp2lp_zpk,function,public,cpu_only,cupy torch,,,,True
+scipy.signal.lsim,function,public,np_only jax_jit,,,,,
+scipy.signal.lti,function,public,np_only jax_jit,,,,,
+scipy.signal.max_len_seq,function,public,np_only jax_jit,,,,,
+scipy.signal.medfilt,function,public,cpu_only,cupy,,,,True
+scipy.signal.medfilt2d,function,public,cpu_only,cupy,,,,True
+scipy.signal.minimum_phase,function,public,cpu_only,cupy torch,,,,True
+scipy.signal.normalize,function,public,cpu_only,cupy torch,,,,True
+scipy.signal.oaconvolve,function,public,cpu_only jax_jit,cupy torch,,dask.array,,
+scipy.signal.order_filter,function,public,cpu_only,cupy,,,,True
+scipy.signal.peak_prominences,function,public,np_only jax_jit,,,,,
+scipy.signal.peak_widths,function,public,np_only jax_jit,,,,,
+scipy.signal.periodogram,function,public,np_only jax_jit,,,,,
+scipy.signal.place_poles,function,public,np_only jax_jit,,,,,
+scipy.signal.qspline1d,function,public,cpu_only,cupy,,,,True
+scipy.signal.qspline1d_eval,function,public,cpu_only,cupy,,,,True
+scipy.signal.qspline2d,function,public,np_only jax_jit,cupy,,,,
+scipy.signal.remez,function,public,cpu_only,,,,,True
+scipy.signal.resample,function,public,cpu_only jax_jit,cupy,dask.array jax.numpy,,,
+scipy.signal.resample_poly,function,public,cpu_only,cupy,dask.array,,,
+scipy.signal.residue,function,public,np_only jax_jit,cupy,,,,
+scipy.signal.residuez,function,public,np_only jax_jit,cupy,,,,
+scipy.signal.savgol_coeffs,function,public,jax_jit,,,,,
+scipy.signal.savgol_filter,function,public,cpu_only,cupy,,,,
+scipy.signal.sawtooth,function,public,,,dask.array,,,
+scipy.signal.sepfir2d,function,public,np_only jax_jit,,,,,
+scipy.signal.sos2tf,function,public,cpu_only,cupy,,,,True
+scipy.signal.sos2zpk,function,public,cpu_only,cupy,,,,True
+scipy.signal.sosfilt,function,public,cpu_only,cupy,,,,True
+scipy.signal.sosfilt_zi,function,public,cpu_only,,,,,True
+scipy.signal.sosfiltfilt,function,public,cpu_only jax_jit,cupy,dask.array torch jax.numpy,,,
+scipy.signal.sosfreqz,function,public,cpu_only,cupy torch,,,,True
+scipy.signal.spectrogram,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.signal.spline_filter,function,public,cpu_only,cupy,,,,True
+scipy.signal.square,function,public,jax_jit,,,,,
+scipy.signal.ss2tf,function,public,np_only jax_jit,,,,,
+scipy.signal.ss2zpk,function,public,np_only jax_jit,,,,,
+scipy.signal.step,function,public,np_only jax_jit,,,,,
+scipy.signal.stft,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.signal.sweep_poly,function,public,np_only jax_jit,,,,,
+scipy.signal.symiirorder1,function,public,np_only jax_jit,,,,,
+scipy.signal.symiirorder2,function,public,np_only jax_jit,,,,,
+scipy.signal.tf2sos,function,public,cpu_only,cupy,,,,True
+scipy.signal.tf2ss,function,public,np_only jax_jit,,,,,
+scipy.signal.tf2zpk,function,public,cpu_only,cupy,,,,True
+scipy.signal.unique_roots,function,public,np_only jax_jit,cupy,,,,
+scipy.signal.unit_impulse,function,public,np_only jax_jit,,,,,
+scipy.signal.upfirdn,function,public,cpu_only,cupy,,,,True
+scipy.signal.vectorstrength,function,public,cpu_only,cupy torch,,,,True
+scipy.signal.welch,function,public,np_only jax_jit,,,,,
+scipy.signal.whittaker_henderson,function,public,np_only jax_jit,,,,,
+scipy.signal.wiener,function,public,cpu_only,cupy jax.numpy,,,,True
+scipy.signal.windows.barthann,function,public,jax_jit,,,,,
+scipy.signal.windows.bartlett,function,public,jax_jit,,,,,
+scipy.signal.windows.blackman,function,public,jax_jit,,,,,
+scipy.signal.windows.blackmanharris,function,public,jax_jit,,,,,
+scipy.signal.windows.bohman,function,public,jax_jit,,,,,
+scipy.signal.windows.boxcar,function,public,jax_jit,,,,,
+scipy.signal.windows.chebwin,function,public,jax_jit,,jax.numpy dask.array,,,
+scipy.signal.windows.cosine,function,public,jax_jit,,,,,
+scipy.signal.windows.dpss,function,public,np_only jax_jit,,,,,
+scipy.signal.windows.exponential,function,public,jax_jit,,,,,
+scipy.signal.windows.flattop,function,public,jax_jit,,,,,
+scipy.signal.windows.gaussian,function,public,jax_jit,,,,,
+scipy.signal.windows.general_cosine,function,public,jax_jit,,,,,
+scipy.signal.windows.general_gaussian,function,public,jax_jit,,,,,
+scipy.signal.windows.general_hamming,function,public,jax_jit,,,,,
+scipy.signal.windows.get_window,function,public,jax_jit,,,,,
+scipy.signal.windows.hamming,function,public,jax_jit,,,,,
+scipy.signal.windows.hann,function,public,jax_jit,,,,,
+scipy.signal.windows.kaiser,function,public,jax_jit,,,,,
+scipy.signal.windows.kaiser_bessel_derived,function,public,jax_jit,,,,,
+scipy.signal.windows.lanczos,function,public,jax_jit,,,,,
+scipy.signal.windows.nuttall,function,public,jax_jit,,,,,
+scipy.signal.windows.parzen,function,public,jax_jit,,,,,
+scipy.signal.windows.taylor,function,public,jax_jit,,jax.numpy,,,
+scipy.signal.windows.triang,function,public,jax_jit,,,,,
+scipy.signal.windows.tukey,function,public,jax_jit,,,,,
+scipy.signal.zoom_fft,function,public,np_only jax_jit,,,,,
+scipy.signal.zpk2sos,function,public,cpu_only,cupy,,,,True
+scipy.signal.zpk2ss,function,public,np_only jax_jit,,,,,
+scipy.signal.zpk2tf,function,public,cpu_only,cupy,,,,True
+scipy.sparse.linalg.LinearOperator,function,public,jax_jit,,,,,
+scipy.sparse.linalg.aslinearoperator,function,public,jax_jit,,,,,
+scipy.sparse.linalg.bicg,function,public,np_only jax_jit,,,,,
+scipy.sparse.linalg.bicgstab,function,public,np_only jax_jit,,,,,
+scipy.sparse.linalg.cg,function,public,np_only jax_jit,,,,,
+scipy.sparse.linalg.cgs,function,public,np_only jax_jit,,,,,
+scipy.sparse.linalg.gcrotmk,function,public,np_only jax_jit,,,,,
+scipy.sparse.linalg.gmres,function,public,np_only jax_jit,,,,,
+scipy.sparse.linalg.lgmres,function,public,np_only jax_jit,,,,,
+scipy.sparse.linalg.minres,function,public,np_only jax_jit,,,,,
+scipy.sparse.linalg.qmr,function,public,np_only jax_jit,,,,,
+scipy.sparse.linalg.tfqmr,function,public,np_only jax_jit,,,,,
+scipy.spatial.distance_matrix,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.spatial.minkowski_distance,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.spatial.minkowski_distance_p,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.spatial.transform.RigidTransform,function,public,jax_jit,,dask.array,,,
+scipy.spatial.transform.RigidTransform.__getitem__,method,public,,,dask.array,,,
+scipy.spatial.transform.RigidTransform.__init__,method,public,,,dask.array,,,
+scipy.spatial.transform.RigidTransform.__setitem__,method,public,,,dask.array,,,
+scipy.spatial.transform.RigidTransform.apply,method,public,jax_jit,,dask.array cupy,,,
+scipy.spatial.transform.RigidTransform.from_matrix,method,public,,,dask.array,,,
+scipy.spatial.transform.Rotation,function,public,jax_jit,,dask.array,,,
+scipy.spatial.transform.Rotation.__getitem__,method,public,,,dask.array,,,
+scipy.spatial.transform.Rotation.__init__,method,public,,,dask.array,,,
+scipy.spatial.transform.Rotation.__setitem__,method,public,,,dask.array,,,
+scipy.spatial.transform.Rotation.align_vectors,method,public,jax_jit,,dask.array cupy,,,
+scipy.spatial.transform.Rotation.apply,method,public,jax_jit,,dask.array cupy,,,
+scipy.spatial.transform.Rotation.as_davenport,method,public,jax_jit,,dask.array cupy,,,
+scipy.spatial.transform.Slerp,function,public,jax_jit,,dask.array,,,
+scipy.spatial.transform.Slerp.__init__,method,public,,,dask.array,,,
+scipy.spatial.transform._rigid_transform.normalize_dual_quaternion,function,internal,jax_jit,,,,,
+scipy.spatial.tsearch,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.special.bdtr,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.bdtrc,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.bdtri,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.betainc,function,public,cpu_only jax_jit,jax.numpy cupy,,,,
+scipy.special.betaincc,function,public,cpu_only jax_jit,jax.numpy cupy,,,,
+scipy.special.betaincinv,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.betaln,function,public,cpu_only jax_jit,cupy jax.numpy,,,,
+scipy.special.binom,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.boxcox,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.boxcox1p,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.cbrt,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.chdtr,function,public,jax_jit,,,,,
+scipy.special.chdtrc,function,public,jax_jit,,,,,
+scipy.special.chdtri,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.cosdg,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.cosm1,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.cotdg,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.digamma,function,public,jax_jit,,,,,
+scipy.special.ellipk,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.ellipkm1,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.entr,function,public,jax_jit,,,,,
+scipy.special.erf,function,public,jax_jit,,,,,
+scipy.special.erfc,function,public,jax_jit,,,,,
+scipy.special.erfcx,function,public,cpu_only jax_jit,cupy torch,,,,
+scipy.special.erfinv,function,public,jax_jit,,,,,
+scipy.special.exp1,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.exp10,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.exp2,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.expi,function,public,cpu_only jax_jit,cupy jax.numpy,,,,
+scipy.special.expit,function,public,jax_jit,,,,,
+scipy.special.expn,function,public,cpu_only jax_jit,cupy jax.numpy,,,,
+scipy.special.exprel,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.fdtr,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.fdtrc,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.fdtri,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.gamma,function,public,cpu_only jax_jit,cupy jax.numpy,,,,
+scipy.special.gammainc,function,public,jax_jit,,,,,
+scipy.special.gammaincc,function,public,jax_jit,,,,,
+scipy.special.gammainccinv,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.gammaincinv,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.gammaln,function,public,jax_jit,,,,,
+scipy.special.gammasgn,function,public,cpu_only jax_jit,cupy jax.numpy,,,,
+scipy.special.gdtr,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.gdtrc,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.huber,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.hyp1f1,function,public,cpu_only jax_jit,jax.numpy,,,,
+scipy.special.i0,function,public,jax_jit,,,,,
+scipy.special.i0e,function,public,jax_jit,,,,,
+scipy.special.i1,function,public,jax_jit,,,,,
+scipy.special.i1e,function,public,jax_jit,,,,,
+scipy.special.inv_boxcox,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.inv_boxcox1p,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.j0,function,public,cpu_only jax_jit,cupy torch,,,,
+scipy.special.j1,function,public,cpu_only jax_jit,cupy torch,,,,
+scipy.special.k0,function,public,cpu_only jax_jit,cupy torch,,,,
+scipy.special.k0e,function,public,cpu_only jax_jit,cupy torch,,,,
+scipy.special.k1,function,public,cpu_only jax_jit,cupy torch,,,,
+scipy.special.k1e,function,public,cpu_only jax_jit,cupy torch,,,,
+scipy.special.kl_div,function,public,cpu_only jax_jit,cupy jax.numpy,,,,
+scipy.special.log_ndtr,function,public,jax_jit,,,,,
+scipy.special.log_softmax,function,public,jax_jit,,,,,
+scipy.special.loggamma,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.logit,function,public,jax_jit,,,,,
+scipy.special.logsumexp,function,public,jax_jit,,,,,
+scipy.special.lpmv,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.multigammaln,function,public,jax_jit,,,,,
+scipy.special.nbdtr,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.nbdtrc,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.nbdtri,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.ndtr,function,public,jax_jit,,,,,
+scipy.special.ndtri,function,public,jax_jit,,,,,
+scipy.special.pdtr,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.pdtrc,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.pdtri,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.poch,function,public,cpu_only jax_jit,cupy jax.numpy,,,,
+scipy.special.polygamma,function,public,jax_jit,,,,,
+scipy.special.pseudo_huber,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.psi,function,public,jax_jit,,,,,
+scipy.special.radian,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.rel_entr,function,public,jax_jit,,,,,
+scipy.special.rgamma,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.sinc,function,public,cpu_only jax_jit,cupy torch,,,,
+scipy.special.sindg,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.softmax,function,public,jax_jit,,,,,
+scipy.special.spence,function,public,cpu_only jax_jit,jax.numpy,,,,
+scipy.special.stdtr,function,public,cpu_only jax_jit,jax.numpy cupy,,,,
+scipy.special.stdtrit,function,public,cpu_only jax_jit,cupy,jax.numpy,,,
+scipy.special.tandg,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.xlog1py,function,public,jax_jit,,,,,
+scipy.special.xlogy,function,public,jax_jit,,,,,
+scipy.special.y0,function,public,cpu_only jax_jit,cupy torch,,,,
+scipy.special.y1,function,public,cpu_only jax_jit,cupy torch,,,,
+scipy.special.yn,function,public,cpu_only jax_jit,cupy,,,,
+scipy.special.zeta,function,public,jax_jit,,,,,
+scipy.special.zetac,function,public,cpu_only jax_jit,cupy,,,,
+scipy.stats._axis_nan_policy._broadcast_concatenate,function,internal,jax_jit,,,,,
+scipy.stats._quantile._xp_searchsorted,function,internal,jax_jit,,dask.array,,,
+scipy.stats._stats_py._xp_mean,function,internal,jax_jit,,,,,
+scipy.stats._stats_py._xp_var,function,internal,jax_jit,,,,,
+scipy.stats.abs,function,public,np_only jax_jit,,,,,
+scipy.stats.alexandergovern,function,public,jax_jit marray,,,,,
+scipy.stats.anderson,function,public,np_only jax_jit,,,,,
+scipy.stats.anderson_ksamp,function,public,np_only jax_jit,,,,,
+scipy.stats.ansari,function,public,cpu_only jax_jit,,dask.array,,,
+scipy.stats.barnard_exact,function,public,np_only jax_jit,,,,,
+scipy.stats.bartlett,function,public,jax_jit marray,,,,,
+scipy.stats.bayes_mvs,function,public,np_only jax_jit,,,,,
+scipy.stats.binned_statistic,function,public,np_only jax_jit,,,,,
+scipy.stats.binned_statistic_2d,function,public,np_only jax_jit,,,,,
+scipy.stats.binned_statistic_dd,function,public,np_only jax_jit,,,,,
+scipy.stats.binomtest,function,public,cpu_only jax_jit,,dask.array,,,
+scipy.stats.bootstrap,function,public,,,dask.array,,,
+scipy.stats.boschloo_exact,function,public,np_only jax_jit,,,,,
+scipy.stats.boxcox,function,public,np_only jax_jit,,,,,
+scipy.stats.boxcox_llf,function,public,jax_jit,,,,,
+scipy.stats.boxcox_normmax,function,public,np_only jax_jit,,,,,
+scipy.stats.boxcox_normplot,function,public,np_only jax_jit,,,,,
+scipy.stats.brunnermunzel,function,public,cpu_only jax_jit marray,,dask.array,,,
+scipy.stats.bws_test,function,public,jax_jit,,dask.array,,,
+scipy.stats.chatterjeexi,function,public,jax_jit,,dask.array,,,
+scipy.stats.chi2_contingency,function,public,np_only jax_jit,,,,,
+scipy.stats.chisquare,function,public,jax_jit marray,,,,,
+scipy.stats.circmean,function,public,jax_jit marray,,,,,
+scipy.stats.circstd,function,public,jax_jit marray,,,,,
+scipy.stats.circvar,function,public,jax_jit marray,,,,,
+scipy.stats.combine_pvalues,function,public,cpu_only jax_jit marray,cupy jax.numpy,,,,
+scipy.stats.contingency.association,function,public,np_only jax_jit,,,,,
+scipy.stats.contingency.chi2_contingency,function,public,np_only jax_jit,,,,,
+scipy.stats.contingency.expected_freq,function,public,np_only jax_jit,,,,,
+scipy.stats.contingency.margins,function,public,np_only jax_jit,,,,,
+scipy.stats.cramervonmises,function,public,cpu_only marray,,dask.array,,,
+scipy.stats.cramervonmises_2samp,function,public,cpu_only marray,,dask.array,,,
+scipy.stats.cumfreq,function,public,jax_jit,,dask.array,,,
+scipy.stats.describe,function,public,jax_jit marray,,,,,
+scipy.stats.differential_entropy,function,public,jax_jit,,,,,
+scipy.stats.directional_stats,function,public,jax_jit marray,,,,,
+scipy.stats.distributions.entropy,function,public,jax_jit marray,,,,,
+scipy.stats.dunnett,function,public,np_only jax_jit,,,,,
+scipy.stats.ecdf,function,public,np_only jax_jit,,,,,
+scipy.stats.energy_distance,function,public,np_only jax_jit,,,,,
+scipy.stats.entropy,function,public,jax_jit marray,,,,,
+scipy.stats.epps_singleton_2samp,function,public,jax_jit,,dask.array,,,
+scipy.stats.estimated_cdf,function,public,jax_jit marray,,dask.array,,,
+scipy.stats.exp,function,public,np_only jax_jit,,,,,
+scipy.stats.expectile,function,public,jax_jit marray,,dask.array array_api_strict jax.numpy,,,
+scipy.stats.f_oneway,function,public,cpu_only jax_jit marray,cupy,,,,
+scipy.stats.false_discovery_control,function,public,jax_jit,,dask.array,,,
+scipy.stats.fisher_exact,function,public,np_only jax_jit,,,,,
+scipy.stats.fit,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.stats.fligner,function,public,jax_jit marray,,dask.array,,,
+scipy.stats.friedmanchisquare,function,public,jax_jit marray,,dask.array,,,
+scipy.stats.gmean,function,public,jax_jit marray,,,,,
+scipy.stats.goodness_of_fit,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.stats.gstd,function,public,jax_jit marray,,,,,
+scipy.stats.gzscore,function,public,jax_jit marray,,,,,
+scipy.stats.hmean,function,public,jax_jit marray,,,,,
+scipy.stats.iqr,function,public,jax_jit marray,,dask.array,,,
+scipy.stats.jarque_bera,function,public,jax_jit marray,,,,,
+scipy.stats.kendalltau,function,public,cpu_only marray,,,,,2
+scipy.stats.kruskal,function,public,jax_jit marray,,dask.array,,,
+scipy.stats.ks_1samp,function,public,cpu_only marray,,dask.array,,,
+scipy.stats.ks_2samp,function,public,cpu_only marray,,dask.array,,,
+scipy.stats.kstat,function,public,jax_jit marray,,,,,
+scipy.stats.kstatvar,function,public,jax_jit marray,,,,,
+scipy.stats.kstest,function,public,cpu_only marray,,dask.array,,,
+scipy.stats.kurtosis,function,public,jax_jit marray,,,,,
+scipy.stats.kurtosistest,function,public,jax_jit marray,,,,,
+scipy.stats.levene,function,public,cpu_only jax_jit marray,cupy,,,,
+scipy.stats.linregress,function,public,cpu_only jax_jit marray,cupy jax.numpy,dask.array,,,
+scipy.stats.lmoment,function,public,cpu_only jax_jit,cupy jax.numpy,dask.array,,,
+scipy.stats.log,function,public,np_only jax_jit,,,,,
+scipy.stats.logrank,function,public,np_only jax_jit,,,,,
+scipy.stats.make_distribution,function,public,np_only jax_jit,,,,,
+scipy.stats.mannwhitneyu,function,public,cpu_only marray,,dask.array,,,
+scipy.stats.median_abs_deviation,function,public,jax_jit marray,,dask.array,,,
+scipy.stats.median_test,function,public,np_only jax_jit,,,,,
+scipy.stats.mode,function,public,marray,,dask.array cupy,,,
+scipy.stats.moment,function,public,jax_jit marray,,dask.array,,,
+scipy.stats.monte_carlo_test,function,public,jax_jit,,,,,
+scipy.stats.mood,function,public,jax_jit,,dask.array,,,
+scipy.stats.mstats.chisquare,function,public,jax_jit marray,,,,,
+scipy.stats.mstats.gmean,function,public,jax_jit marray,,,,,
+scipy.stats.mstats.hmean,function,public,jax_jit marray,,,,,
+scipy.stats.mstats.zmap,function,public,jax_jit marray,,,,,
+scipy.stats.mstats.zscore,function,public,jax_jit marray,,,,,
+scipy.stats.multiscale_graphcorr,function,public,np_only jax_jit,,,,,
+scipy.stats.mvsdist,function,public,np_only jax_jit,,,,,
+scipy.stats.normaltest,function,public,jax_jit marray,,,,,
+scipy.stats.obrientransform,function,public,jax_jit,,,,,
+scipy.stats.order_statistic,function,public,np_only jax_jit,,,,,
+scipy.stats.page_trend_test,function,public,np_only jax_jit,,,,,
+scipy.stats.pearsonr,function,public,cpu_only jax_jit marray,cupy jax.numpy,,,,
+scipy.stats.percentileofscore,function,public,np_only jax_jit,,,,,
+scipy.stats.permutation_test,function,public,jax_jit,,dask.array,,,
+scipy.stats.pmean,function,public,jax_jit marray,,,,,
+scipy.stats.pointbiserialr,function,public,cpu_only jax_jit marray,cupy jax.numpy,,,,
+scipy.stats.poisson_means_test,function,public,np_only jax_jit,,,,,
+scipy.stats.power,function,public,,,dask.array,,,
+scipy.stats.power_divergence,function,public,jax_jit marray,,,,,
+scipy.stats.ppcc_max,function,public,np_only jax_jit,,,,,
+scipy.stats.ppcc_plot,function,public,np_only jax_jit,,,,,
+scipy.stats.probplot,function,public,np_only jax_jit,,,,,
+scipy.stats.quantile,function,public,jax_jit marray,,dask.array,,,
+scipy.stats.quantile_test,function,public,cpu_only jax_jit,,dask.array,,,
+scipy.stats.rankdata,function,public,jax_jit marray,,dask.array,,,
+scipy.stats.ranksums,function,public,np_only out_of_scope jax_jit,,,,,
+scipy.stats.relfreq,function,public,jax_jit,,dask.array,,,
+scipy.stats.scoreatpercentile,function,public,np_only jax_jit,,,,,
+scipy.stats.sem,function,public,jax_jit marray,,,,,
+scipy.stats.shapiro,function,public,jax_jit,,,,,
+scipy.stats.siegelslopes,function,public,jax_jit marray,,dask.array jax.numpy,,,
+scipy.stats.sigmaclip,function,public,,,dask.array,,,
+scipy.stats.skew,function,public,jax_jit marray,,,,,
+scipy.stats.skewtest,function,public,jax_jit marray,,,,,
+scipy.stats.sobol_indices,function,public,np_only jax_jit,,,,,
+scipy.stats.somersd,function,public,np_only jax_jit,,,,,
+scipy.stats.spearmanr,function,public,np_only jax_jit,,,,,
+scipy.stats.spearmanrho,function,public,cpu_only jax_jit marray,jax.numpy,dask.array,,,
+scipy.stats.theilslopes,function,public,jax_jit marray,,dask.array jax.numpy,,,
+scipy.stats.tiecorrect,function,public,np_only jax_jit,,,,,
+scipy.stats.tmax,function,public,jax_jit marray,,,,,
+scipy.stats.tmean,function,public,jax_jit marray,,,,,
+scipy.stats.tmin,function,public,jax_jit marray,,,,,
+scipy.stats.trim1,function,public,np_only jax_jit,,,,,
+scipy.stats.trim_mean,function,public,jax_jit marray,,,,,
+scipy.stats.trimboth,function,public,np_only jax_jit,,,,,
+scipy.stats.truncate,function,public,np_only jax_jit,,,,,
+scipy.stats.tsem,function,public,jax_jit marray,,,,,
+scipy.stats.tstd,function,public,jax_jit marray,,,,,
+scipy.stats.ttest_1samp,function,public,cpu_only jax_jit marray,cupy jax.numpy,,,,
+scipy.stats.ttest_ind,function,public,cpu_only jax_jit marray,cupy jax.numpy,,,,
+scipy.stats.ttest_ind_from_stats,function,public,cpu_only jax_jit marray,cupy jax.numpy,,,,
+scipy.stats.ttest_rel,function,public,cpu_only jax_jit marray,cupy jax.numpy,,,,
+scipy.stats.tukey_hsd,function,public,np_only jax_jit,,,,,
+scipy.stats.tvar,function,public,jax_jit marray,,,,,
+scipy.stats.variation,function,public,jax_jit marray,,,,,
+scipy.stats.wasserstein_distance,function,public,np_only jax_jit,,,,,
+scipy.stats.wasserstein_distance_nd,function,public,np_only jax_jit,,,,,
+scipy.stats.weightedtau,function,public,np_only jax_jit,,,,,
+scipy.stats.wilcoxon,function,public,cpu_only jax_jit marray,,dask.array,,,
+scipy.stats.yeojohnson,function,public,np_only jax_jit,,,,,
+scipy.stats.yeojohnson_llf,function,public,jax_jit,,dask.array,,,
+scipy.stats.yeojohnson_normmax,function,public,np_only jax_jit,,,,,
+scipy.stats.yeojohnson_normplot,function,public,np_only jax_jit,,,,,
+scipy.stats.zmap,function,public,jax_jit marray,,,,,
+scipy.stats.zscore,function,public,jax_jit marray,,,,,

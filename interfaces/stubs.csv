@@ -1,0 +1,571 @@
+module,spelling,kind,declaration,symbol,relation,source
+scipy.linalg._cythonized_array_utils,ishermitian,function,"(a: NDArray[Any], atol: None | float=..., rtol: None | float=...) -> bool",scipy.linalg.ishermitian,indexed,scipy/linalg/_cythonized_array_utils.pyi#L10
+scipy.linalg._cythonized_array_utils,issymmetric,function,"(a: NDArray[Any], atol: None | float=..., rtol: None | float=...) -> bool",scipy.linalg.issymmetric,indexed,scipy/linalg/_cythonized_array_utils.pyi#L4
+scipy.signal._spline,ComplexArray,assignment,NDArray[np.complex64] | NDArray[np.complex128],,support,scipy/signal/_spline.pyi#L6
+scipy.signal._spline,FloatingArray,assignment,NDArray[np.float32] | NDArray[np.float64],,support,scipy/signal/_spline.pyi#L5
+scipy.signal._spline,FloatingComplexArray,assignment,FloatingArray | ComplexArray,,support,scipy/signal/_spline.pyi#L7
+scipy.signal._spline,sepfir2d,function,"(input: FloatingComplexArray, hrow: FloatingComplexArray, hcol: FloatingComplexArray) -> FloatingComplexArray",scipy.signal.sepfir2d,indexed,scipy/signal/_spline.pyi#L31
+scipy.signal._spline,symiirorder1_ic,function,"(signal: FloatingComplexArray, c0: float, z1: float, precision: float) -> FloatingComplexArray",,support,scipy/signal/_spline.pyi#L10
+scipy.signal._spline,symiirorder2_ic_bwd,function,"(signal: FloatingArray, r: float, omega: float, precision: float) -> FloatingArray",,support,scipy/signal/_spline.pyi#L24
+scipy.signal._spline,symiirorder2_ic_fwd,function,"(signal: FloatingArray, r: float, omega: float, precision: float) -> FloatingArray",,support,scipy/signal/_spline.pyi#L17
+scipy.spatial._qhull,ConvexHull,class,_QhullUser,scipy.spatial.ConvexHull,indexed,scipy/spatial/_qhull.pyi#L136
+scipy.spatial._qhull,ConvexHull.__init__,method,"(self, points: ArrayLike, incremental: bool=..., qhull_options: None | str=...) -> None",scipy.spatial.ConvexHull.__init__,indexed,scipy/spatial/_qhull.pyi#L146
+scipy.spatial._qhull,ConvexHull._update,method,"(self, qhull: _Qhull) -> None",,unmatched member,scipy/spatial/_qhull.pyi#L152
+scipy.spatial._qhull,ConvexHull.add_points,method,"(self, points: ArrayLike, restart: bool=...) -> None",scipy.spatial.ConvexHull.add_points,indexed,scipy/spatial/_qhull.pyi#L153
+scipy.spatial._qhull,ConvexHull.area,attribute,float,scipy.spatial.ConvexHull.area,indexed,scipy/spatial/_qhull.pyi#L143
+scipy.spatial._qhull,ConvexHull.coplanar,attribute,NDArray[np.intc],scipy.spatial.ConvexHull.coplanar,indexed,scipy/spatial/_qhull.pyi#L140
+scipy.spatial._qhull,ConvexHull.equations,attribute,NDArray[np.float64],scipy.spatial.ConvexHull.equations,indexed,scipy/spatial/_qhull.pyi#L139
+scipy.spatial._qhull,ConvexHull.good,attribute,None | NDArray[np.bool_],scipy.spatial.ConvexHull.good,indexed,scipy/spatial/_qhull.pyi#L141
+scipy.spatial._qhull,ConvexHull.neighbors,attribute,NDArray[np.intc],scipy.spatial.ConvexHull.neighbors,indexed,scipy/spatial/_qhull.pyi#L138
+scipy.spatial._qhull,ConvexHull.nsimplex,attribute,int,scipy.spatial.ConvexHull.nsimplex,indexed,scipy/spatial/_qhull.pyi#L144
+scipy.spatial._qhull,ConvexHull.points,property,(self) -> NDArray[np.float64],scipy.spatial.ConvexHull.points,indexed,scipy/spatial/_qhull.pyi#L156
+scipy.spatial._qhull,ConvexHull.simplices,attribute,NDArray[np.intc],scipy.spatial.ConvexHull.simplices,indexed,scipy/spatial/_qhull.pyi#L137
+scipy.spatial._qhull,ConvexHull.vertices,property,(self) -> NDArray[np.intc],scipy.spatial.ConvexHull.vertices,indexed,scipy/spatial/_qhull.pyi#L158
+scipy.spatial._qhull,ConvexHull.volume,attribute,float,scipy.spatial.ConvexHull.volume,indexed,scipy/spatial/_qhull.pyi#L142
+scipy.spatial._qhull,Delaunay,class,_QhullUser,scipy.spatial.Delaunay,indexed,scipy/spatial/_qhull.pyi#L86
+scipy.spatial._qhull,Delaunay.__init__,method,"(self, points: ArrayLike, furthest_site: bool=..., incremental: bool=..., qhull_options: None | str=...) -> None",scipy.spatial.Delaunay.__init__,indexed,scipy/spatial/_qhull.pyi#L98
+scipy.spatial._qhull,Delaunay._update,method,"(self, qhull: _Qhull) -> None",,unmatched member,scipy/spatial/_qhull.pyi#L105
+scipy.spatial._qhull,Delaunay.add_points,method,"(self, points: ArrayLike, restart: bool=...) -> None",scipy.spatial.Delaunay.add_points,indexed,scipy/spatial/_qhull.pyi#L106
+scipy.spatial._qhull,Delaunay.convex_hull,property,(self) -> NDArray[np.intc],scipy.spatial.Delaunay.convex_hull,indexed,scipy/spatial/_qhull.pyi#L123
+scipy.spatial._qhull,Delaunay.coplanar,attribute,NDArray[np.intc],scipy.spatial.Delaunay.coplanar,indexed,scipy/spatial/_qhull.pyi#L93
+scipy.spatial._qhull,Delaunay.equations,attribute,NDArray[np.float64],scipy.spatial.Delaunay.equations,indexed,scipy/spatial/_qhull.pyi#L92
+scipy.spatial._qhull,Delaunay.find_simplex,method,"(self, xi: ArrayLike, bruteforce: bool=..., tol: float=...) -> NDArray[np.intc]",scipy.spatial.Delaunay.find_simplex,indexed,scipy/spatial/_qhull.pyi#L124
+scipy.spatial._qhull,Delaunay.furthest_site,attribute,bool,scipy.spatial.Delaunay.furthest_site,indexed,scipy/spatial/_qhull.pyi#L87
+scipy.spatial._qhull,Delaunay.good,attribute,NDArray[np.intc],scipy.spatial.Delaunay.good,indexed,scipy/spatial/_qhull.pyi#L94
+scipy.spatial._qhull,Delaunay.lift_points,method,"(self, x: ArrayLike) -> NDArray[np.float64]",scipy.spatial.Delaunay.lift_points,indexed,scipy/spatial/_qhull.pyi#L131
+scipy.spatial._qhull,Delaunay.neighbors,attribute,NDArray[np.intc],scipy.spatial.Delaunay.neighbors,indexed,scipy/spatial/_qhull.pyi#L91
+scipy.spatial._qhull,Delaunay.nsimplex,attribute,int,scipy.spatial.Delaunay.nsimplex,indexed,scipy/spatial/_qhull.pyi#L95
+scipy.spatial._qhull,Delaunay.paraboloid_scale,attribute,float,scipy.spatial.Delaunay.paraboloid_scale,indexed,scipy/spatial/_qhull.pyi#L88
+scipy.spatial._qhull,Delaunay.paraboloid_shift,attribute,float,scipy.spatial.Delaunay.paraboloid_shift,indexed,scipy/spatial/_qhull.pyi#L89
+scipy.spatial._qhull,Delaunay.plane_distance,method,"(self, xi: ArrayLike) -> NDArray[np.float64]",scipy.spatial.Delaunay.plane_distance,indexed,scipy/spatial/_qhull.pyi#L130
+scipy.spatial._qhull,Delaunay.points,property,(self) -> NDArray[np.float64],scipy.spatial.Delaunay.points,indexed,scipy/spatial/_qhull.pyi#L112
+scipy.spatial._qhull,Delaunay.simplices,attribute,NDArray[np.intc],scipy.spatial.Delaunay.simplices,indexed,scipy/spatial/_qhull.pyi#L90
+scipy.spatial._qhull,Delaunay.transform,property,(self) -> NDArray[np.float64],scipy.spatial.Delaunay.transform,indexed,scipy/spatial/_qhull.pyi#L114
+scipy.spatial._qhull,Delaunay.vertex_neighbor_vertices,property,"(self) -> tuple[NDArray[np.intc], NDArray[np.intc]]",scipy.spatial.Delaunay.vertex_neighbor_vertices,indexed,scipy/spatial/_qhull.pyi#L118
+scipy.spatial._qhull,Delaunay.vertex_to_simplex,property,(self) -> NDArray[np.intc],scipy.spatial.Delaunay.vertex_to_simplex,indexed,scipy/spatial/_qhull.pyi#L116
+scipy.spatial._qhull,Delaunay.vertices,attribute,NDArray[np.intc],scipy.spatial.Delaunay.vertices,stub only,scipy/spatial/_qhull.pyi#L96
+scipy.spatial._qhull,HalfspaceIntersection,class,_QhullUser,scipy.spatial.HalfspaceIntersection,indexed,scipy/spatial/_qhull.pyi#L186
+scipy.spatial._qhull,HalfspaceIntersection.__init__,method,"(self, halfspaces: ArrayLike, interior_point: ArrayLike, incremental: bool=..., qhull_options: None | str=...) -> None",scipy.spatial.HalfspaceIntersection.__init__,indexed,scipy/spatial/_qhull.pyi#L197
+scipy.spatial._qhull,HalfspaceIntersection._update,method,"(self, qhull: _Qhull) -> None",,unmatched member,scipy/spatial/_qhull.pyi#L204
+scipy.spatial._qhull,HalfspaceIntersection.add_halfspaces,method,"(self, halfspaces: ArrayLike, restart: bool=...) -> None",scipy.spatial.HalfspaceIntersection.add_halfspaces,indexed,scipy/spatial/_qhull.pyi#L205
+scipy.spatial._qhull,HalfspaceIntersection.dual_area,attribute,float,scipy.spatial.HalfspaceIntersection.dual_area,indexed,scipy/spatial/_qhull.pyi#L192
+scipy.spatial._qhull,HalfspaceIntersection.dual_equations,attribute,NDArray[np.float64],scipy.spatial.HalfspaceIntersection.dual_equations,indexed,scipy/spatial/_qhull.pyi#L189
+scipy.spatial._qhull,HalfspaceIntersection.dual_facets,attribute,list[list[int]],scipy.spatial.HalfspaceIntersection.dual_facets,indexed,scipy/spatial/_qhull.pyi#L188
+scipy.spatial._qhull,HalfspaceIntersection.dual_points,attribute,NDArray[np.float64],scipy.spatial.HalfspaceIntersection.dual_points,indexed,scipy/spatial/_qhull.pyi#L190
+scipy.spatial._qhull,HalfspaceIntersection.dual_vertices,property,(self) -> NDArray[np.integer],scipy.spatial.HalfspaceIntersection.dual_vertices,indexed,scipy/spatial/_qhull.pyi#L213
+scipy.spatial._qhull,HalfspaceIntersection.dual_volume,attribute,float,scipy.spatial.HalfspaceIntersection.dual_volume,indexed,scipy/spatial/_qhull.pyi#L191
+scipy.spatial._qhull,HalfspaceIntersection.halfspaces,property,(self) -> NDArray[np.float64],scipy.spatial.HalfspaceIntersection.halfspaces,indexed,scipy/spatial/_qhull.pyi#L211
+scipy.spatial._qhull,HalfspaceIntersection.interior_point,attribute,NDArray[np.float64],scipy.spatial.HalfspaceIntersection.interior_point,indexed,scipy/spatial/_qhull.pyi#L187
+scipy.spatial._qhull,HalfspaceIntersection.intersections,attribute,NDArray[np.float64],scipy.spatial.HalfspaceIntersection.intersections,indexed,scipy/spatial/_qhull.pyi#L193
+scipy.spatial._qhull,HalfspaceIntersection.ndim,attribute,int,scipy.spatial.HalfspaceIntersection.ndim,indexed,scipy/spatial/_qhull.pyi#L194
+scipy.spatial._qhull,HalfspaceIntersection.nineq,attribute,int,scipy.spatial.HalfspaceIntersection.nineq,indexed,scipy/spatial/_qhull.pyi#L195
+scipy.spatial._qhull,QhullError,class,RuntimeError,scipy.spatial.QhullError,indexed,scipy/spatial/_qhull.pyi#L10
+scipy.spatial._qhull,Voronoi,class,_QhullUser,scipy.spatial.Voronoi,indexed,scipy/spatial/_qhull.pyi#L160
+scipy.spatial._qhull,Voronoi.__init__,method,"(self, points: ArrayLike, furthest_site: bool=..., incremental: bool=..., qhull_options: None | str=...) -> None",scipy.spatial.Voronoi.__init__,indexed,scipy/spatial/_qhull.pyi#L168
+scipy.spatial._qhull,Voronoi._update,method,"(self, qhull: _Qhull) -> None",,unmatched member,scipy/spatial/_qhull.pyi#L175
+scipy.spatial._qhull,Voronoi.add_points,method,"(self, points: ArrayLike, restart: bool=...) -> None",scipy.spatial.Voronoi.add_points,indexed,scipy/spatial/_qhull.pyi#L176
+scipy.spatial._qhull,Voronoi.furthest_site,attribute,bool,scipy.spatial.Voronoi.furthest_site,indexed,scipy/spatial/_qhull.pyi#L166
+scipy.spatial._qhull,Voronoi.point_region,attribute,NDArray[np.intp],scipy.spatial.Voronoi.point_region,indexed,scipy/spatial/_qhull.pyi#L165
+scipy.spatial._qhull,Voronoi.points,property,(self) -> NDArray[np.float64],scipy.spatial.Voronoi.points,indexed,scipy/spatial/_qhull.pyi#L182
+scipy.spatial._qhull,Voronoi.regions,attribute,list[list[int]],scipy.spatial.Voronoi.regions,indexed,scipy/spatial/_qhull.pyi#L164
+scipy.spatial._qhull,Voronoi.ridge_dict,property,"(self) -> dict[tuple[int, int], list[int]]",scipy.spatial.Voronoi.ridge_dict,indexed,scipy/spatial/_qhull.pyi#L184
+scipy.spatial._qhull,Voronoi.ridge_points,attribute,NDArray[np.intc],scipy.spatial.Voronoi.ridge_points,indexed,scipy/spatial/_qhull.pyi#L162
+scipy.spatial._qhull,Voronoi.ridge_vertices,attribute,list[list[int]],scipy.spatial.Voronoi.ridge_vertices,indexed,scipy/spatial/_qhull.pyi#L163
+scipy.spatial._qhull,Voronoi.vertices,attribute,NDArray[np.float64],scipy.spatial.Voronoi.vertices,indexed,scipy/spatial/_qhull.pyi#L161
+scipy.spatial._qhull,_Qhull,class,,,support,scipy/spatial/_qhull.pyi#L14
+scipy.spatial._qhull,_Qhull.__init__,method,"(self, mode_option: bytes, points: NDArray[np.float64], options: None | bytes=..., required_options: None | bytes=..., furthest_site: bool=..., incremental: bool=..., interior_point: None | NDArray[np.float64]=...) -> None",,support,scipy/spatial/_qhull.pyi#L22
+scipy.spatial._qhull,_Qhull.add_points,method,"(self, points: ArrayLike, interior_point: ArrayLike=...) -> None",,support,scipy/spatial/_qhull.pyi#L35
+scipy.spatial._qhull,_Qhull.check_active,method,(self) -> None,,support,scipy/spatial/_qhull.pyi#L32
+scipy.spatial._qhull,_Qhull.close,method,(self) -> None,,support,scipy/spatial/_qhull.pyi#L33
+scipy.spatial._qhull,_Qhull.furthest_site,attribute,bool,,support,scipy/spatial/_qhull.pyi#L20
+scipy.spatial._qhull,_Qhull.get_extremes_2d,method,(self) -> NDArray[np.intc],,support,scipy/spatial/_qhull.pyi#L62
+scipy.spatial._qhull,_Qhull.get_hull_facets,method,"(self) -> tuple[list[list[int]], NDArray[np.float64]]",,support,scipy/spatial/_qhull.pyi#L51
+scipy.spatial._qhull,_Qhull.get_hull_points,method,(self) -> NDArray[np.float64],,support,scipy/spatial/_qhull.pyi#L50
+scipy.spatial._qhull,_Qhull.get_paraboloid_shift_scale,method,"(self) -> tuple[float, float]",,support,scipy/spatial/_qhull.pyi#L40
+scipy.spatial._qhull,_Qhull.get_points,method,(self) -> NDArray[np.float64],,support,scipy/spatial/_qhull.pyi#L34
+scipy.spatial._qhull,_Qhull.get_simplex_facet_array,method,"(self) -> tuple[NDArray[np.intc], NDArray[np.intc], NDArray[np.float64], NDArray[np.intc], NDArray[np.intc]]",,support,scipy/spatial/_qhull.pyi#L43
+scipy.spatial._qhull,_Qhull.get_voronoi_diagram,method,"(self) -> tuple[NDArray[np.float64], NDArray[np.intc], list[list[int]], list[list[int]], NDArray[np.intp]]",,support,scipy/spatial/_qhull.pyi#L55
+scipy.spatial._qhull,_Qhull.mode_option,attribute,bytes,,support,scipy/spatial/_qhull.pyi#L18
+scipy.spatial._qhull,_Qhull.ndim,property,(self) -> int,,support,scipy/spatial/_qhull.pyi#L17
+scipy.spatial._qhull,_Qhull.options,attribute,bytes,,support,scipy/spatial/_qhull.pyi#L19
+scipy.spatial._qhull,_Qhull.triangulate,method,(self) -> None,,support,scipy/spatial/_qhull.pyi#L42
+scipy.spatial._qhull,_Qhull.volume_area,method,"(self) -> tuple[float, float]",,support,scipy/spatial/_qhull.pyi#L41
+scipy.spatial._qhull,_QhullUser,class,,,support,scipy/spatial/_qhull.pyi#L70
+scipy.spatial._qhull,_QhullUser.__init__,method,"(self, qhull: _Qhull, incremental: bool=...) -> None",,support,scipy/spatial/_qhull.pyi#L76
+scipy.spatial._qhull,_QhullUser._add_points,method,"(self, points: ArrayLike, restart: bool=..., interior_point: ArrayLike=...) -> None",,support,scipy/spatial/_qhull.pyi#L79
+scipy.spatial._qhull,_QhullUser._update,method,"(self, qhull: _Qhull) -> None",,support,scipy/spatial/_qhull.pyi#L78
+scipy.spatial._qhull,_QhullUser.close,method,(self) -> None,,support,scipy/spatial/_qhull.pyi#L77
+scipy.spatial._qhull,_QhullUser.max_bound,attribute,NDArray[np.float64],,support,scipy/spatial/_qhull.pyi#L74
+scipy.spatial._qhull,_QhullUser.min_bound,attribute,NDArray[np.float64],,support,scipy/spatial/_qhull.pyi#L73
+scipy.spatial._qhull,_QhullUser.ndim,attribute,int,,support,scipy/spatial/_qhull.pyi#L71
+scipy.spatial._qhull,_QhullUser.npoints,attribute,int,,support,scipy/spatial/_qhull.pyi#L72
+scipy.spatial._qhull,_copy_docstr,function,"(dst: object, src: object) -> None",,support,scipy/spatial/_qhull.pyi#L134
+scipy.spatial._qhull,_get_barycentric_transforms,function,"(points: NDArray[np.float64], simplices: NDArray[np.intc], eps: float) -> NDArray[np.float64]",,support,scipy/spatial/_qhull.pyi#L64
+scipy.spatial._qhull,tsearch,function,"(tri: Delaunay, xi: ArrayLike) -> NDArray[np.intc]",scipy.spatial.tsearch,indexed,scipy/spatial/_qhull.pyi#L133
+scipy.spatial._voronoi,sort_vertices_of_regions,function,"(simplices: np.ndarray, regions: list[list[int]]) -> None",,support,scipy/spatial/_voronoi.pyi#L4
+scipy.spatial.distance,_FloatValue,assignment,None | str | bytes | SupportsFloat | SupportsIndex,,support,scipy/spatial/distance.pyi#L8
+scipy.spatial.distance,_MetricCallback,assignment,_MetricCallback1 | _MetricCallback2,,support,scipy/spatial/distance.pyi#L22
+scipy.spatial.distance,_MetricCallback1,class,Protocol,,support,scipy/spatial/distance.pyi#L10
+scipy.spatial.distance,_MetricCallback1.__call__,method,"(self, __XA: NDArray[Any], __XB: NDArray[Any]) -> _FloatValue",,support,scipy/spatial/distance.pyi#L11
+scipy.spatial.distance,_MetricCallback2,class,Protocol,,support,scipy/spatial/distance.pyi#L15
+scipy.spatial.distance,_MetricCallback2.__call__,method,"(self, __XA: NDArray[Any], __XB: NDArray[Any], **kwargs: Any) -> _FloatValue",,support,scipy/spatial/distance.pyi#L16
+scipy.spatial.distance,_MetricKind,assignment,"Literal['braycurtis', 'canberra', 'chebychev', 'chebyshev', 'cheby', 'cheb', 'ch', 'cityblock', 'cblock', 'cb', 'c', 'correlation', 'co', 'cosine', 'cos', 'dice', 'euclidean', 'euclid', 'eu', 'e', 'hamming', 'hamm', 'ha', 'h', 'minkowski', 'mi', 'm', 'pnorm', 'jaccard', 'jacc', 'ja', 'j', 'jensenshannon', 'js', 'mahalanobis', 'mahal', 'mah', 'rogerstanimoto', 'russellrao', 'seuclidean', 'se', 's', 'sokalsneath', 'sqeuclidean', 'sqe', 'sqeuclid', 'yule']",,support,scipy/spatial/distance.pyi#L24
+scipy.spatial.distance,braycurtis,function,"(u: ArrayLike, v: ArrayLike, w: ArrayLike | None=...) -> np.float64",scipy.spatial.distance.braycurtis,indexed,scipy/spatial/distance.pyi#L48
+scipy.spatial.distance,canberra,function,"(u: ArrayLike, v: ArrayLike, w: ArrayLike | None=...) -> np.float64",scipy.spatial.distance.canberra,indexed,scipy/spatial/distance.pyi#L52
+scipy.spatial.distance,cdist,overload,"(XA: ArrayLike, XB: ArrayLike, metric: _MetricCallback, *, out: None | NDArray[np.floating[Any]]=..., **kwargs: Any) -> NDArray[np.floating[Any]]",scipy.spatial.distance.cdist,indexed,scipy/spatial/distance.pyi#L71
+scipy.spatial.distance,cdist,overload,"(XA: ArrayLike, XB: ArrayLike, metric: _MetricKind=..., *, out: None | NDArray[np.floating[Any]]=..., p: float=..., w: ArrayLike | None=..., V: ArrayLike | None=..., VI: ArrayLike | None=...) -> NDArray[np.floating[Any]]",scipy.spatial.distance.cdist,indexed,scipy/spatial/distance.pyi#L59
+scipy.spatial.distance,chebyshev,function,"(u: ArrayLike, v: ArrayLike, w: ArrayLike | None=...) -> Any",scipy.spatial.distance.chebyshev,indexed,scipy/spatial/distance.pyi#L82
+scipy.spatial.distance,cityblock,function,"(u: ArrayLike, v: ArrayLike, w: ArrayLike | None=...) -> Any",scipy.spatial.distance.cityblock,indexed,scipy/spatial/distance.pyi#L88
+scipy.spatial.distance,correlation,function,"(u: ArrayLike, v: ArrayLike, w: ArrayLike | None=..., centered: bool=...) -> np.float64",scipy.spatial.distance.correlation,indexed,scipy/spatial/distance.pyi#L92
+scipy.spatial.distance,cosine,function,"(u: ArrayLike, v: ArrayLike, w: ArrayLike | None=...) -> np.float64",scipy.spatial.distance.cosine,indexed,scipy/spatial/distance.pyi#L96
+scipy.spatial.distance,dice,function,"(u: ArrayLike, v: ArrayLike, w: ArrayLike | None=...) -> float",scipy.spatial.distance.dice,indexed,scipy/spatial/distance.pyi#L100
+scipy.spatial.distance,directed_hausdorff,function,"(u: ArrayLike, v: ArrayLike, seed: int | None=...) -> tuple[float, int, int]",scipy.spatial.distance.directed_hausdorff,indexed,scipy/spatial/distance.pyi#L104
+scipy.spatial.distance,euclidean,function,"(u: ArrayLike, v: ArrayLike, w: ArrayLike | None=...) -> float",scipy.spatial.distance.euclidean,indexed,scipy/spatial/distance.pyi#L108
+scipy.spatial.distance,hamming,function,"(u: ArrayLike, v: ArrayLike, w: ArrayLike | None=...) -> np.float64",scipy.spatial.distance.hamming,indexed,scipy/spatial/distance.pyi#L112
+scipy.spatial.distance,is_valid_dm,function,"(D: ArrayLike, tol: float=..., throw: bool=..., name: str | None=..., warning: bool=...) -> bool",scipy.spatial.distance.is_valid_dm,indexed,scipy/spatial/distance.pyi#L116
+scipy.spatial.distance,is_valid_y,function,"(y: ArrayLike, warning: bool=..., throw: bool=..., name: str | None=...) -> bool",scipy.spatial.distance.is_valid_y,indexed,scipy/spatial/distance.pyi#L124
+scipy.spatial.distance,jaccard,function,"(u: ArrayLike, v: ArrayLike, w: ArrayLike | None=...) -> np.float64",scipy.spatial.distance.jaccard,indexed,scipy/spatial/distance.pyi#L131
+scipy.spatial.distance,jensenshannon,function,"(p: ArrayLike, q: ArrayLike, base: float | None=...) -> np.float64",scipy.spatial.distance.jensenshannon,indexed,scipy/spatial/distance.pyi#L135
+scipy.spatial.distance,mahalanobis,function,"(u: ArrayLike, v: ArrayLike, VI: ArrayLike) -> np.float64",scipy.spatial.distance.mahalanobis,indexed,scipy/spatial/distance.pyi#L139
+scipy.spatial.distance,minkowski,function,"(u: ArrayLike, v: ArrayLike, p: float=..., w: ArrayLike | None=...) -> float",scipy.spatial.distance.minkowski,indexed,scipy/spatial/distance.pyi#L143
+scipy.spatial.distance,num_obs_dm,function,(d: ArrayLike) -> int,scipy.spatial.distance.num_obs_dm,indexed,scipy/spatial/distance.pyi#L147
+scipy.spatial.distance,num_obs_y,function,(Y: ArrayLike) -> int,scipy.spatial.distance.num_obs_y,indexed,scipy/spatial/distance.pyi#L149
+scipy.spatial.distance,pdist,overload,"(X: ArrayLike, metric: _MetricCallback, *, out: None | NDArray[np.floating[Any]]=..., **kwargs: Any) -> NDArray[np.floating[Any]]",scipy.spatial.distance.pdist,indexed,scipy/spatial/distance.pyi#L164
+scipy.spatial.distance,pdist,overload,"(X: ArrayLike, metric: _MetricKind=..., *, out: None | NDArray[np.floating[Any]]=..., p: float=..., w: ArrayLike | None=..., V: ArrayLike | None=..., VI: ArrayLike | None=...) -> NDArray[np.floating[Any]]",scipy.spatial.distance.pdist,indexed,scipy/spatial/distance.pyi#L153
+scipy.spatial.distance,rogerstanimoto,function,"(u: ArrayLike, v: ArrayLike, w: ArrayLike | None=...) -> float",scipy.spatial.distance.rogerstanimoto,indexed,scipy/spatial/distance.pyi#L190
+scipy.spatial.distance,russellrao,function,"(u: ArrayLike, v: ArrayLike, w: ArrayLike | None=...) -> float",scipy.spatial.distance.russellrao,indexed,scipy/spatial/distance.pyi#L194
+scipy.spatial.distance,seuclidean,function,"(u: ArrayLike, v: ArrayLike, V: ArrayLike) -> float",scipy.spatial.distance.seuclidean,indexed,scipy/spatial/distance.pyi#L172
+scipy.spatial.distance,sokalsneath,function,"(u: ArrayLike, v: ArrayLike, w: ArrayLike | None=...) -> np.float64",scipy.spatial.distance.sokalsneath,indexed,scipy/spatial/distance.pyi#L176
+scipy.spatial.distance,sqeuclidean,function,"(u: ArrayLike, v: ArrayLike, w: ArrayLike | None=...) -> np.float64",scipy.spatial.distance.sqeuclidean,indexed,scipy/spatial/distance.pyi#L180
+scipy.spatial.distance,squareform,function,"(X: ArrayLike, force: Literal['no', 'tomatrix', 'tovector']=..., checks: bool=...) -> NDArray[Any]",scipy.spatial.distance.squareform,indexed,scipy/spatial/distance.pyi#L184
+scipy.spatial.distance,yule,function,"(u: ArrayLike, v: ArrayLike, w: ArrayLike | None=...) -> float",scipy.spatial.distance.yule,indexed,scipy/spatial/distance.pyi#L198
+scipy.special._orthogonal,_ArrayLike0D,assignment,bool | int | float | complex | str | bytes | np.generic,,support,scipy/special/_orthogonal.pyi#L15
+scipy.special._orthogonal,_FloatingType,assignment,float | np.floating,,support,scipy/special/_orthogonal.pyi#L11
+scipy.special._orthogonal,_IntegerType,assignment,int | np.integer,,support,scipy/special/_orthogonal.pyi#L10
+scipy.special._orthogonal,_PointsAndWeights,assignment,"tuple[np.ndarray, np.ndarray]",,support,scipy/special/_orthogonal.pyi#L12
+scipy.special._orthogonal,_PointsAndWeightsAndMu,assignment,"tuple[np.ndarray, np.ndarray, float]",,support,scipy/special/_orthogonal.pyi#L13
+scipy.special._orthogonal,_roots_hermite_asy,function,(n: _IntegerType) -> _PointsAndWeights,,support,scipy/special/_orthogonal.pyi#L329
+scipy.special._orthogonal,chebyc,function,"(n: _IntegerType, monic: bool=...) -> orthopoly1d",scipy.special.chebyc,indexed,scipy/special/_orthogonal.pyi#L296
+scipy.special._orthogonal,chebys,function,"(n: _IntegerType, monic: bool=...) -> orthopoly1d",scipy.special.chebys,indexed,scipy/special/_orthogonal.pyi#L297
+scipy.special._orthogonal,chebyt,function,"(n: _IntegerType, monic: bool=...) -> orthopoly1d",scipy.special.chebyt,indexed,scipy/special/_orthogonal.pyi#L294
+scipy.special._orthogonal,chebyu,function,"(n: _IntegerType, monic: bool=...) -> orthopoly1d",scipy.special.chebyu,indexed,scipy/special/_orthogonal.pyi#L295
+scipy.special._orthogonal,gegenbauer,function,"(n: _IntegerType, alpha: _FloatingType, monic: bool=...) -> orthopoly1d",scipy.special.gegenbauer,indexed,scipy/special/_orthogonal.pyi#L312
+scipy.special._orthogonal,genlaguerre,function,"(n: _IntegerType, alpha: _FloatingType, monic: bool=...) -> orthopoly1d",scipy.special.genlaguerre,indexed,scipy/special/_orthogonal.pyi#L305
+scipy.special._orthogonal,hermite,function,"(n: _IntegerType, monic: bool=...) -> orthopoly1d",scipy.special.hermite,indexed,scipy/special/_orthogonal.pyi#L310
+scipy.special._orthogonal,hermitenorm,function,"(n: _IntegerType, monic: bool=...) -> orthopoly1d",scipy.special.hermitenorm,indexed,scipy/special/_orthogonal.pyi#L311
+scipy.special._orthogonal,jacobi,function,"(n: _IntegerType, alpha: _FloatingType, beta: _FloatingType, monic: bool=...) -> orthopoly1d",scipy.special.jacobi,indexed,scipy/special/_orthogonal.pyi#L298
+scipy.special._orthogonal,laguerre,function,"(n: _IntegerType, monic: bool=...) -> orthopoly1d",scipy.special.laguerre,indexed,scipy/special/_orthogonal.pyi#L304
+scipy.special._orthogonal,legendre,function,"(n: _IntegerType, monic: bool=...) -> orthopoly1d",scipy.special.legendre,indexed,scipy/special/_orthogonal.pyi#L293
+scipy.special._orthogonal,orthopoly1d,class,np.poly1d,,support,scipy/special/_orthogonal.pyi#L271
+scipy.special._orthogonal,orthopoly1d.__call__,overload,"(self, x: _ArrayLike0D) -> Any",,support,scipy/special/_orthogonal.pyi#L287
+scipy.special._orthogonal,orthopoly1d.__call__,overload,"(self, x: np.poly1d) -> np.poly1d",,support,scipy/special/_orthogonal.pyi#L289
+scipy.special._orthogonal,orthopoly1d.__call__,overload,"(self, x: np.typing.ArrayLike) -> np.ndarray",,support,scipy/special/_orthogonal.pyi#L291
+scipy.special._orthogonal,orthopoly1d.__init__,method,"(self, roots: np.typing.ArrayLike, weights: np.typing.ArrayLike | None=None, hn: float=..., kn: float=..., wfunc: Callable[[float], float] | None=None, limits: tuple[float, float] | None=None, monic: bool=..., eval_func: np.ufunc | None=None) -> None",,support,scipy/special/_orthogonal.pyi#L272
+scipy.special._orthogonal,orthopoly1d.limits,property,"(self) -> tuple[float, float]",,support,scipy/special/_orthogonal.pyi#L284
+scipy.special._orthogonal,orthopoly1d.weight_func,method,"(self, x: float) -> float",,support,scipy/special/_orthogonal.pyi#L285
+scipy.special._orthogonal,roots_chebyc,overload,(n: _IntegerType) -> _PointsAndWeights,scipy.special.roots_chebyc,indexed,scipy/special/_orthogonal.pyi#L194
+scipy.special._orthogonal,roots_chebyc,overload,"(n: _IntegerType, mu: Literal[False]) -> _PointsAndWeights",scipy.special.roots_chebyc,indexed,scipy/special/_orthogonal.pyi#L196
+scipy.special._orthogonal,roots_chebyc,overload,"(n: _IntegerType, mu: Literal[True]) -> _PointsAndWeightsAndMu",scipy.special.roots_chebyc,indexed,scipy/special/_orthogonal.pyi#L201
+scipy.special._orthogonal,roots_chebys,overload,(n: _IntegerType) -> _PointsAndWeights,scipy.special.roots_chebys,indexed,scipy/special/_orthogonal.pyi#L207
+scipy.special._orthogonal,roots_chebys,overload,"(n: _IntegerType, mu: Literal[False]) -> _PointsAndWeights",scipy.special.roots_chebys,indexed,scipy/special/_orthogonal.pyi#L209
+scipy.special._orthogonal,roots_chebys,overload,"(n: _IntegerType, mu: Literal[True]) -> _PointsAndWeightsAndMu",scipy.special.roots_chebys,indexed,scipy/special/_orthogonal.pyi#L214
+scipy.special._orthogonal,roots_chebyt,overload,(n: _IntegerType) -> _PointsAndWeights,scipy.special.roots_chebyt,indexed,scipy/special/_orthogonal.pyi#L168
+scipy.special._orthogonal,roots_chebyt,overload,"(n: _IntegerType, mu: Literal[False]) -> _PointsAndWeights",scipy.special.roots_chebyt,indexed,scipy/special/_orthogonal.pyi#L170
+scipy.special._orthogonal,roots_chebyt,overload,"(n: _IntegerType, mu: Literal[True]) -> _PointsAndWeightsAndMu",scipy.special.roots_chebyt,indexed,scipy/special/_orthogonal.pyi#L175
+scipy.special._orthogonal,roots_chebyu,overload,(n: _IntegerType) -> _PointsAndWeights,scipy.special.roots_chebyu,indexed,scipy/special/_orthogonal.pyi#L181
+scipy.special._orthogonal,roots_chebyu,overload,"(n: _IntegerType, mu: Literal[False]) -> _PointsAndWeights",scipy.special.roots_chebyu,indexed,scipy/special/_orthogonal.pyi#L183
+scipy.special._orthogonal,roots_chebyu,overload,"(n: _IntegerType, mu: Literal[True]) -> _PointsAndWeightsAndMu",scipy.special.roots_chebyu,indexed,scipy/special/_orthogonal.pyi#L188
+scipy.special._orthogonal,roots_gegenbauer,overload,"(n: _IntegerType, alpha: _FloatingType) -> _PointsAndWeights",scipy.special.roots_gegenbauer,indexed,scipy/special/_orthogonal.pyi#L150
+scipy.special._orthogonal,roots_gegenbauer,overload,"(n: _IntegerType, alpha: _FloatingType, mu: Literal[False]) -> _PointsAndWeights",scipy.special.roots_gegenbauer,indexed,scipy/special/_orthogonal.pyi#L155
+scipy.special._orthogonal,roots_gegenbauer,overload,"(n: _IntegerType, alpha: _FloatingType, mu: Literal[True]) -> _PointsAndWeightsAndMu",scipy.special.roots_gegenbauer,indexed,scipy/special/_orthogonal.pyi#L161
+scipy.special._orthogonal,roots_genlaguerre,overload,"(n: _IntegerType, alpha: _FloatingType) -> _PointsAndWeights",scipy.special.roots_genlaguerre,indexed,scipy/special/_orthogonal.pyi#L93
+scipy.special._orthogonal,roots_genlaguerre,overload,"(n: _IntegerType, alpha: _FloatingType, mu: Literal[False]) -> _PointsAndWeights",scipy.special.roots_genlaguerre,indexed,scipy/special/_orthogonal.pyi#L98
+scipy.special._orthogonal,roots_genlaguerre,overload,"(n: _IntegerType, alpha: _FloatingType, mu: Literal[True]) -> _PointsAndWeightsAndMu",scipy.special.roots_genlaguerre,indexed,scipy/special/_orthogonal.pyi#L104
+scipy.special._orthogonal,roots_hermite,overload,(n: _IntegerType) -> _PointsAndWeights,scipy.special.roots_hermite,indexed,scipy/special/_orthogonal.pyi#L124
+scipy.special._orthogonal,roots_hermite,overload,"(n: _IntegerType, mu: Literal[False]) -> _PointsAndWeights",scipy.special.roots_hermite,indexed,scipy/special/_orthogonal.pyi#L126
+scipy.special._orthogonal,roots_hermite,overload,"(n: _IntegerType, mu: Literal[True]) -> _PointsAndWeightsAndMu",scipy.special.roots_hermite,indexed,scipy/special/_orthogonal.pyi#L131
+scipy.special._orthogonal,roots_hermitenorm,overload,(n: _IntegerType) -> _PointsAndWeights,scipy.special.roots_hermitenorm,indexed,scipy/special/_orthogonal.pyi#L137
+scipy.special._orthogonal,roots_hermitenorm,overload,"(n: _IntegerType, mu: Literal[False]) -> _PointsAndWeights",scipy.special.roots_hermitenorm,indexed,scipy/special/_orthogonal.pyi#L139
+scipy.special._orthogonal,roots_hermitenorm,overload,"(n: _IntegerType, mu: Literal[True]) -> _PointsAndWeightsAndMu",scipy.special.roots_hermitenorm,indexed,scipy/special/_orthogonal.pyi#L144
+scipy.special._orthogonal,roots_jacobi,overload,"(n: _IntegerType, alpha: _FloatingType, beta: _FloatingType) -> _PointsAndWeights",scipy.special.roots_jacobi,indexed,scipy/special/_orthogonal.pyi#L51
+scipy.special._orthogonal,roots_jacobi,overload,"(n: _IntegerType, alpha: _FloatingType, beta: _FloatingType, mu: Literal[False]) -> _PointsAndWeights",scipy.special.roots_jacobi,indexed,scipy/special/_orthogonal.pyi#L57
+scipy.special._orthogonal,roots_jacobi,overload,"(n: _IntegerType, alpha: _FloatingType, beta: _FloatingType, mu: Literal[True]) -> _PointsAndWeightsAndMu",scipy.special.roots_jacobi,indexed,scipy/special/_orthogonal.pyi#L64
+scipy.special._orthogonal,roots_laguerre,overload,(n: _IntegerType) -> _PointsAndWeights,scipy.special.roots_laguerre,indexed,scipy/special/_orthogonal.pyi#L111
+scipy.special._orthogonal,roots_laguerre,overload,"(n: _IntegerType, mu: Literal[False]) -> _PointsAndWeights",scipy.special.roots_laguerre,indexed,scipy/special/_orthogonal.pyi#L113
+scipy.special._orthogonal,roots_laguerre,overload,"(n: _IntegerType, mu: Literal[True]) -> _PointsAndWeightsAndMu",scipy.special.roots_laguerre,indexed,scipy/special/_orthogonal.pyi#L118
+scipy.special._orthogonal,roots_legendre,overload,(n: _IntegerType) -> _PointsAndWeights,scipy.special.roots_legendre,indexed,scipy/special/_orthogonal.pyi#L246
+scipy.special._orthogonal,roots_legendre,overload,"(n: _IntegerType, mu: Literal[False]) -> _PointsAndWeights",scipy.special.roots_legendre,indexed,scipy/special/_orthogonal.pyi#L248
+scipy.special._orthogonal,roots_legendre,overload,"(n: _IntegerType, mu: Literal[True]) -> _PointsAndWeightsAndMu",scipy.special.roots_legendre,indexed,scipy/special/_orthogonal.pyi#L253
+scipy.special._orthogonal,roots_sh_chebyt,overload,(n: _IntegerType) -> _PointsAndWeights,scipy.special.roots_sh_chebyt,indexed,scipy/special/_orthogonal.pyi#L220
+scipy.special._orthogonal,roots_sh_chebyt,overload,"(n: _IntegerType, mu: Literal[False]) -> _PointsAndWeights",scipy.special.roots_sh_chebyt,indexed,scipy/special/_orthogonal.pyi#L222
+scipy.special._orthogonal,roots_sh_chebyt,overload,"(n: _IntegerType, mu: Literal[True]) -> _PointsAndWeightsAndMu",scipy.special.roots_sh_chebyt,indexed,scipy/special/_orthogonal.pyi#L227
+scipy.special._orthogonal,roots_sh_chebyu,overload,(n: _IntegerType) -> _PointsAndWeights,scipy.special.roots_sh_chebyu,indexed,scipy/special/_orthogonal.pyi#L233
+scipy.special._orthogonal,roots_sh_chebyu,overload,"(n: _IntegerType, mu: Literal[False]) -> _PointsAndWeights",scipy.special.roots_sh_chebyu,indexed,scipy/special/_orthogonal.pyi#L235
+scipy.special._orthogonal,roots_sh_chebyu,overload,"(n: _IntegerType, mu: Literal[True]) -> _PointsAndWeightsAndMu",scipy.special.roots_sh_chebyu,indexed,scipy/special/_orthogonal.pyi#L240
+scipy.special._orthogonal,roots_sh_jacobi,overload,"(n: _IntegerType, p1: _FloatingType, q1: _FloatingType) -> _PointsAndWeights",scipy.special.roots_sh_jacobi,indexed,scipy/special/_orthogonal.pyi#L72
+scipy.special._orthogonal,roots_sh_jacobi,overload,"(n: _IntegerType, p1: _FloatingType, q1: _FloatingType, mu: Literal[False]) -> _PointsAndWeights",scipy.special.roots_sh_jacobi,indexed,scipy/special/_orthogonal.pyi#L78
+scipy.special._orthogonal,roots_sh_jacobi,overload,"(n: _IntegerType, p1: _FloatingType, q1: _FloatingType, mu: Literal[True]) -> _PointsAndWeightsAndMu",scipy.special.roots_sh_jacobi,indexed,scipy/special/_orthogonal.pyi#L85
+scipy.special._orthogonal,roots_sh_legendre,overload,(n: _IntegerType) -> _PointsAndWeights,scipy.special.roots_sh_legendre,indexed,scipy/special/_orthogonal.pyi#L259
+scipy.special._orthogonal,roots_sh_legendre,overload,"(n: _IntegerType, mu: Literal[False]) -> _PointsAndWeights",scipy.special.roots_sh_legendre,indexed,scipy/special/_orthogonal.pyi#L261
+scipy.special._orthogonal,roots_sh_legendre,overload,"(n: _IntegerType, mu: Literal[True]) -> _PointsAndWeightsAndMu",scipy.special.roots_sh_legendre,indexed,scipy/special/_orthogonal.pyi#L266
+scipy.special._orthogonal,sh_chebyt,function,"(n: _IntegerType, monic: bool=...) -> orthopoly1d",scipy.special.sh_chebyt,indexed,scipy/special/_orthogonal.pyi#L318
+scipy.special._orthogonal,sh_chebyu,function,"(n: _IntegerType, monic: bool=...) -> orthopoly1d",scipy.special.sh_chebyu,indexed,scipy/special/_orthogonal.pyi#L319
+scipy.special._orthogonal,sh_jacobi,function,"(n: _IntegerType, p: _FloatingType, q: _FloatingType, monic: bool=...) -> orthopoly1d",scipy.special.sh_jacobi,indexed,scipy/special/_orthogonal.pyi#L320
+scipy.special._orthogonal,sh_legendre,function,"(n: _IntegerType, monic: bool=...) -> orthopoly1d",scipy.special.sh_legendre,indexed,scipy/special/_orthogonal.pyi#L317
+scipy.special._test_internal,_dd_exp,function,"(xhi: float, xlo: float) -> tuple[float, float]",,support,scipy/special/_test_internal.pyi#L8
+scipy.special._test_internal,_dd_log,function,"(xhi: float, xlo: float) -> tuple[float, float]",,support,scipy/special/_test_internal.pyi#L9
+scipy.special._test_internal,have_fenv,function,() -> bool,,support,scipy/special/_test_internal.pyi#L5
+scipy.special._test_internal,random_double,function,"(size: int, rng: np.random.RandomState) -> np.ndarray[tuple[int], np.dtype[np.float64]]",,support,scipy/special/_test_internal.pyi#L6
+scipy.special._test_internal,test_add_round,function,"(size: int, mode: Literal['up', 'down'], rng: np.random.RandomState) -> None",,support,scipy/special/_test_internal.pyi#L7
+scipy.special._ufuncs,_bivariate_normal_cdf,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L257
+scipy.special._ufuncs,_cosine_cdf,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L255
+scipy.special._ufuncs,_cosine_invcdf,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L256
+scipy.special._ufuncs,_cospi,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L258
+scipy.special._ufuncs,_ellip_harm,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L259
+scipy.special._ufuncs,_factorial,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L260
+scipy.special._ufuncs,_gen_harmonic,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L261
+scipy.special._ufuncs,_igam_fac,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L262
+scipy.special._ufuncs,_kolmogc,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L263
+scipy.special._ufuncs,_kolmogci,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L264
+scipy.special._ufuncs,_kolmogp,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L265
+scipy.special._ufuncs,_lambertw,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L266
+scipy.special._ufuncs,_lanczos_sum_expg_scaled,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L267
+scipy.special._ufuncs,_lgam1p,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L268
+scipy.special._ufuncs,_log1mexp,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L269
+scipy.special._ufuncs,_log1pmx,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L270
+scipy.special._ufuncs,_normalized_gen_harmonic,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L271
+scipy.special._ufuncs,_riemann_zeta,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L272
+scipy.special._ufuncs,_scaled_exp1,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L273
+scipy.special._ufuncs,_sf_error_test_function,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L274
+scipy.special._ufuncs,_sinpi,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L275
+scipy.special._ufuncs,_smirnovc,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L276
+scipy.special._ufuncs,_smirnovci,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L277
+scipy.special._ufuncs,_smirnovp,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L278
+scipy.special._ufuncs,_spherical_in,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L279
+scipy.special._ufuncs,_spherical_in_d,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L280
+scipy.special._ufuncs,_spherical_jn,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L281
+scipy.special._ufuncs,_spherical_jn_d,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L282
+scipy.special._ufuncs,_spherical_kn,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L283
+scipy.special._ufuncs,_spherical_kn_d,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L284
+scipy.special._ufuncs,_spherical_yn,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L285
+scipy.special._ufuncs,_spherical_yn_d,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L286
+scipy.special._ufuncs,_stirling2_inexact,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L287
+scipy.special._ufuncs,_struve_asymp_large_z,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L288
+scipy.special._ufuncs,_struve_bessel_series,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L289
+scipy.special._ufuncs,_struve_power_series,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L290
+scipy.special._ufuncs,_zeta,attribute,np.ufunc,,support,scipy/special/_ufuncs.pyi#L291
+scipy.special._ufuncs,agm,attribute,np.ufunc,scipy.special.agm,indexed,scipy/special/_ufuncs.pyi#L292
+scipy.special._ufuncs,airy,attribute,np.ufunc,scipy.special.airy,indexed,scipy/special/_ufuncs.pyi#L293
+scipy.special._ufuncs,airye,attribute,np.ufunc,scipy.special.airye,indexed,scipy/special/_ufuncs.pyi#L294
+scipy.special._ufuncs,bdtr,attribute,np.ufunc,scipy.special.bdtr,indexed,scipy/special/_ufuncs.pyi#L295
+scipy.special._ufuncs,bdtrc,attribute,np.ufunc,scipy.special.bdtrc,indexed,scipy/special/_ufuncs.pyi#L296
+scipy.special._ufuncs,bdtri,attribute,np.ufunc,scipy.special.bdtri,indexed,scipy/special/_ufuncs.pyi#L297
+scipy.special._ufuncs,bdtrik,attribute,np.ufunc,scipy.special.bdtrik,indexed,scipy/special/_ufuncs.pyi#L298
+scipy.special._ufuncs,bdtrin,attribute,np.ufunc,scipy.special.bdtrin,indexed,scipy/special/_ufuncs.pyi#L299
+scipy.special._ufuncs,bei,attribute,np.ufunc,scipy.special.bei,indexed,scipy/special/_ufuncs.pyi#L300
+scipy.special._ufuncs,beip,attribute,np.ufunc,scipy.special.beip,indexed,scipy/special/_ufuncs.pyi#L301
+scipy.special._ufuncs,ber,attribute,np.ufunc,scipy.special.ber,indexed,scipy/special/_ufuncs.pyi#L302
+scipy.special._ufuncs,berp,attribute,np.ufunc,scipy.special.berp,indexed,scipy/special/_ufuncs.pyi#L303
+scipy.special._ufuncs,besselpoly,attribute,np.ufunc,scipy.special.besselpoly,indexed,scipy/special/_ufuncs.pyi#L304
+scipy.special._ufuncs,beta,attribute,np.ufunc,scipy.special.beta,indexed,scipy/special/_ufuncs.pyi#L305
+scipy.special._ufuncs,betainc,attribute,np.ufunc,scipy.special.betainc,indexed,scipy/special/_ufuncs.pyi#L306
+scipy.special._ufuncs,betaincc,attribute,np.ufunc,scipy.special.betaincc,indexed,scipy/special/_ufuncs.pyi#L307
+scipy.special._ufuncs,betainccinv,attribute,np.ufunc,scipy.special.betainccinv,indexed,scipy/special/_ufuncs.pyi#L308
+scipy.special._ufuncs,betaincinv,attribute,np.ufunc,scipy.special.betaincinv,indexed,scipy/special/_ufuncs.pyi#L309
+scipy.special._ufuncs,betaln,attribute,np.ufunc,scipy.special.betaln,indexed,scipy/special/_ufuncs.pyi#L310
+scipy.special._ufuncs,binom,attribute,np.ufunc,scipy.special.binom,indexed,scipy/special/_ufuncs.pyi#L311
+scipy.special._ufuncs,boxcox,attribute,np.ufunc,scipy.special.boxcox,indexed,scipy/special/_ufuncs.pyi#L313
+scipy.special._ufuncs,boxcox1p,attribute,np.ufunc,scipy.special.boxcox1p,indexed,scipy/special/_ufuncs.pyi#L312
+scipy.special._ufuncs,btdtria,attribute,np.ufunc,scipy.special.btdtria,indexed,scipy/special/_ufuncs.pyi#L314
+scipy.special._ufuncs,btdtrib,attribute,np.ufunc,scipy.special.btdtrib,indexed,scipy/special/_ufuncs.pyi#L315
+scipy.special._ufuncs,cbrt,attribute,np.ufunc,scipy.special.cbrt,indexed,scipy/special/_ufuncs.pyi#L316
+scipy.special._ufuncs,chdtr,attribute,np.ufunc,scipy.special.chdtr,indexed,scipy/special/_ufuncs.pyi#L317
+scipy.special._ufuncs,chdtrc,attribute,np.ufunc,scipy.special.chdtrc,indexed,scipy/special/_ufuncs.pyi#L318
+scipy.special._ufuncs,chdtri,attribute,np.ufunc,scipy.special.chdtri,indexed,scipy/special/_ufuncs.pyi#L319
+scipy.special._ufuncs,chdtriv,attribute,np.ufunc,scipy.special.chdtriv,indexed,scipy/special/_ufuncs.pyi#L320
+scipy.special._ufuncs,chndtr,attribute,np.ufunc,scipy.special.chndtr,indexed,scipy/special/_ufuncs.pyi#L321
+scipy.special._ufuncs,chndtridf,attribute,np.ufunc,scipy.special.chndtridf,indexed,scipy/special/_ufuncs.pyi#L322
+scipy.special._ufuncs,chndtrinc,attribute,np.ufunc,scipy.special.chndtrinc,indexed,scipy/special/_ufuncs.pyi#L323
+scipy.special._ufuncs,chndtrix,attribute,np.ufunc,scipy.special.chndtrix,indexed,scipy/special/_ufuncs.pyi#L324
+scipy.special._ufuncs,cosdg,attribute,np.ufunc,scipy.special.cosdg,indexed,scipy/special/_ufuncs.pyi#L325
+scipy.special._ufuncs,cosm1,attribute,np.ufunc,scipy.special.cosm1,indexed,scipy/special/_ufuncs.pyi#L326
+scipy.special._ufuncs,cotdg,attribute,np.ufunc,scipy.special.cotdg,indexed,scipy/special/_ufuncs.pyi#L327
+scipy.special._ufuncs,dawsn,attribute,np.ufunc,scipy.special.dawsn,indexed,scipy/special/_ufuncs.pyi#L328
+scipy.special._ufuncs,ellipe,attribute,np.ufunc,scipy.special.ellipe,indexed,scipy/special/_ufuncs.pyi#L329
+scipy.special._ufuncs,ellipeinc,attribute,np.ufunc,scipy.special.ellipeinc,indexed,scipy/special/_ufuncs.pyi#L330
+scipy.special._ufuncs,ellipj,attribute,np.ufunc,scipy.special.ellipj,indexed,scipy/special/_ufuncs.pyi#L331
+scipy.special._ufuncs,ellipk,attribute,np.ufunc,scipy.special.ellipk,indexed,scipy/special/_ufuncs.pyi#L332
+scipy.special._ufuncs,ellipkinc,attribute,np.ufunc,scipy.special.ellipkinc,indexed,scipy/special/_ufuncs.pyi#L333
+scipy.special._ufuncs,ellipkm1,attribute,np.ufunc,scipy.special.ellipkm1,indexed,scipy/special/_ufuncs.pyi#L334
+scipy.special._ufuncs,elliprc,attribute,np.ufunc,scipy.special.elliprc,indexed,scipy/special/_ufuncs.pyi#L335
+scipy.special._ufuncs,elliprd,attribute,np.ufunc,scipy.special.elliprd,indexed,scipy/special/_ufuncs.pyi#L336
+scipy.special._ufuncs,elliprf,attribute,np.ufunc,scipy.special.elliprf,indexed,scipy/special/_ufuncs.pyi#L337
+scipy.special._ufuncs,elliprg,attribute,np.ufunc,scipy.special.elliprg,indexed,scipy/special/_ufuncs.pyi#L338
+scipy.special._ufuncs,elliprj,attribute,np.ufunc,scipy.special.elliprj,indexed,scipy/special/_ufuncs.pyi#L339
+scipy.special._ufuncs,entr,attribute,np.ufunc,scipy.special.entr,indexed,scipy/special/_ufuncs.pyi#L340
+scipy.special._ufuncs,erf,attribute,np.ufunc,scipy.special.erf,indexed,scipy/special/_ufuncs.pyi#L341
+scipy.special._ufuncs,erfc,attribute,np.ufunc,scipy.special.erfc,indexed,scipy/special/_ufuncs.pyi#L342
+scipy.special._ufuncs,erfcinv,attribute,np.ufunc,scipy.special.erfcinv,indexed,scipy/special/_ufuncs.pyi#L343
+scipy.special._ufuncs,erfcx,attribute,np.ufunc,scipy.special.erfcx,indexed,scipy/special/_ufuncs.pyi#L344
+scipy.special._ufuncs,erfi,attribute,np.ufunc,scipy.special.erfi,indexed,scipy/special/_ufuncs.pyi#L345
+scipy.special._ufuncs,erfinv,attribute,np.ufunc,scipy.special.erfinv,indexed,scipy/special/_ufuncs.pyi#L346
+scipy.special._ufuncs,errstate,class,,scipy.special.errstate,indexed,scipy/special/_ufuncs.pyi#L245
+scipy.special._ufuncs,errstate.__enter__,method,(self) -> None,scipy.special.errstate.__enter__,indexed,scipy/special/_ufuncs.pyi#L247
+scipy.special._ufuncs,errstate.__exit__,method,"(self, exc_type: Any, exc_value: Any, traceback: Any) -> None",scipy.special.errstate.__exit__,indexed,scipy/special/_ufuncs.pyi#L248
+scipy.special._ufuncs,errstate.__init__,method,"(self, **kargs: str) -> None",scipy.special.errstate.__init__,indexed,scipy/special/_ufuncs.pyi#L246
+scipy.special._ufuncs,eval_chebyc,attribute,np.ufunc,scipy.special.eval_chebyc,indexed,scipy/special/_ufuncs.pyi#L347
+scipy.special._ufuncs,eval_chebys,attribute,np.ufunc,scipy.special.eval_chebys,indexed,scipy/special/_ufuncs.pyi#L348
+scipy.special._ufuncs,eval_chebyt,attribute,np.ufunc,scipy.special.eval_chebyt,indexed,scipy/special/_ufuncs.pyi#L349
+scipy.special._ufuncs,eval_chebyu,attribute,np.ufunc,scipy.special.eval_chebyu,indexed,scipy/special/_ufuncs.pyi#L350
+scipy.special._ufuncs,eval_gegenbauer,attribute,np.ufunc,scipy.special.eval_gegenbauer,indexed,scipy/special/_ufuncs.pyi#L351
+scipy.special._ufuncs,eval_genlaguerre,attribute,np.ufunc,scipy.special.eval_genlaguerre,indexed,scipy/special/_ufuncs.pyi#L352
+scipy.special._ufuncs,eval_hermite,attribute,np.ufunc,scipy.special.eval_hermite,indexed,scipy/special/_ufuncs.pyi#L353
+scipy.special._ufuncs,eval_hermitenorm,attribute,np.ufunc,scipy.special.eval_hermitenorm,indexed,scipy/special/_ufuncs.pyi#L354
+scipy.special._ufuncs,eval_jacobi,attribute,np.ufunc,scipy.special.eval_jacobi,indexed,scipy/special/_ufuncs.pyi#L355
+scipy.special._ufuncs,eval_laguerre,attribute,np.ufunc,scipy.special.eval_laguerre,indexed,scipy/special/_ufuncs.pyi#L356
+scipy.special._ufuncs,eval_legendre,attribute,np.ufunc,scipy.special.eval_legendre,indexed,scipy/special/_ufuncs.pyi#L357
+scipy.special._ufuncs,eval_sh_chebyt,attribute,np.ufunc,scipy.special.eval_sh_chebyt,indexed,scipy/special/_ufuncs.pyi#L358
+scipy.special._ufuncs,eval_sh_chebyu,attribute,np.ufunc,scipy.special.eval_sh_chebyu,indexed,scipy/special/_ufuncs.pyi#L359
+scipy.special._ufuncs,eval_sh_jacobi,attribute,np.ufunc,scipy.special.eval_sh_jacobi,indexed,scipy/special/_ufuncs.pyi#L360
+scipy.special._ufuncs,eval_sh_legendre,attribute,np.ufunc,scipy.special.eval_sh_legendre,indexed,scipy/special/_ufuncs.pyi#L361
+scipy.special._ufuncs,exp1,attribute,np.ufunc,scipy.special.exp1,indexed,scipy/special/_ufuncs.pyi#L363
+scipy.special._ufuncs,exp10,attribute,np.ufunc,scipy.special.exp10,indexed,scipy/special/_ufuncs.pyi#L362
+scipy.special._ufuncs,exp2,attribute,np.ufunc,scipy.special.exp2,indexed,scipy/special/_ufuncs.pyi#L364
+scipy.special._ufuncs,expi,attribute,np.ufunc,scipy.special.expi,indexed,scipy/special/_ufuncs.pyi#L365
+scipy.special._ufuncs,expit,attribute,np.ufunc,scipy.special.expit,indexed,scipy/special/_ufuncs.pyi#L366
+scipy.special._ufuncs,expm1,attribute,np.ufunc,scipy.special.expm1,indexed,scipy/special/_ufuncs.pyi#L367
+scipy.special._ufuncs,expn,attribute,np.ufunc,scipy.special.expn,indexed,scipy/special/_ufuncs.pyi#L368
+scipy.special._ufuncs,exprel,attribute,np.ufunc,scipy.special.exprel,indexed,scipy/special/_ufuncs.pyi#L369
+scipy.special._ufuncs,fdtr,attribute,np.ufunc,scipy.special.fdtr,indexed,scipy/special/_ufuncs.pyi#L370
+scipy.special._ufuncs,fdtrc,attribute,np.ufunc,scipy.special.fdtrc,indexed,scipy/special/_ufuncs.pyi#L371
+scipy.special._ufuncs,fdtri,attribute,np.ufunc,scipy.special.fdtri,indexed,scipy/special/_ufuncs.pyi#L372
+scipy.special._ufuncs,fdtridfd,attribute,np.ufunc,scipy.special.fdtridfd,indexed,scipy/special/_ufuncs.pyi#L373
+scipy.special._ufuncs,fresnel,attribute,np.ufunc,scipy.special.fresnel,indexed,scipy/special/_ufuncs.pyi#L374
+scipy.special._ufuncs,gamma,attribute,np.ufunc,scipy.special.gamma,indexed,scipy/special/_ufuncs.pyi#L375
+scipy.special._ufuncs,gammainc,attribute,np.ufunc,scipy.special.gammainc,indexed,scipy/special/_ufuncs.pyi#L376
+scipy.special._ufuncs,gammaincc,attribute,np.ufunc,scipy.special.gammaincc,indexed,scipy/special/_ufuncs.pyi#L377
+scipy.special._ufuncs,gammainccinv,attribute,np.ufunc,scipy.special.gammainccinv,indexed,scipy/special/_ufuncs.pyi#L378
+scipy.special._ufuncs,gammaincinv,attribute,np.ufunc,scipy.special.gammaincinv,indexed,scipy/special/_ufuncs.pyi#L379
+scipy.special._ufuncs,gammaln,attribute,np.ufunc,scipy.special.gammaln,indexed,scipy/special/_ufuncs.pyi#L380
+scipy.special._ufuncs,gammasgn,attribute,np.ufunc,scipy.special.gammasgn,indexed,scipy/special/_ufuncs.pyi#L381
+scipy.special._ufuncs,gdtr,attribute,np.ufunc,scipy.special.gdtr,indexed,scipy/special/_ufuncs.pyi#L382
+scipy.special._ufuncs,gdtrc,attribute,np.ufunc,scipy.special.gdtrc,indexed,scipy/special/_ufuncs.pyi#L383
+scipy.special._ufuncs,gdtria,attribute,np.ufunc,scipy.special.gdtria,indexed,scipy/special/_ufuncs.pyi#L384
+scipy.special._ufuncs,gdtrib,attribute,np.ufunc,scipy.special.gdtrib,indexed,scipy/special/_ufuncs.pyi#L385
+scipy.special._ufuncs,gdtrix,attribute,np.ufunc,scipy.special.gdtrix,indexed,scipy/special/_ufuncs.pyi#L386
+scipy.special._ufuncs,geterr,function,"() -> dict[str, str]",scipy.special.geterr,indexed,scipy/special/_ufuncs.pyi#L242
+scipy.special._ufuncs,hankel1,attribute,np.ufunc,scipy.special.hankel1,indexed,scipy/special/_ufuncs.pyi#L387
+scipy.special._ufuncs,hankel1e,attribute,np.ufunc,scipy.special.hankel1e,indexed,scipy/special/_ufuncs.pyi#L388
+scipy.special._ufuncs,hankel2,attribute,np.ufunc,scipy.special.hankel2,indexed,scipy/special/_ufuncs.pyi#L389
+scipy.special._ufuncs,hankel2e,attribute,np.ufunc,scipy.special.hankel2e,indexed,scipy/special/_ufuncs.pyi#L390
+scipy.special._ufuncs,huber,attribute,np.ufunc,scipy.special.huber,indexed,scipy/special/_ufuncs.pyi#L391
+scipy.special._ufuncs,hyp0f1,attribute,np.ufunc,scipy.special.hyp0f1,indexed,scipy/special/_ufuncs.pyi#L392
+scipy.special._ufuncs,hyp1f1,attribute,np.ufunc,scipy.special.hyp1f1,indexed,scipy/special/_ufuncs.pyi#L393
+scipy.special._ufuncs,hyp2f1,attribute,np.ufunc,scipy.special.hyp2f1,indexed,scipy/special/_ufuncs.pyi#L394
+scipy.special._ufuncs,hyperu,attribute,np.ufunc,scipy.special.hyperu,indexed,scipy/special/_ufuncs.pyi#L395
+scipy.special._ufuncs,i0,attribute,np.ufunc,scipy.special.i0,indexed,scipy/special/_ufuncs.pyi#L396
+scipy.special._ufuncs,i0e,attribute,np.ufunc,scipy.special.i0e,indexed,scipy/special/_ufuncs.pyi#L397
+scipy.special._ufuncs,i1,attribute,np.ufunc,scipy.special.i1,indexed,scipy/special/_ufuncs.pyi#L398
+scipy.special._ufuncs,i1e,attribute,np.ufunc,scipy.special.i1e,indexed,scipy/special/_ufuncs.pyi#L399
+scipy.special._ufuncs,inv_boxcox,attribute,np.ufunc,scipy.special.inv_boxcox,indexed,scipy/special/_ufuncs.pyi#L401
+scipy.special._ufuncs,inv_boxcox1p,attribute,np.ufunc,scipy.special.inv_boxcox1p,indexed,scipy/special/_ufuncs.pyi#L400
+scipy.special._ufuncs,it2i0k0,attribute,np.ufunc,scipy.special.it2i0k0,indexed,scipy/special/_ufuncs.pyi#L402
+scipy.special._ufuncs,it2j0y0,attribute,np.ufunc,scipy.special.it2j0y0,indexed,scipy/special/_ufuncs.pyi#L403
+scipy.special._ufuncs,it2struve0,attribute,np.ufunc,scipy.special.it2struve0,indexed,scipy/special/_ufuncs.pyi#L404
+scipy.special._ufuncs,itairy,attribute,np.ufunc,scipy.special.itairy,indexed,scipy/special/_ufuncs.pyi#L405
+scipy.special._ufuncs,iti0k0,attribute,np.ufunc,scipy.special.iti0k0,indexed,scipy/special/_ufuncs.pyi#L406
+scipy.special._ufuncs,itj0y0,attribute,np.ufunc,scipy.special.itj0y0,indexed,scipy/special/_ufuncs.pyi#L407
+scipy.special._ufuncs,itmodstruve0,attribute,np.ufunc,scipy.special.itmodstruve0,indexed,scipy/special/_ufuncs.pyi#L408
+scipy.special._ufuncs,itstruve0,attribute,np.ufunc,scipy.special.itstruve0,indexed,scipy/special/_ufuncs.pyi#L409
+scipy.special._ufuncs,iv,attribute,np.ufunc,scipy.special.iv,indexed,scipy/special/_ufuncs.pyi#L410
+scipy.special._ufuncs,ive,attribute,np.ufunc,scipy.special.ive,indexed,scipy/special/_ufuncs.pyi#L411
+scipy.special._ufuncs,j0,attribute,np.ufunc,scipy.special.j0,indexed,scipy/special/_ufuncs.pyi#L412
+scipy.special._ufuncs,j1,attribute,np.ufunc,scipy.special.j1,indexed,scipy/special/_ufuncs.pyi#L413
+scipy.special._ufuncs,jn,attribute,np.ufunc,scipy.special.jv,indexed,scipy/special/_ufuncs.pyi#L414
+scipy.special._ufuncs,jv,attribute,np.ufunc,scipy.special.jv,indexed,scipy/special/_ufuncs.pyi#L415
+scipy.special._ufuncs,jve,attribute,np.ufunc,scipy.special.jve,indexed,scipy/special/_ufuncs.pyi#L416
+scipy.special._ufuncs,k0,attribute,np.ufunc,scipy.special.k0,indexed,scipy/special/_ufuncs.pyi#L417
+scipy.special._ufuncs,k0e,attribute,np.ufunc,scipy.special.k0e,indexed,scipy/special/_ufuncs.pyi#L418
+scipy.special._ufuncs,k1,attribute,np.ufunc,scipy.special.k1,indexed,scipy/special/_ufuncs.pyi#L419
+scipy.special._ufuncs,k1e,attribute,np.ufunc,scipy.special.k1e,indexed,scipy/special/_ufuncs.pyi#L420
+scipy.special._ufuncs,kei,attribute,np.ufunc,scipy.special.kei,indexed,scipy/special/_ufuncs.pyi#L421
+scipy.special._ufuncs,keip,attribute,np.ufunc,scipy.special.keip,indexed,scipy/special/_ufuncs.pyi#L422
+scipy.special._ufuncs,kelvin,attribute,np.ufunc,scipy.special.kelvin,indexed,scipy/special/_ufuncs.pyi#L423
+scipy.special._ufuncs,ker,attribute,np.ufunc,scipy.special.ker,indexed,scipy/special/_ufuncs.pyi#L424
+scipy.special._ufuncs,kerp,attribute,np.ufunc,scipy.special.kerp,indexed,scipy/special/_ufuncs.pyi#L425
+scipy.special._ufuncs,kl_div,attribute,np.ufunc,scipy.special.kl_div,indexed,scipy/special/_ufuncs.pyi#L426
+scipy.special._ufuncs,kn,attribute,np.ufunc,scipy.special.kn,indexed,scipy/special/_ufuncs.pyi#L427
+scipy.special._ufuncs,kolmogi,attribute,np.ufunc,scipy.special.kolmogi,indexed,scipy/special/_ufuncs.pyi#L428
+scipy.special._ufuncs,kolmogorov,attribute,np.ufunc,scipy.special.kolmogorov,indexed,scipy/special/_ufuncs.pyi#L429
+scipy.special._ufuncs,kv,attribute,np.ufunc,scipy.special.kv,indexed,scipy/special/_ufuncs.pyi#L430
+scipy.special._ufuncs,kve,attribute,np.ufunc,scipy.special.kve,indexed,scipy/special/_ufuncs.pyi#L431
+scipy.special._ufuncs,log1p,attribute,np.ufunc,scipy.special.log1p,indexed,scipy/special/_ufuncs.pyi#L432
+scipy.special._ufuncs,log_expit,attribute,np.ufunc,scipy.special.log_expit,indexed,scipy/special/_ufuncs.pyi#L433
+scipy.special._ufuncs,log_ndtr,attribute,np.ufunc,scipy.special.log_ndtr,indexed,scipy/special/_ufuncs.pyi#L434
+scipy.special._ufuncs,log_wright_bessel,attribute,np.ufunc,scipy.special.log_wright_bessel,indexed,scipy/special/_ufuncs.pyi#L435
+scipy.special._ufuncs,loggamma,attribute,np.ufunc,scipy.special.loggamma,indexed,scipy/special/_ufuncs.pyi#L436
+scipy.special._ufuncs,logit,attribute,np.ufunc,scipy.special.logit,indexed,scipy/special/_ufuncs.pyi#L437
+scipy.special._ufuncs,lpmv,attribute,np.ufunc,scipy.special.lpmv,indexed,scipy/special/_ufuncs.pyi#L438
+scipy.special._ufuncs,mathieu_a,attribute,np.ufunc,scipy.special.mathieu_a,indexed,scipy/special/_ufuncs.pyi#L439
+scipy.special._ufuncs,mathieu_b,attribute,np.ufunc,scipy.special.mathieu_b,indexed,scipy/special/_ufuncs.pyi#L440
+scipy.special._ufuncs,mathieu_cem,attribute,np.ufunc,scipy.special.mathieu_cem,indexed,scipy/special/_ufuncs.pyi#L441
+scipy.special._ufuncs,mathieu_modcem1,attribute,np.ufunc,scipy.special.mathieu_modcem1,indexed,scipy/special/_ufuncs.pyi#L442
+scipy.special._ufuncs,mathieu_modcem2,attribute,np.ufunc,scipy.special.mathieu_modcem2,indexed,scipy/special/_ufuncs.pyi#L443
+scipy.special._ufuncs,mathieu_modsem1,attribute,np.ufunc,scipy.special.mathieu_modsem1,indexed,scipy/special/_ufuncs.pyi#L444
+scipy.special._ufuncs,mathieu_modsem2,attribute,np.ufunc,scipy.special.mathieu_modsem2,indexed,scipy/special/_ufuncs.pyi#L445
+scipy.special._ufuncs,mathieu_sem,attribute,np.ufunc,scipy.special.mathieu_sem,indexed,scipy/special/_ufuncs.pyi#L446
+scipy.special._ufuncs,modfresnelm,attribute,np.ufunc,scipy.special.modfresnelm,indexed,scipy/special/_ufuncs.pyi#L447
+scipy.special._ufuncs,modfresnelp,attribute,np.ufunc,scipy.special.modfresnelp,indexed,scipy/special/_ufuncs.pyi#L448
+scipy.special._ufuncs,modstruve,attribute,np.ufunc,scipy.special.modstruve,indexed,scipy/special/_ufuncs.pyi#L449
+scipy.special._ufuncs,nbdtr,attribute,np.ufunc,scipy.special.nbdtr,indexed,scipy/special/_ufuncs.pyi#L450
+scipy.special._ufuncs,nbdtrc,attribute,np.ufunc,scipy.special.nbdtrc,indexed,scipy/special/_ufuncs.pyi#L451
+scipy.special._ufuncs,nbdtri,attribute,np.ufunc,scipy.special.nbdtri,indexed,scipy/special/_ufuncs.pyi#L452
+scipy.special._ufuncs,nbdtrik,attribute,np.ufunc,scipy.special.nbdtrik,indexed,scipy/special/_ufuncs.pyi#L453
+scipy.special._ufuncs,nbdtrin,attribute,np.ufunc,scipy.special.nbdtrin,indexed,scipy/special/_ufuncs.pyi#L454
+scipy.special._ufuncs,ncfdtr,attribute,np.ufunc,scipy.special.ncfdtr,indexed,scipy/special/_ufuncs.pyi#L455
+scipy.special._ufuncs,ncfdtri,attribute,np.ufunc,scipy.special.ncfdtri,indexed,scipy/special/_ufuncs.pyi#L456
+scipy.special._ufuncs,ncfdtridfd,attribute,np.ufunc,scipy.special.ncfdtridfd,indexed,scipy/special/_ufuncs.pyi#L457
+scipy.special._ufuncs,ncfdtridfn,attribute,np.ufunc,scipy.special.ncfdtridfn,indexed,scipy/special/_ufuncs.pyi#L458
+scipy.special._ufuncs,ncfdtrinc,attribute,np.ufunc,scipy.special.ncfdtrinc,indexed,scipy/special/_ufuncs.pyi#L459
+scipy.special._ufuncs,nctdtr,attribute,np.ufunc,scipy.special.nctdtr,indexed,scipy/special/_ufuncs.pyi#L460
+scipy.special._ufuncs,nctdtridf,attribute,np.ufunc,scipy.special.nctdtridf,indexed,scipy/special/_ufuncs.pyi#L461
+scipy.special._ufuncs,nctdtrinc,attribute,np.ufunc,scipy.special.nctdtrinc,indexed,scipy/special/_ufuncs.pyi#L462
+scipy.special._ufuncs,nctdtrit,attribute,np.ufunc,scipy.special.nctdtrit,indexed,scipy/special/_ufuncs.pyi#L463
+scipy.special._ufuncs,ndtr,attribute,np.ufunc,scipy.special.ndtr,indexed,scipy/special/_ufuncs.pyi#L464
+scipy.special._ufuncs,ndtri,attribute,np.ufunc,scipy.special.ndtri,indexed,scipy/special/_ufuncs.pyi#L465
+scipy.special._ufuncs,ndtri_exp,attribute,np.ufunc,scipy.special.ndtri_exp,indexed,scipy/special/_ufuncs.pyi#L466
+scipy.special._ufuncs,nrdtrimn,attribute,np.ufunc,scipy.special.nrdtrimn,indexed,scipy/special/_ufuncs.pyi#L467
+scipy.special._ufuncs,nrdtrisd,attribute,np.ufunc,scipy.special.nrdtrisd,indexed,scipy/special/_ufuncs.pyi#L468
+scipy.special._ufuncs,obl_ang1,attribute,np.ufunc,scipy.special.obl_ang1,indexed,scipy/special/_ufuncs.pyi#L469
+scipy.special._ufuncs,obl_ang1_cv,attribute,np.ufunc,scipy.special.obl_ang1_cv,indexed,scipy/special/_ufuncs.pyi#L470
+scipy.special._ufuncs,obl_cv,attribute,np.ufunc,scipy.special.obl_cv,indexed,scipy/special/_ufuncs.pyi#L471
+scipy.special._ufuncs,obl_rad1,attribute,np.ufunc,scipy.special.obl_rad1,indexed,scipy/special/_ufuncs.pyi#L472
+scipy.special._ufuncs,obl_rad1_cv,attribute,np.ufunc,scipy.special.obl_rad1_cv,indexed,scipy/special/_ufuncs.pyi#L473
+scipy.special._ufuncs,obl_rad2,attribute,np.ufunc,scipy.special.obl_rad2,indexed,scipy/special/_ufuncs.pyi#L474
+scipy.special._ufuncs,obl_rad2_cv,attribute,np.ufunc,scipy.special.obl_rad2_cv,indexed,scipy/special/_ufuncs.pyi#L475
+scipy.special._ufuncs,owens_t,attribute,np.ufunc,scipy.special.owens_t,indexed,scipy/special/_ufuncs.pyi#L476
+scipy.special._ufuncs,pbdv,attribute,np.ufunc,scipy.special.pbdv,indexed,scipy/special/_ufuncs.pyi#L477
+scipy.special._ufuncs,pbvv,attribute,np.ufunc,scipy.special.pbvv,indexed,scipy/special/_ufuncs.pyi#L478
+scipy.special._ufuncs,pbwa,attribute,np.ufunc,scipy.special.pbwa,indexed,scipy/special/_ufuncs.pyi#L479
+scipy.special._ufuncs,pdtr,attribute,np.ufunc,scipy.special.pdtr,indexed,scipy/special/_ufuncs.pyi#L480
+scipy.special._ufuncs,pdtrc,attribute,np.ufunc,scipy.special.pdtrc,indexed,scipy/special/_ufuncs.pyi#L481
+scipy.special._ufuncs,pdtri,attribute,np.ufunc,scipy.special.pdtri,indexed,scipy/special/_ufuncs.pyi#L482
+scipy.special._ufuncs,pdtrik,attribute,np.ufunc,scipy.special.pdtrik,indexed,scipy/special/_ufuncs.pyi#L483
+scipy.special._ufuncs,poch,attribute,np.ufunc,scipy.special.poch,indexed,scipy/special/_ufuncs.pyi#L484
+scipy.special._ufuncs,powm1,attribute,np.ufunc,scipy.special.powm1,indexed,scipy/special/_ufuncs.pyi#L485
+scipy.special._ufuncs,pro_ang1,attribute,np.ufunc,scipy.special.pro_ang1,indexed,scipy/special/_ufuncs.pyi#L486
+scipy.special._ufuncs,pro_ang1_cv,attribute,np.ufunc,scipy.special.pro_ang1_cv,indexed,scipy/special/_ufuncs.pyi#L487
+scipy.special._ufuncs,pro_cv,attribute,np.ufunc,scipy.special.pro_cv,indexed,scipy/special/_ufuncs.pyi#L488
+scipy.special._ufuncs,pro_rad1,attribute,np.ufunc,scipy.special.pro_rad1,indexed,scipy/special/_ufuncs.pyi#L489
+scipy.special._ufuncs,pro_rad1_cv,attribute,np.ufunc,scipy.special.pro_rad1_cv,indexed,scipy/special/_ufuncs.pyi#L490
+scipy.special._ufuncs,pro_rad2,attribute,np.ufunc,scipy.special.pro_rad2,indexed,scipy/special/_ufuncs.pyi#L491
+scipy.special._ufuncs,pro_rad2_cv,attribute,np.ufunc,scipy.special.pro_rad2_cv,indexed,scipy/special/_ufuncs.pyi#L492
+scipy.special._ufuncs,pseudo_huber,attribute,np.ufunc,scipy.special.pseudo_huber,indexed,scipy/special/_ufuncs.pyi#L493
+scipy.special._ufuncs,psi,attribute,np.ufunc,scipy.special.psi,indexed,scipy/special/_ufuncs.pyi#L494
+scipy.special._ufuncs,radian,attribute,np.ufunc,scipy.special.radian,indexed,scipy/special/_ufuncs.pyi#L495
+scipy.special._ufuncs,rel_entr,attribute,np.ufunc,scipy.special.rel_entr,indexed,scipy/special/_ufuncs.pyi#L496
+scipy.special._ufuncs,rgamma,attribute,np.ufunc,scipy.special.rgamma,indexed,scipy/special/_ufuncs.pyi#L497
+scipy.special._ufuncs,round,attribute,np.ufunc,scipy.special.round,indexed,scipy/special/_ufuncs.pyi#L498
+scipy.special._ufuncs,seterr,function,"(**kwargs: str) -> dict[str, str]",scipy.special.seterr,indexed,scipy/special/_ufuncs.pyi#L243
+scipy.special._ufuncs,shichi,attribute,np.ufunc,scipy.special.shichi,indexed,scipy/special/_ufuncs.pyi#L499
+scipy.special._ufuncs,sici,attribute,np.ufunc,scipy.special.sici,indexed,scipy/special/_ufuncs.pyi#L500
+scipy.special._ufuncs,sindg,attribute,np.ufunc,scipy.special.sindg,indexed,scipy/special/_ufuncs.pyi#L501
+scipy.special._ufuncs,smirnov,attribute,np.ufunc,scipy.special.smirnov,indexed,scipy/special/_ufuncs.pyi#L502
+scipy.special._ufuncs,smirnovi,attribute,np.ufunc,scipy.special.smirnovi,indexed,scipy/special/_ufuncs.pyi#L503
+scipy.special._ufuncs,spence,attribute,np.ufunc,scipy.special.spence,indexed,scipy/special/_ufuncs.pyi#L504
+scipy.special._ufuncs,stdtr,attribute,np.ufunc,scipy.special.stdtr,indexed,scipy/special/_ufuncs.pyi#L505
+scipy.special._ufuncs,stdtridf,attribute,np.ufunc,scipy.special.stdtridf,indexed,scipy/special/_ufuncs.pyi#L506
+scipy.special._ufuncs,stdtrit,attribute,np.ufunc,scipy.special.stdtrit,indexed,scipy/special/_ufuncs.pyi#L507
+scipy.special._ufuncs,struve,attribute,np.ufunc,scipy.special.struve,indexed,scipy/special/_ufuncs.pyi#L508
+scipy.special._ufuncs,tandg,attribute,np.ufunc,scipy.special.tandg,indexed,scipy/special/_ufuncs.pyi#L509
+scipy.special._ufuncs,tklmbda,attribute,np.ufunc,scipy.special.tklmbda,indexed,scipy/special/_ufuncs.pyi#L510
+scipy.special._ufuncs,voigt_profile,attribute,np.ufunc,scipy.special.voigt_profile,indexed,scipy/special/_ufuncs.pyi#L511
+scipy.special._ufuncs,wofz,attribute,np.ufunc,scipy.special.wofz,indexed,scipy/special/_ufuncs.pyi#L512
+scipy.special._ufuncs,wright_bessel,attribute,np.ufunc,scipy.special.wright_bessel,indexed,scipy/special/_ufuncs.pyi#L513
+scipy.special._ufuncs,wrightomega,attribute,np.ufunc,scipy.special.wrightomega,indexed,scipy/special/_ufuncs.pyi#L514
+scipy.special._ufuncs,xlog1py,attribute,np.ufunc,scipy.special.xlog1py,indexed,scipy/special/_ufuncs.pyi#L515
+scipy.special._ufuncs,xlogy,attribute,np.ufunc,scipy.special.xlogy,indexed,scipy/special/_ufuncs.pyi#L516
+scipy.special._ufuncs,y0,attribute,np.ufunc,scipy.special.y0,indexed,scipy/special/_ufuncs.pyi#L517
+scipy.special._ufuncs,y1,attribute,np.ufunc,scipy.special.y1,indexed,scipy/special/_ufuncs.pyi#L518
+scipy.special._ufuncs,yn,attribute,np.ufunc,scipy.special.yn,indexed,scipy/special/_ufuncs.pyi#L519
+scipy.special._ufuncs,yv,attribute,np.ufunc,scipy.special.yv,indexed,scipy/special/_ufuncs.pyi#L520
+scipy.special._ufuncs,yve,attribute,np.ufunc,scipy.special.yve,indexed,scipy/special/_ufuncs.pyi#L521
+scipy.special._ufuncs,zetac,attribute,np.ufunc,scipy.special.zetac,indexed,scipy/special/_ufuncs.pyi#L522
+scipy.special.cython_special,__getattr__,function,(name) -> Any,,support,scipy/special/cython_special.pyi#L3
+scipy.stats._qmc_cy,_cy_van_der_corput,function,"(n: IntNumber, base: IntNumber, start_index: IntNumber, workers: IntNumber) -> np.ndarray",,support,scipy/stats/_qmc_cy.pyi#L40
+scipy.stats._qmc_cy,_cy_van_der_corput_scrambled,function,"(n: IntNumber, base: IntNumber, start_index: IntNumber, permutations: np.ndarray, workers: IntNumber) -> np.ndarray",,support,scipy/stats/_qmc_cy.pyi#L48
+scipy.stats._qmc_cy,_cy_wrapper_centered_discrepancy,function,"(sample: np.ndarray, iterative: bool, workers: IntNumber) -> float",,support,scipy/stats/_qmc_cy.pyi#L5
+scipy.stats._qmc_cy,_cy_wrapper_l2_star_discrepancy,function,"(sample: np.ndarray, iterative: bool, workers: IntNumber) -> float",,support,scipy/stats/_qmc_cy.pyi#L26
+scipy.stats._qmc_cy,_cy_wrapper_mixture_discrepancy,function,"(sample: np.ndarray, iterative: bool, workers: IntNumber) -> float",,support,scipy/stats/_qmc_cy.pyi#L19
+scipy.stats._qmc_cy,_cy_wrapper_update_discrepancy,function,"(x_new_view: np.ndarray, sample_view: np.ndarray, initial_disc: DecimalNumber) -> float",,support,scipy/stats/_qmc_cy.pyi#L33
+scipy.stats._qmc_cy,_cy_wrapper_wrap_around_discrepancy,function,"(sample: np.ndarray, iterative: bool, workers: IntNumber) -> float",,support,scipy/stats/_qmc_cy.pyi#L12
+scipy.stats._sobol,_MAXDEG,attribute,Literal[18],,support,scipy/stats/_sobol.pyi#L48
+scipy.stats._sobol,_MAXDIM,attribute,Literal[21201],,support,scipy/stats/_sobol.pyi#L47
+scipy.stats._sobol,_categorize,function,"(draws: np.ndarray, p_cumulative: np.ndarray, result: np.ndarray) -> None",,support,scipy/stats/_sobol.pyi#L41
+scipy.stats._sobol,_cscramble,function,"(dim: IntNumber, bits: IntNumber, ltm: np.ndarray, sv: np.ndarray) -> None",,support,scipy/stats/_sobol.pyi#L11
+scipy.stats._sobol,_draw,function,"(n: IntNumber, num_gen: IntNumber, dim: IntNumber, scale: float, sv: np.ndarray, quasi: np.ndarray, sample: np.ndarray) -> None",,support,scipy/stats/_sobol.pyi#L23
+scipy.stats._sobol,_fast_forward,function,"(n: IntNumber, num_gen: IntNumber, dim: IntNumber, sv: np.ndarray, quasi: np.ndarray) -> None",,support,scipy/stats/_sobol.pyi#L33
+scipy.stats._sobol,_fill_p_cumulative,function,"(p: np.ndarray, p_cumulative: np.ndarray) -> None",,support,scipy/stats/_sobol.pyi#L18
+scipy.stats._sobol,_initialize_v,function,"(v: np.ndarray, dim: IntNumber, bits: IntNumber) -> None",,support,scipy/stats/_sobol.pyi#L5
+scipy.stats._sobol,_test_find_index,function,"(p_cumulative: np.ndarray, size: int, value: float) -> int",,support,scipy/stats/_sobol.pyi#L50
+scipy.stats._unuran.unuran_wrapper,ArrayLike0D,assignment,bool | int | float | complex | str | bytes | np.generic,,support,scipy/stats/_unuran/unuran_wrapper.pyi#L9
+scipy.stats._unuran.unuran_wrapper,DAUDist,class,Protocol,,support,scipy/stats/_unuran/unuran_wrapper.pyi#L148
+scipy.stats._unuran.unuran_wrapper,DAUDist.pmf,property,"(self) -> Callable[..., float]",,support,scipy/stats/_unuran/unuran_wrapper.pyi#L150
+scipy.stats._unuran.unuran_wrapper,DAUDist.support,property,"(self) -> tuple[float, float]",,support,scipy/stats/_unuran/unuran_wrapper.pyi#L152
+scipy.stats._unuran.unuran_wrapper,DGTDist,class,Protocol,,support,scipy/stats/_unuran/unuran_wrapper.pyi#L163
+scipy.stats._unuran.unuran_wrapper,DGTDist.pmf,property,"(self) -> Callable[..., float]",,support,scipy/stats/_unuran/unuran_wrapper.pyi#L165
+scipy.stats._unuran.unuran_wrapper,DGTDist.support,property,"(self) -> tuple[float, float]",,support,scipy/stats/_unuran/unuran_wrapper.pyi#L167
+scipy.stats._unuran.unuran_wrapper,DiscreteAliasUrn,class,Method,scipy.stats.sampling.DiscreteAliasUrn,indexed,scipy/stats/_unuran/unuran_wrapper.pyi#L154
+scipy.stats._unuran.unuran_wrapper,DiscreteAliasUrn.__init__,method,"(self, dist: npt.ArrayLike | DAUDist, *, domain: None | tuple[float, float]=..., urn_factor: float=..., random_state: SeedType=...) -> None",scipy.stats.sampling.DiscreteAliasUrn,indexed,scipy/stats/_unuran/unuran_wrapper.pyi#L155
+scipy.stats._unuran.unuran_wrapper,DiscreteGuideTable,class,Method,scipy.stats.sampling.DiscreteGuideTable,indexed,scipy/stats/_unuran/unuran_wrapper.pyi#L169
+scipy.stats._unuran.unuran_wrapper,DiscreteGuideTable.__init__,method,"(self, dist: npt.ArrayLike | DGTDist, *, domain: None | tuple[float, float]=..., guide_factor: float=..., random_state: SeedType=...) -> None",scipy.stats.sampling.DiscreteGuideTable,indexed,scipy/stats/_unuran/unuran_wrapper.pyi#L170
+scipy.stats._unuran.unuran_wrapper,DiscreteGuideTable.ppf,overload,"(self, u: ArrayLike0D) -> float",scipy.stats.sampling.DiscreteGuideTable.ppf,indexed,scipy/stats/_unuran/unuran_wrapper.pyi#L177
+scipy.stats._unuran.unuran_wrapper,DiscreteGuideTable.ppf,overload,"(self, u: npt.ArrayLike) -> np.ndarray",scipy.stats.sampling.DiscreteGuideTable.ppf,indexed,scipy/stats/_unuran/unuran_wrapper.pyi#L179
+scipy.stats._unuran.unuran_wrapper,HINVDist,class,Protocol,,support,scipy/stats/_unuran/unuran_wrapper.pyi#L116
+scipy.stats._unuran.unuran_wrapper,HINVDist.cdf,property,"(self) -> Callable[..., float]",,support,scipy/stats/_unuran/unuran_wrapper.pyi#L120
+scipy.stats._unuran.unuran_wrapper,HINVDist.pdf,property,"(self) -> Callable[..., float]",,support,scipy/stats/_unuran/unuran_wrapper.pyi#L118
+scipy.stats._unuran.unuran_wrapper,HINVDist.support,property,"(self) -> tuple[float, float]",,support,scipy/stats/_unuran/unuran_wrapper.pyi#L122
+scipy.stats._unuran.unuran_wrapper,Method,class,,,support,scipy/stats/_unuran/unuran_wrapper.pyi#L19
+scipy.stats._unuran.unuran_wrapper,Method.rvs,overload,"(self, size: None=...) -> float | int",,support,scipy/stats/_unuran/unuran_wrapper.pyi#L21
+scipy.stats._unuran.unuran_wrapper,Method.rvs,overload,"(self, size: int | tuple[int, ...]=...) -> np.ndarray",,support,scipy/stats/_unuran/unuran_wrapper.pyi#L23
+scipy.stats._unuran.unuran_wrapper,Method.set_random_state,method,"(self, random_state: SeedType) -> None",,support,scipy/stats/_unuran/unuran_wrapper.pyi#L24
+scipy.stats._unuran.unuran_wrapper,NumericalInverseHermite,class,Method,scipy.stats.sampling.NumericalInverseHermite,indexed,scipy/stats/_unuran/unuran_wrapper.pyi#L125
+scipy.stats._unuran.unuran_wrapper,NumericalInverseHermite.__init__,method,"(self, dist: HINVDist, *, domain: None | tuple[float, float]=..., order: int=..., u_resolution: float=..., construction_points: None | npt.ArrayLike=..., max_intervals: int=..., random_state: SeedType=...) -> None",scipy.stats.sampling.NumericalInverseHermite,indexed,scipy/stats/_unuran/unuran_wrapper.pyi#L126
+scipy.stats._unuran.unuran_wrapper,NumericalInverseHermite.intervals,property,(self) -> int,scipy.stats.sampling.NumericalInverseHermite.intervals,indexed,scipy/stats/_unuran/unuran_wrapper.pyi#L136
+scipy.stats._unuran.unuran_wrapper,NumericalInverseHermite.ppf,overload,"(self, u: ArrayLike0D) -> float",scipy.stats.sampling.NumericalInverseHermite.ppf,indexed,scipy/stats/_unuran/unuran_wrapper.pyi#L138
+scipy.stats._unuran.unuran_wrapper,NumericalInverseHermite.ppf,overload,"(self, u: npt.ArrayLike) -> np.ndarray",scipy.stats.sampling.NumericalInverseHermite.ppf,indexed,scipy/stats/_unuran/unuran_wrapper.pyi#L140
+scipy.stats._unuran.unuran_wrapper,NumericalInverseHermite.qrvs,method,"(self, size: None | int | tuple[int, ...]=..., d: None | int=..., qmc_engine: None | stats.qmc.QMCEngine=...) -> npt.ArrayLike",scipy.stats.sampling.NumericalInverseHermite.qrvs,indexed,scipy/stats/_unuran/unuran_wrapper.pyi#L141
+scipy.stats._unuran.unuran_wrapper,NumericalInverseHermite.u_error,method,"(self, sample_size: int=...) -> UError",scipy.stats.sampling.NumericalInverseHermite.u_error,indexed,scipy/stats/_unuran/unuran_wrapper.pyi#L145
+scipy.stats._unuran.unuran_wrapper,NumericalInversePolynomial,class,Method,scipy.stats.sampling.NumericalInversePolynomial,indexed,scipy/stats/_unuran/unuran_wrapper.pyi#L89
+scipy.stats._unuran.unuran_wrapper,NumericalInversePolynomial.__init__,method,"(self, dist: PINVDist, *, mode: None | float=..., center: None | float=..., domain: None | tuple[float, float]=..., order: int=..., u_resolution: float=..., random_state: SeedType=...) -> None",scipy.stats.sampling.NumericalInversePolynomial,indexed,scipy/stats/_unuran/unuran_wrapper.pyi#L90
+scipy.stats._unuran.unuran_wrapper,NumericalInversePolynomial.cdf,overload,"(self, x: ArrayLike0D) -> float",scipy.stats.sampling.NumericalInversePolynomial.cdf,indexed,scipy/stats/_unuran/unuran_wrapper.pyi#L106
+scipy.stats._unuran.unuran_wrapper,NumericalInversePolynomial.cdf,overload,"(self, x: npt.ArrayLike) -> np.ndarray",scipy.stats.sampling.NumericalInversePolynomial.cdf,indexed,scipy/stats/_unuran/unuran_wrapper.pyi#L108
+scipy.stats._unuran.unuran_wrapper,NumericalInversePolynomial.intervals,property,(self) -> int,scipy.stats.sampling.NumericalInversePolynomial.intervals,indexed,scipy/stats/_unuran/unuran_wrapper.pyi#L100
+scipy.stats._unuran.unuran_wrapper,NumericalInversePolynomial.ppf,overload,"(self, u: ArrayLike0D) -> float",scipy.stats.sampling.NumericalInversePolynomial.ppf,indexed,scipy/stats/_unuran/unuran_wrapper.pyi#L102
+scipy.stats._unuran.unuran_wrapper,NumericalInversePolynomial.ppf,overload,"(self, u: npt.ArrayLike) -> np.ndarray",scipy.stats.sampling.NumericalInversePolynomial.ppf,indexed,scipy/stats/_unuran/unuran_wrapper.pyi#L104
+scipy.stats._unuran.unuran_wrapper,NumericalInversePolynomial.qrvs,method,"(self, size: None | int | tuple[int, ...]=..., d: None | int=..., qmc_engine: None | stats.qmc.QMCEngine=...) -> npt.ArrayLike",scipy.stats.sampling.NumericalInversePolynomial.qrvs,indexed,scipy/stats/_unuran/unuran_wrapper.pyi#L110
+scipy.stats._unuran.unuran_wrapper,NumericalInversePolynomial.u_error,method,"(self, sample_size: int=...) -> UError",scipy.stats.sampling.NumericalInversePolynomial.u_error,indexed,scipy/stats/_unuran/unuran_wrapper.pyi#L109
+scipy.stats._unuran.unuran_wrapper,PINVDist,class,Protocol,,support,scipy/stats/_unuran/unuran_wrapper.pyi#L80
+scipy.stats._unuran.unuran_wrapper,PINVDist.cdf,property,"(self) -> Callable[..., float]",,support,scipy/stats/_unuran/unuran_wrapper.pyi#L84
+scipy.stats._unuran.unuran_wrapper,PINVDist.logpdf,property,"(self) -> Callable[..., float]",,support,scipy/stats/_unuran/unuran_wrapper.pyi#L86
+scipy.stats._unuran.unuran_wrapper,PINVDist.pdf,property,"(self) -> Callable[..., float]",,support,scipy/stats/_unuran/unuran_wrapper.pyi#L82
+scipy.stats._unuran.unuran_wrapper,SROUDist,class,Protocol,,support,scipy/stats/_unuran/unuran_wrapper.pyi#L58
+scipy.stats._unuran.unuran_wrapper,SROUDist.pdf,property,"(self) -> Callable[..., float]",,support,scipy/stats/_unuran/unuran_wrapper.pyi#L60
+scipy.stats._unuran.unuran_wrapper,SROUDist.support,property,"(self) -> tuple[float, float]",,support,scipy/stats/_unuran/unuran_wrapper.pyi#L62
+scipy.stats._unuran.unuran_wrapper,SimpleRatioUniforms,class,Method,scipy.stats.sampling.SimpleRatioUniforms,indexed,scipy/stats/_unuran/unuran_wrapper.pyi#L65
+scipy.stats._unuran.unuran_wrapper,SimpleRatioUniforms.__init__,method,"(self, dist: SROUDist, *, mode: None | float=..., pdf_area: float=..., domain: None | tuple[float, float]=..., cdf_at_mode: float=..., random_state: SeedType=...) -> None",scipy.stats.sampling.SimpleRatioUniforms,indexed,scipy/stats/_unuran/unuran_wrapper.pyi#L66
+scipy.stats._unuran.unuran_wrapper,TDRDist,class,Protocol,,support,scipy/stats/_unuran/unuran_wrapper.pyi#L27
+scipy.stats._unuran.unuran_wrapper,TDRDist.dpdf,property,"(self) -> Callable[..., float]",,support,scipy/stats/_unuran/unuran_wrapper.pyi#L31
+scipy.stats._unuran.unuran_wrapper,TDRDist.pdf,property,"(self) -> Callable[..., float]",,support,scipy/stats/_unuran/unuran_wrapper.pyi#L29
+scipy.stats._unuran.unuran_wrapper,TDRDist.support,property,"(self) -> tuple[float, float]",,support,scipy/stats/_unuran/unuran_wrapper.pyi#L33
+scipy.stats._unuran.unuran_wrapper,TransformedDensityRejection,class,Method,scipy.stats.sampling.TransformedDensityRejection,indexed,scipy/stats/_unuran/unuran_wrapper.pyi#L36
+scipy.stats._unuran.unuran_wrapper,TransformedDensityRejection.__init__,method,"(self, dist: TDRDist, *, mode: None | float=..., center: None | float=..., domain: None | tuple[float, float]=..., c: float=..., construction_points: int | npt.ArrayLike=..., use_dars: bool=..., max_squeeze_hat_ratio: float=..., random_state: SeedType=...) -> None",scipy.stats.sampling.TransformedDensityRejection,indexed,scipy/stats/_unuran/unuran_wrapper.pyi#L37
+scipy.stats._unuran.unuran_wrapper,TransformedDensityRejection.ppf_hat,overload,"(self, u: ArrayLike0D) -> float",scipy.stats.sampling.TransformedDensityRejection.ppf_hat,indexed,scipy/stats/_unuran/unuran_wrapper.pyi#L53
+scipy.stats._unuran.unuran_wrapper,TransformedDensityRejection.ppf_hat,overload,"(self, u: npt.ArrayLike) -> np.ndarray",scipy.stats.sampling.TransformedDensityRejection.ppf_hat,indexed,scipy/stats/_unuran/unuran_wrapper.pyi#L55
+scipy.stats._unuran.unuran_wrapper,TransformedDensityRejection.squeeze_area,property,(self) -> float,scipy.stats.sampling.TransformedDensityRejection.squeeze_area,indexed,scipy/stats/_unuran/unuran_wrapper.pyi#L51
+scipy.stats._unuran.unuran_wrapper,TransformedDensityRejection.squeeze_hat_ratio,property,(self) -> float,scipy.stats.sampling.TransformedDensityRejection.squeeze_hat_ratio,indexed,scipy/stats/_unuran/unuran_wrapper.pyi#L49
+scipy.stats._unuran.unuran_wrapper,UError,class,NamedTuple,,support,scipy/stats/_unuran/unuran_wrapper.pyi#L76
+scipy.stats._unuran.unuran_wrapper,UError.max_error,attribute,float,,support,scipy/stats/_unuran/unuran_wrapper.pyi#L77
+scipy.stats._unuran.unuran_wrapper,UError.mean_absolute_error,attribute,float,,support,scipy/stats/_unuran/unuran_wrapper.pyi#L78
+scipy.stats._unuran.unuran_wrapper,UNURANError,class,RuntimeError,scipy.stats.sampling.UNURANError,indexed,scipy/stats/_unuran/unuran_wrapper.pyi#L15
+scipy.stats._unuran.unuran_wrapper,__all__,attribute,list[str],,support,scipy/stats/_unuran/unuran_wrapper.pyi#L12

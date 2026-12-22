@@ -1,0 +1,3 @@
+symbol,kind,declaration,members,installed
+scipy.optimize.cython_optimize._zeros.callback_type,callback,"ctypedef double (*callback_type)(double, void*) noexcept",,scipy/optimize/cython_optimize/_zeros.pxd#L7
+scipy.optimize.cython_optimize._zeros.zeros_parameters,struct,ctypedef struct zeros_parameters:,callback_type function | void* args,scipy/optimize/cython_optimize/_zeros.pxd#L9

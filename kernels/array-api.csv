@@ -1,0 +1,92 @@
+symbol,arguments,integer,positive,scalar,python_int,namespace_backends,generic,alternate_names,torch_native
+scipy.special.bdtr,3,False True False,,,,,,{},False
+scipy.special.bdtrc,3,False True False,,,,,,{},False
+scipy.special.bdtri,3,False True False,,,,,,{},False
+scipy.special.betainc,3,,,,,,,{},False
+scipy.special.betaincc,3,,,,,,_betaincc,{},False
+scipy.special.betaincinv,3,,True,,,,,{},False
+scipy.special.betaln,2,,{'jax.numpy': True},,,,,{},False
+scipy.special.binom,2,,,,,,,{},False
+scipy.special.boxcox,2,,,,,,,{},False
+scipy.special.boxcox1p,2,,,,,,,{},False
+scipy.special.cbrt,1,,,,,,,{},False
+scipy.special.chdtr,2,,,,,,_chdtr,{},True
+scipy.special.chdtrc,2,,"{'cupy': True, 'jax.numpy': True, 'torch': True}",,,,_chdtrc,{},True
+scipy.special.chdtri,2,,,,,,,{},False
+scipy.special.cosdg,1,,,,,,,{},False
+scipy.special.cosm1,1,,,,,,,{},False
+scipy.special.cotdg,1,,,,,,,{},False
+scipy.special.ellipk,1,,,,,,,{},False
+scipy.special.ellipkm1,1,,,,,,,{},False
+scipy.special.entr,1,,,,,,,{},True
+scipy.special.erf,1,,,,,,,{},True
+scipy.special.erfc,1,,,,,,,{},True
+scipy.special.erfcx,1,,,,,,,{},False
+scipy.special.erfinv,1,,,,,,,{},True
+scipy.special.exp1,1,,,,,,,{},False
+scipy.special.exp10,1,,,,,,,{},False
+scipy.special.exp2,1,,,,,,,{},False
+scipy.special.expi,1,,,,,,,{},False
+scipy.special.expit,1,,,,,,,{},True
+scipy.special.expn,2,True False,True,,,,,{},False
+scipy.special.exprel,1,,,,,,,{},False
+scipy.special.fdtr,3,,,,,,,{},False
+scipy.special.fdtrc,3,,,,,,,{},False
+scipy.special.fdtri,3,,,,,,,{},False
+scipy.special.gamma,1,,,,,,,{},False
+scipy.special.gammainc,2,,,,,,,{},True
+scipy.special.gammaincc,2,,{'jax.numpy': True},,,,,{},True
+scipy.special.gammainccinv,2,,,,,,,{},False
+scipy.special.gammaincinv,2,,,,,,,{},False
+scipy.special.gammaln,1,,,,,,,{},True
+scipy.special.gammasgn,1,,,,,,,{},False
+scipy.special.gdtr,3,,,,,,,{},False
+scipy.special.gdtrc,3,,,,,,,{},False
+scipy.special.huber,2,,,,,,,{},False
+scipy.special.hyp1f1,3,,{'jax.numpy': True},,,,,{},False
+scipy.special.i0,1,,,,,,,{},True
+scipy.special.i0e,1,,,,,,,{},True
+scipy.special.i1,1,,,,,,,{},True
+scipy.special.i1e,1,,,,,,,{},True
+scipy.special.inv_boxcox,2,,,,,,,{},False
+scipy.special.inv_boxcox1p,2,,,,,,,{},False
+scipy.special.j0,1,,,,,,,"{""torch"": ""bessel_j0""}",True
+scipy.special.j1,1,,,,,,,"{""torch"": ""bessel_j1""}",True
+scipy.special.k0,1,,,,,,,"{""torch"": ""modified_bessel_k0""}",True
+scipy.special.k0e,1,,,,,,,"{""torch"": ""scaled_modified_bessel_k0""}",True
+scipy.special.k1,1,,,,,,,"{""torch"": ""modified_bessel_k1""}",True
+scipy.special.k1e,1,,,,,,,"{""torch"": ""scaled_modified_bessel_k1""}",True
+scipy.special.kl_div,2,,,,,,,{},False
+scipy.special.log_ndtr,1,,,,,,,{},True
+scipy.special.loggamma,1,,,,,,,{},False
+scipy.special.logit,1,,,,,,,{},True
+scipy.special.lpmv,3,,,,,,,{},False
+scipy.special.multigammaln,2,False True,True,"{'array_api_strict': (False, True), 'numpy': (False, True), 'dask.array': (False, True), 'marray': (False, True)}","{'cupy': (False, True), 'jax.numpy': (False, True), 'torch': (False, True)}",,,{},False
+scipy.special.nbdtr,3,True True False,True,,,,,{},False
+scipy.special.nbdtrc,3,True True False,True,,,,,{},False
+scipy.special.nbdtri,3,True True False,True,,,,,{},False
+scipy.special.ndtr,1,,,,,,,{},True
+scipy.special.ndtri,1,,,,,,,{},True
+scipy.special.pdtr,2,,True,,,,,{},False
+scipy.special.pdtrc,2,,True,,,,,{},False
+scipy.special.pdtri,2,True False,True,,,,,{},False
+scipy.special.poch,2,,,,,,,{},False
+scipy.special.polygamma,2,True False,"{'torch': (True, False), 'jax.numpy': True}","{'torch': (True, False)}",,,,{},True
+scipy.special.pseudo_huber,2,,,,,,,{},False
+scipy.special.psi,1,,,,,,,"{""jax.numpy"": ""digamma""}",True
+scipy.special.radian,3,,,,,,,{},False
+scipy.special.rel_entr,2,,,,,,_rel_entr,{},True
+scipy.special.rgamma,1,,,,,,,{},False
+scipy.special.sinc,1,,,,,jax.numpy,,{},True
+scipy.special.sindg,1,,,,,,,{},False
+scipy.special.spence,1,,,,,,,{},False
+scipy.special.stdtr,2,,,,,,_stdtr,{},False
+scipy.special.stdtrit,2,,,,,,_stdtrit,{},False
+scipy.special.tandg,1,,,,,,,{},False
+scipy.special.xlog1py,2,,,,,,,{},True
+scipy.special.xlogy,2,,,,,,_xlogy,{},True
+scipy.special.y0,1,,,,,,,"{""torch"": ""bessel_y0""}",True
+scipy.special.y1,1,,,,,,,"{""torch"": ""bessel_y1""}",True
+scipy.special.yn,2,True False,"{'cupy': (True, False)}",,,,,{},False
+scipy.special.zeta,2,,"{'jax.numpy': True, 'torch': (True, False)}",,,,,{},True
+scipy.special.zetac,1,,,,,,,{},False

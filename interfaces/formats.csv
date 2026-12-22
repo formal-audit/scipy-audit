@@ -1,0 +1,62 @@
+contract,symbol,format,observation,source,example
+scipy.io.FortranFile [Fortran records big endian],scipy.io.FortranFile,Fortran records big endian,record markers and payload byte order,scipy/io/_fortran.py#L33,examples/file_formats.py
+scipy.io.FortranFile [Fortran records little endian],scipy.io.FortranFile,Fortran records little endian,record markers and payload byte order,scipy/io/_fortran.py#L33,examples/file_formats.py
+scipy.io.arff.MetaData [ARFF],scipy.io.arff.MetaData,ARFF,"field order, labels and missing data",scipy/io/arff/_arffread.py#L667,examples/file_formats.py
+scipy.io.arff.loadarff [ARFF],scipy.io.arff.loadarff,ARFF,"field order, labels and missing data",scipy/io/arff/_arffread.py#L749,examples/file_formats.py
+scipy.io.hb_read [Harwell-Boeing],scipy.io.hb_read,Harwell-Boeing,assembled matrix indices and data,scipy/io/_harwell_boeing/hb.py#L466,examples/file_formats.py
+scipy.io.hb_write [Harwell-Boeing],scipy.io.hb_write,Harwell-Boeing,assembled matrix indices and data,scipy/io/_harwell_boeing/hb.py#L541,examples/file_formats.py
+scipy.io.loadmat [MAT v4],scipy.io.loadmat,MAT v4,"shape, class and variable names",scipy/io/matlab/_mio.py#L82,examples/file_formats.py
+scipy.io.loadmat [MAT v5],scipy.io.loadmat,MAT v5,"shape, class and variable names",scipy/io/matlab/_mio.py#L82,examples/file_formats.py
+scipy.io.matlab.matfile_version [MAT v4],scipy.io.matlab.matfile_version,MAT v4,"shape, class and variable names",scipy/io/matlab/_miobase.py#L183,examples/file_formats.py
+scipy.io.matlab.matfile_version [MAT v5],scipy.io.matlab.matfile_version,MAT v5,"shape, class and variable names",scipy/io/matlab/_miobase.py#L183,examples/file_formats.py
+scipy.io.mminfo [Matrix Market array],scipy.io.mminfo,Matrix Market array,"storage, shape and nonzero values",scipy/io/_fast_matrix_market/__init__.py#L561,examples/file_formats.py
+scipy.io.mminfo [Matrix Market coordinate],scipy.io.mminfo,Matrix Market coordinate,"storage, shape and nonzero values",scipy/io/_fast_matrix_market/__init__.py#L561,examples/file_formats.py
+scipy.io.mmread [Matrix Market array],scipy.io.mmread,Matrix Market array,"storage, shape and nonzero values",scipy/io/_fast_matrix_market/__init__.py#L301,examples/file_formats.py
+scipy.io.mmread [Matrix Market coordinate],scipy.io.mmread,Matrix Market coordinate,"storage, shape and nonzero values",scipy/io/_fast_matrix_market/__init__.py#L301,examples/file_formats.py
+scipy.io.mmwrite [Matrix Market array],scipy.io.mmwrite,Matrix Market array,"storage, shape and nonzero values",scipy/io/_fast_matrix_market/__init__.py#L399,examples/file_formats.py
+scipy.io.mmwrite [Matrix Market coordinate],scipy.io.mmwrite,Matrix Market coordinate,"storage, shape and nonzero values",scipy/io/_fast_matrix_market/__init__.py#L399,examples/file_formats.py
+scipy.io.netcdf_file [NetCDF3 version 1],scipy.io.netcdf_file,NetCDF3 version 1,"dimensions, variables and attributes",scipy/io/_netcdf.py#L95,examples/file_formats.py
+scipy.io.netcdf_file [NetCDF3 version 2],scipy.io.netcdf_file,NetCDF3 version 2,"dimensions, variables and attributes",scipy/io/_netcdf.py#L95,examples/file_formats.py
+scipy.io.netcdf_variable [NetCDF3 version 1],scipy.io.netcdf_variable,NetCDF3 version 1,"dimensions, variables and attributes",scipy/io/_netcdf.py#L805,examples/file_formats.py
+scipy.io.netcdf_variable [NetCDF3 version 2],scipy.io.netcdf_variable,NetCDF3 version 2,"dimensions, variables and attributes",scipy/io/_netcdf.py#L805,examples/file_formats.py
+scipy.io.readsav [IDL SAVE],scipy.io.readsav,IDL SAVE,scalar byte in the SciPy sample,scipy/io/_idl.py#L677,examples/file_formats.py
+scipy.io.savemat [MAT v4],scipy.io.savemat,MAT v4,"shape, class and variable names",scipy/io/matlab/_mio.py#L273,examples/file_formats.py
+scipy.io.savemat [MAT v5],scipy.io.savemat,MAT v5,"shape, class and variable names",scipy/io/matlab/_mio.py#L273,examples/file_formats.py
+scipy.io.wavfile.read [WAV float32],scipy.io.wavfile.read,WAV float32,"sample rate, channel order and dtype",scipy/io/wavfile.py#L615,examples/file_formats.py
+scipy.io.wavfile.read [WAV float64],scipy.io.wavfile.read,WAV float64,"sample rate, channel order and dtype",scipy/io/wavfile.py#L615,examples/file_formats.py
+scipy.io.wavfile.read [WAV int16],scipy.io.wavfile.read,WAV int16,"sample rate, channel order and dtype",scipy/io/wavfile.py#L615,examples/file_formats.py
+scipy.io.wavfile.read [WAV int32],scipy.io.wavfile.read,WAV int32,"sample rate, channel order and dtype",scipy/io/wavfile.py#L615,examples/file_formats.py
+scipy.io.wavfile.read [WAV int64],scipy.io.wavfile.read,WAV int64,"sample rate, channel order and dtype",scipy/io/wavfile.py#L615,examples/file_formats.py
+scipy.io.wavfile.read [WAV uint8],scipy.io.wavfile.read,WAV uint8,"sample rate, channel order and dtype",scipy/io/wavfile.py#L615,examples/file_formats.py
+scipy.io.wavfile.write [WAV float32],scipy.io.wavfile.write,WAV float32,"sample rate, channel order and dtype",scipy/io/wavfile.py#L789,examples/file_formats.py
+scipy.io.wavfile.write [WAV float64],scipy.io.wavfile.write,WAV float64,"sample rate, channel order and dtype",scipy/io/wavfile.py#L789,examples/file_formats.py
+scipy.io.wavfile.write [WAV int16],scipy.io.wavfile.write,WAV int16,"sample rate, channel order and dtype",scipy/io/wavfile.py#L789,examples/file_formats.py
+scipy.io.wavfile.write [WAV int32],scipy.io.wavfile.write,WAV int32,"sample rate, channel order and dtype",scipy/io/wavfile.py#L789,examples/file_formats.py
+scipy.io.wavfile.write [WAV int64],scipy.io.wavfile.write,WAV int64,"sample rate, channel order and dtype",scipy/io/wavfile.py#L789,examples/file_formats.py
+scipy.io.wavfile.write [WAV uint8],scipy.io.wavfile.write,WAV uint8,"sample rate, channel order and dtype",scipy/io/wavfile.py#L789,examples/file_formats.py
+scipy.io.whosmat [MAT v4],scipy.io.whosmat,MAT v4,"shape, class and variable names",scipy/io/matlab/_mio.py#L343,examples/file_formats.py
+scipy.io.whosmat [MAT v5],scipy.io.whosmat,MAT v5,"shape, class and variable names",scipy/io/matlab/_mio.py#L343,examples/file_formats.py
+scipy.sparse.load_npz [NPZ bsr array],scipy.sparse.load_npz,NPZ bsr array,_is_array data format indices indptr shape,scipy/sparse/_matrix_io.py#L84,examples/file_formats.py
+scipy.sparse.load_npz [NPZ bsr matrix],scipy.sparse.load_npz,NPZ bsr matrix,data format indices indptr shape,scipy/sparse/_matrix_io.py#L84,examples/file_formats.py
+scipy.sparse.load_npz [NPZ coo 1D array],scipy.sparse.load_npz,NPZ coo 1D array,_is_array coords data format shape,scipy/sparse/_matrix_io.py#L84,examples/file_formats.py
+scipy.sparse.load_npz [NPZ coo 3D array],scipy.sparse.load_npz,NPZ coo 3D array,_is_array coords data format shape,scipy/sparse/_matrix_io.py#L84,examples/file_formats.py
+scipy.sparse.load_npz [NPZ coo array],scipy.sparse.load_npz,NPZ coo array,_is_array col data format row shape,scipy/sparse/_matrix_io.py#L84,examples/file_formats.py
+scipy.sparse.load_npz [NPZ coo matrix],scipy.sparse.load_npz,NPZ coo matrix,col data format row shape,scipy/sparse/_matrix_io.py#L84,examples/file_formats.py
+scipy.sparse.load_npz [NPZ csc array],scipy.sparse.load_npz,NPZ csc array,_is_array data format indices indptr shape,scipy/sparse/_matrix_io.py#L84,examples/file_formats.py
+scipy.sparse.load_npz [NPZ csc matrix],scipy.sparse.load_npz,NPZ csc matrix,data format indices indptr shape,scipy/sparse/_matrix_io.py#L84,examples/file_formats.py
+scipy.sparse.load_npz [NPZ csr array],scipy.sparse.load_npz,NPZ csr array,_is_array data format indices indptr shape,scipy/sparse/_matrix_io.py#L84,examples/file_formats.py
+scipy.sparse.load_npz [NPZ csr matrix],scipy.sparse.load_npz,NPZ csr matrix,data format indices indptr shape,scipy/sparse/_matrix_io.py#L84,examples/file_formats.py
+scipy.sparse.load_npz [NPZ dia array],scipy.sparse.load_npz,NPZ dia array,_is_array data format offsets shape,scipy/sparse/_matrix_io.py#L84,examples/file_formats.py
+scipy.sparse.load_npz [NPZ dia matrix],scipy.sparse.load_npz,NPZ dia matrix,data format offsets shape,scipy/sparse/_matrix_io.py#L84,examples/file_formats.py
+scipy.sparse.save_npz [NPZ bsr array],scipy.sparse.save_npz,NPZ bsr array,_is_array data format indices indptr shape,scipy/sparse/_matrix_io.py#L11,examples/file_formats.py
+scipy.sparse.save_npz [NPZ bsr matrix],scipy.sparse.save_npz,NPZ bsr matrix,data format indices indptr shape,scipy/sparse/_matrix_io.py#L11,examples/file_formats.py
+scipy.sparse.save_npz [NPZ coo 1D array],scipy.sparse.save_npz,NPZ coo 1D array,_is_array coords data format shape,scipy/sparse/_matrix_io.py#L11,examples/file_formats.py
+scipy.sparse.save_npz [NPZ coo 3D array],scipy.sparse.save_npz,NPZ coo 3D array,_is_array coords data format shape,scipy/sparse/_matrix_io.py#L11,examples/file_formats.py
+scipy.sparse.save_npz [NPZ coo array],scipy.sparse.save_npz,NPZ coo array,_is_array col data format row shape,scipy/sparse/_matrix_io.py#L11,examples/file_formats.py
+scipy.sparse.save_npz [NPZ coo matrix],scipy.sparse.save_npz,NPZ coo matrix,col data format row shape,scipy/sparse/_matrix_io.py#L11,examples/file_formats.py
+scipy.sparse.save_npz [NPZ csc array],scipy.sparse.save_npz,NPZ csc array,_is_array data format indices indptr shape,scipy/sparse/_matrix_io.py#L11,examples/file_formats.py
+scipy.sparse.save_npz [NPZ csc matrix],scipy.sparse.save_npz,NPZ csc matrix,data format indices indptr shape,scipy/sparse/_matrix_io.py#L11,examples/file_formats.py
+scipy.sparse.save_npz [NPZ csr array],scipy.sparse.save_npz,NPZ csr array,_is_array data format indices indptr shape,scipy/sparse/_matrix_io.py#L11,examples/file_formats.py
+scipy.sparse.save_npz [NPZ csr matrix],scipy.sparse.save_npz,NPZ csr matrix,data format indices indptr shape,scipy/sparse/_matrix_io.py#L11,examples/file_formats.py
+scipy.sparse.save_npz [NPZ dia array],scipy.sparse.save_npz,NPZ dia array,_is_array data format offsets shape,scipy/sparse/_matrix_io.py#L11,examples/file_formats.py
+scipy.sparse.save_npz [NPZ dia matrix],scipy.sparse.save_npz,NPZ dia matrix,data format offsets shape,scipy/sparse/_matrix_io.py#L11,examples/file_formats.py

@@ -1,0 +1,227 @@
+symbol,parameter,value,group,label,reference
+scipy.cluster.hierarchy.fcluster,criterion,maxclust_monocrit,Parameters,criterion,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.cluster.hierarchy.fcluster.html#scipy.cluster.hierarchy.fcluster
+scipy.cluster.hierarchy.fcluster,criterion,monocrit,Parameters,criterion,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.cluster.hierarchy.fcluster.html#scipy.cluster.hierarchy.fcluster
+scipy.fft.dct,norm,ortho,Parameters,orthogonalize,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.dct.html#scipy.fft.dct
+scipy.fft.dctn,norm,ortho,Parameters,orthogonalize,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.dctn.html#scipy.fft.dctn
+scipy.fft.dst,norm,ortho,Parameters,orthogonalize,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.dst.html#scipy.fft.dst
+scipy.fft.dstn,norm,ortho,Parameters,orthogonalize,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.dstn.html#scipy.fft.dstn
+scipy.fft.fft,norm,ortho,Parameters,norm,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.fft.html#scipy.fft.fft
+scipy.fft.idct,norm,ortho,Parameters,orthogonalize,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.idct.html#scipy.fft.idct
+scipy.fft.idctn,norm,ortho,Parameters,orthogonalize,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.idctn.html#scipy.fft.idctn
+scipy.fft.idst,norm,ortho,Parameters,orthogonalize,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.idst.html#scipy.fft.idst
+scipy.fft.idstn,norm,ortho,Parameters,orthogonalize,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.idstn.html#scipy.fft.idstn
+scipy.interpolate.CubicSpline,bc_type,periodic,Parameters,extrapolate,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.interpolate.CubicSpline.html#scipy.interpolate.CubicSpline
+scipy.interpolate.RBFInterpolator,kernel,linear,Parameters,epsilon,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.interpolate.RBFInterpolator.html#scipy.interpolate.RBFInterpolator
+scipy.interpolate.interp1d,fill_value,extrapolate,Parameters,bounds_error,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.interpolate.interp1d.html#scipy.interpolate.interp1d
+scipy.io.mmwrite,symmetry,AUTO,Parameters,symmetry,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.io.mmwrite.html#scipy.io.mmwrite
+scipy.linalg.dft,scale,n,Parameters,scale,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.dft.html#scipy.linalg.dft
+scipy.linalg.dft,scale,sqrtn,Parameters,scale,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.dft.html#scipy.linalg.dft
+scipy.linalg.eig_banded,select,v,Parameters,max_ev,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.eig_banded.html#scipy.linalg.eig_banded
+scipy.linalg.eigh_tridiagonal,select,a,Parameters,lapack_driver,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.eigh_tridiagonal.html#scipy.linalg.eigh_tridiagonal
+scipy.linalg.eigvalsh_tridiagonal,lapack_driver,stebz,Parameters,tol,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.eigvalsh_tridiagonal.html#scipy.linalg.eigvalsh_tridiagonal
+scipy.linalg.eigvalsh_tridiagonal,select,a,Parameters,lapack_driver,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.eigvalsh_tridiagonal.html#scipy.linalg.eigvalsh_tridiagonal
+scipy.linalg.lapack.chegvd,jobz,N,Other Parameters,liwork,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.lapack.chegvd.html#scipy.linalg.lapack.chegvd
+scipy.linalg.lapack.chegvd,jobz,N,Other Parameters,lrwork,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.lapack.chegvd.html#scipy.linalg.lapack.chegvd
+scipy.linalg.lapack.chegvd,jobz,N,Other Parameters,lwork,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.lapack.chegvd.html#scipy.linalg.lapack.chegvd
+scipy.linalg.lapack.cunmrz,side,L,Other Parameters,lwork,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.lapack.cunmrz.html#scipy.linalg.lapack.cunmrz
+scipy.linalg.lapack.dormrz,side,L,Other Parameters,lwork,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.lapack.dormrz.html#scipy.linalg.lapack.dormrz
+scipy.linalg.lapack.dsygvd,jobz,N,Other Parameters,liwork,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.lapack.dsygvd.html#scipy.linalg.lapack.dsygvd
+scipy.linalg.lapack.dsygvd,jobz,N,Other Parameters,lwork,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.lapack.dsygvd.html#scipy.linalg.lapack.dsygvd
+scipy.linalg.lapack.sormrz,side,L,Other Parameters,lwork,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.lapack.sormrz.html#scipy.linalg.lapack.sormrz
+scipy.linalg.lapack.ssygvd,jobz,N,Other Parameters,liwork,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.lapack.ssygvd.html#scipy.linalg.lapack.ssygvd
+scipy.linalg.lapack.ssygvd,jobz,N,Other Parameters,lwork,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.lapack.ssygvd.html#scipy.linalg.lapack.ssygvd
+scipy.linalg.lapack.zhegvd,jobz,N,Other Parameters,liwork,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.lapack.zhegvd.html#scipy.linalg.lapack.zhegvd
+scipy.linalg.lapack.zhegvd,jobz,N,Other Parameters,lrwork,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.lapack.zhegvd.html#scipy.linalg.lapack.zhegvd
+scipy.linalg.lapack.zhegvd,jobz,N,Other Parameters,lwork,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.lapack.zhegvd.html#scipy.linalg.lapack.zhegvd
+scipy.linalg.lapack.zunmrz,side,L,Other Parameters,lwork,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.lapack.zunmrz.html#scipy.linalg.lapack.zunmrz
+scipy.linalg.lstsq,lapack_driver,gelss,Returns,residues,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.lstsq.html#scipy.linalg.lstsq
+scipy.linalg.polar,side,left,Parameters,side,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.polar.html#scipy.linalg.polar
+scipy.linalg.polar,side,right,Parameters,side,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.polar.html#scipy.linalg.polar
+scipy.linalg.polar,side,right,Returns,p,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.polar.html#scipy.linalg.polar
+scipy.linalg.qr,mode,economic,Returns,Q,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.qr.html#scipy.linalg.qr
+scipy.linalg.qr,mode,r,Returns,Q,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.qr.html#scipy.linalg.qr
+scipy.linalg.qr,mode,raw,Returns,Q,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.qr.html#scipy.linalg.qr
+scipy.linalg.qr_multiply,mode,left,Parameters,mode,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.qr_multiply.html#scipy.linalg.qr_multiply
+scipy.linalg.qr_multiply,mode,left,Parameters,overwrite_c,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.qr_multiply.html#scipy.linalg.qr_multiply
+scipy.linalg.qr_multiply,mode,right,Parameters,mode,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.qr_multiply.html#scipy.linalg.qr_multiply
+scipy.linalg.qz,output,complex,Parameters,sort,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.qz.html#scipy.linalg.qz
+scipy.linalg.rq,mode,economic,Returns,Q,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.rq.html#scipy.linalg.rq
+scipy.linalg.rq,mode,economic,Returns,R,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.rq.html#scipy.linalg.rq
+scipy.linalg.rq,mode,r,Returns,Q,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.rq.html#scipy.linalg.rq
+scipy.linalg.schur,output,complex,Parameters,sort,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.schur.html#scipy.linalg.schur
+scipy.linalg.schur,output,real,Parameters,sort,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.schur.html#scipy.linalg.schur
+scipy.linalg.solve_circulant,singular,lstsq,Parameters,singular,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.solve_circulant.html#scipy.linalg.solve_circulant
+scipy.linalg.solve_circulant,singular,raise,Parameters,singular,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.solve_circulant.html#scipy.linalg.solve_circulant
+scipy.ndimage.affine_transform,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.affine_transform.html#scipy.ndimage.affine_transform
+scipy.ndimage.black_tophat,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.black_tophat.html#scipy.ndimage.black_tophat
+scipy.ndimage.convolve,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.convolve.html#scipy.ndimage.convolve
+scipy.ndimage.convolve1d,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.convolve1d.html#scipy.ndimage.convolve1d
+scipy.ndimage.correlate,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.correlate.html#scipy.ndimage.correlate
+scipy.ndimage.correlate1d,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.correlate1d.html#scipy.ndimage.correlate1d
+scipy.ndimage.distance_transform_bf,metric,euclidean,Parameters,distances,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.distance_transform_bf.html#scipy.ndimage.distance_transform_bf
+scipy.ndimage.distance_transform_bf,metric,euclidean,Parameters,sampling,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.distance_transform_bf.html#scipy.ndimage.distance_transform_bf
+scipy.ndimage.gaussian_filter,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.gaussian_filter.html#scipy.ndimage.gaussian_filter
+scipy.ndimage.gaussian_filter1d,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.gaussian_filter1d.html#scipy.ndimage.gaussian_filter1d
+scipy.ndimage.gaussian_gradient_magnitude,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.gaussian_gradient_magnitude.html#scipy.ndimage.gaussian_gradient_magnitude
+scipy.ndimage.gaussian_laplace,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.gaussian_laplace.html#scipy.ndimage.gaussian_laplace
+scipy.ndimage.generic_filter,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.generic_filter.html#scipy.ndimage.generic_filter
+scipy.ndimage.generic_filter1d,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.generic_filter1d.html#scipy.ndimage.generic_filter1d
+scipy.ndimage.generic_gradient_magnitude,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.generic_gradient_magnitude.html#scipy.ndimage.generic_gradient_magnitude
+scipy.ndimage.generic_laplace,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.generic_laplace.html#scipy.ndimage.generic_laplace
+scipy.ndimage.geometric_transform,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.geometric_transform.html#scipy.ndimage.geometric_transform
+scipy.ndimage.grey_closing,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.grey_closing.html#scipy.ndimage.grey_closing
+scipy.ndimage.grey_dilation,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.grey_dilation.html#scipy.ndimage.grey_dilation
+scipy.ndimage.grey_erosion,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.grey_erosion.html#scipy.ndimage.grey_erosion
+scipy.ndimage.grey_opening,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.grey_opening.html#scipy.ndimage.grey_opening
+scipy.ndimage.laplace,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.laplace.html#scipy.ndimage.laplace
+scipy.ndimage.map_coordinates,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.map_coordinates.html#scipy.ndimage.map_coordinates
+scipy.ndimage.maximum_filter,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.maximum_filter.html#scipy.ndimage.maximum_filter
+scipy.ndimage.maximum_filter1d,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.maximum_filter1d.html#scipy.ndimage.maximum_filter1d
+scipy.ndimage.median_filter,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.median_filter.html#scipy.ndimage.median_filter
+scipy.ndimage.minimum_filter,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.minimum_filter.html#scipy.ndimage.minimum_filter
+scipy.ndimage.minimum_filter1d,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.minimum_filter1d.html#scipy.ndimage.minimum_filter1d
+scipy.ndimage.morphological_gradient,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.morphological_gradient.html#scipy.ndimage.morphological_gradient
+scipy.ndimage.morphological_laplace,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.morphological_laplace.html#scipy.ndimage.morphological_laplace
+scipy.ndimage.percentile_filter,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.percentile_filter.html#scipy.ndimage.percentile_filter
+scipy.ndimage.prewitt,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.prewitt.html#scipy.ndimage.prewitt
+scipy.ndimage.rank_filter,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.rank_filter.html#scipy.ndimage.rank_filter
+scipy.ndimage.rotate,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.rotate.html#scipy.ndimage.rotate
+scipy.ndimage.shift,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.shift.html#scipy.ndimage.shift
+scipy.ndimage.sobel,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.sobel.html#scipy.ndimage.sobel
+scipy.ndimage.uniform_filter,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.uniform_filter.html#scipy.ndimage.uniform_filter
+scipy.ndimage.uniform_filter1d,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.uniform_filter1d.html#scipy.ndimage.uniform_filter1d
+scipy.ndimage.vectorized_filter,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.vectorized_filter.html#scipy.ndimage.vectorized_filter
+scipy.ndimage.vectorized_filter,mode,valid,Returns,output,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.vectorized_filter.html#scipy.ndimage.vectorized_filter
+scipy.ndimage.white_tophat,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.white_tophat.html#scipy.ndimage.white_tophat
+scipy.ndimage.zoom,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.ndimage.zoom.html#scipy.ndimage.zoom
+scipy.optimize.BFGS,exception_strategy,damp_update,Parameters,min_curvature,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.BFGS.html#scipy.optimize.BFGS
+scipy.optimize.BFGS,exception_strategy,skip_update,Parameters,min_curvature,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.BFGS.html#scipy.optimize.BFGS
+scipy.optimize.curve_fit,method,lm,Parameters,**kwargs,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.curve_fit.html#scipy.optimize.curve_fit
+scipy.optimize.differential_evolution,init,sobol,Parameters,popsize,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.differential_evolution.html#scipy.optimize.differential_evolution
+scipy.optimize.differential_evolution,updating,deferred,Parameters,vectorized,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.differential_evolution.html#scipy.optimize.differential_evolution
+scipy.optimize.differential_evolution,updating,deferred,Parameters,workers,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.differential_evolution.html#scipy.optimize.differential_evolution
+scipy.optimize.least_squares,loss,linear,Parameters,f_scale,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.least_squares.html#scipy.optimize.least_squares
+scipy.optimize.least_squares,method,trf,Parameters,tr_options,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.least_squares.html#scipy.optimize.least_squares
+scipy.optimize.least_squares,method,trf,Parameters,x0,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.least_squares.html#scipy.optimize.least_squares
+scipy.optimize.least_squares,tr_solver,exact,Parameters,tr_options,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.least_squares.html#scipy.optimize.least_squares
+scipy.optimize.least_squares,tr_solver,lsmr,Parameters,tr_options,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.least_squares.html#scipy.optimize.least_squares
+scipy.optimize.least_squares,x_scale,jac,Parameters,x_scale,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.least_squares.html#scipy.optimize.least_squares
+scipy.optimize.lsq_linear,lsq_solver,exact,Parameters,lsmr_maxiter,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.lsq_linear.html#scipy.optimize.lsq_linear
+scipy.optimize.lsq_linear,lsq_solver,lsmr,Parameters,lsmr_maxiter,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.lsq_linear.html#scipy.optimize.lsq_linear
+scipy.optimize.lsq_linear,method,bvls,Parameters,lsq_solver,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.lsq_linear.html#scipy.optimize.lsq_linear
+scipy.optimize.lsq_linear,method,bvls,Parameters,max_iter,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.lsq_linear.html#scipy.optimize.lsq_linear
+scipy.optimize.lsq_linear,method,bvls,Parameters,tol,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.lsq_linear.html#scipy.optimize.lsq_linear
+scipy.optimize.lsq_linear,method,trf,Parameters,max_iter,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.lsq_linear.html#scipy.optimize.lsq_linear
+scipy.optimize.lsq_linear,method,trf,Parameters,tol,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.lsq_linear.html#scipy.optimize.lsq_linear
+scipy.optimize.minimize,method,powell,Parameters,method,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-powell.html
+scipy.optimize.minimize,method,powell,Parameters,options,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-powell.html
+scipy.show_config,mode,dicts,Returns,out,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.show_config.html#scipy.show_config
+scipy.signal.bessel,output,ba,Returns,"b, a",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.bessel.html#scipy.signal.bessel
+scipy.signal.bessel,output,sos,Returns,sos,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.bessel.html#scipy.signal.bessel
+scipy.signal.bessel,output,zpk,Returns,"z, p, k",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.bessel.html#scipy.signal.bessel
+scipy.signal.butter,output,ba,Returns,"b, a",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.butter.html#scipy.signal.butter
+scipy.signal.butter,output,sos,Returns,sos,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.butter.html#scipy.signal.butter
+scipy.signal.butter,output,zpk,Returns,"z, p, k",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.butter.html#scipy.signal.butter
+scipy.signal.cheby1,output,ba,Returns,"b, a",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.cheby1.html#scipy.signal.cheby1
+scipy.signal.cheby1,output,sos,Returns,sos,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.cheby1.html#scipy.signal.cheby1
+scipy.signal.cheby1,output,zpk,Returns,"z, p, k",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.cheby1.html#scipy.signal.cheby1
+scipy.signal.cheby2,output,ba,Returns,"b, a",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.cheby2.html#scipy.signal.cheby2
+scipy.signal.cheby2,output,sos,Returns,sos,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.cheby2.html#scipy.signal.cheby2
+scipy.signal.cheby2,output,zpk,Returns,"z, p, k",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.cheby2.html#scipy.signal.cheby2
+scipy.signal.chirp,method,quadratic,Parameters,vertex_zero,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.chirp.html#scipy.signal.chirp
+scipy.signal.cont2discrete,method,gbt,Parameters,alpha,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.cont2discrete.html#scipy.signal.cont2discrete
+scipy.signal.convolve,method,direct,Warns,RuntimeWarning,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.convolve.html#scipy.signal.convolve
+scipy.signal.detrend,type,constant,Parameters,type,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.detrend.html#scipy.signal.detrend
+scipy.signal.detrend,type,linear,Parameters,bp,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.detrend.html#scipy.signal.detrend
+scipy.signal.detrend,type,linear,Parameters,overwrite_data,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.detrend.html#scipy.signal.detrend
+scipy.signal.detrend,type,linear,Parameters,type,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.detrend.html#scipy.signal.detrend
+scipy.signal.ellip,output,ba,Returns,"b, a",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.ellip.html#scipy.signal.ellip
+scipy.signal.ellip,output,sos,Returns,sos,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.ellip.html#scipy.signal.ellip
+scipy.signal.ellip,output,zpk,Returns,"z, p, k",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.ellip.html#scipy.signal.ellip
+scipy.signal.envelope,residual,all,Returns,ndarray,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.envelope.html#scipy.signal.envelope
+scipy.signal.filtfilt,method,gust,Parameters,irlen,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.filtfilt.html#scipy.signal.filtfilt
+scipy.signal.filtfilt,method,gust,Parameters,method,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.filtfilt.html#scipy.signal.filtfilt
+scipy.signal.filtfilt,method,pad,Parameters,method,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.filtfilt.html#scipy.signal.filtfilt
+scipy.signal.gammatone,ftype,fir,Parameters,numtaps,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.gammatone.html#scipy.signal.gammatone
+scipy.signal.gammatone,ftype,fir,Parameters,order,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.gammatone.html#scipy.signal.gammatone
+scipy.signal.gammatone,ftype,fir,Raises,ValueError,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.gammatone.html#scipy.signal.gammatone
+scipy.signal.gausspulse,t,cutoff,Parameters,tpr,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.gausspulse.html#scipy.signal.gausspulse
+scipy.signal.iircomb,ftype,notch,Raises,ValueError,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.iircomb.html#scipy.signal.iircomb
+scipy.signal.iirdesign,output,ba,Returns,"b, a",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.iirdesign.html#scipy.signal.iirdesign
+scipy.signal.iirdesign,output,sos,Returns,sos,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.iirdesign.html#scipy.signal.iirdesign
+scipy.signal.iirdesign,output,zpk,Returns,"z, p, k",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.iirdesign.html#scipy.signal.iirdesign
+scipy.signal.iirfilter,output,ba,Returns,"b, a",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.iirfilter.html#scipy.signal.iirfilter
+scipy.signal.iirfilter,output,sos,Returns,sos,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.iirfilter.html#scipy.signal.iirfilter
+scipy.signal.iirfilter,output,zpk,Returns,"z, p, k",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.iirfilter.html#scipy.signal.iirfilter
+scipy.signal.lti.to_discrete,method,gbt,Parameters,alpha,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.lti.to_discrete.html#scipy.signal.lti.to_discrete
+scipy.signal.minimum_phase,method,homomorphic,Parameters,half,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.minimum_phase.html#scipy.signal.minimum_phase
+scipy.signal.place_poles,method,YT,Parameters,poles,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.place_poles.html#scipy.signal.place_poles
+scipy.signal.resample_poly,padtype,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.resample_poly.html#scipy.signal.resample_poly
+scipy.signal.savgol_coeffs,use,dot,Parameters,use,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.savgol_coeffs.html#scipy.signal.savgol_coeffs
+scipy.signal.savgol_filter,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.savgol_filter.html#scipy.signal.savgol_filter
+scipy.signal.savgol_filter,mode,constant,Parameters,mode,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.savgol_filter.html#scipy.signal.savgol_filter
+scipy.signal.savgol_filter,mode,interp,Parameters,window_length,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.savgol_filter.html#scipy.signal.savgol_filter
+scipy.signal.unit_impulse,idx,mid,Parameters,idx,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.unit_impulse.html#scipy.signal.unit_impulse
+scipy.signal.upfirdn,mode,constant,Parameters,cval,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.upfirdn.html#scipy.signal.upfirdn
+scipy.signal.zpk2sos,pairing,minimal,Parameters,pairing,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.zpk2sos.html#scipy.signal.zpk2sos
+scipy.sparse.csgraph.laplacian,dtype,float,Parameters,dtype,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.csgraph.laplacian.html#scipy.sparse.csgraph.laplacian
+scipy.sparse.csgraph.laplacian,form,function,Parameters,symmetrized,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.csgraph.laplacian.html#scipy.sparse.csgraph.laplacian
+scipy.sparse.csgraph.maximum_bipartite_matching,perm_type,column,Parameters,perm_type,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.csgraph.maximum_bipartite_matching.html#scipy.sparse.csgraph.maximum_bipartite_matching
+scipy.sparse.csgraph.shortest_path,method,FW,Parameters,indices,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.csgraph.shortest_path.html#scipy.sparse.csgraph.shortest_path
+scipy.sparse.csgraph.shortest_path,method,FW,Parameters,overwrite,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.csgraph.shortest_path.html#scipy.sparse.csgraph.shortest_path
+scipy.sparse.eye,format,csr,Parameters,format,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.eye.html#scipy.sparse.eye
+scipy.sparse.eye_array,format,csr,Parameters,format,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.eye_array.html#scipy.sparse.eye_array
+scipy.sparse.identity,format,csr,Parameters,format,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.identity.html#scipy.sparse.identity
+scipy.sparse.linalg.eigs,OPpart,i,Parameters,sigma,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.eigs.html#scipy.sparse.linalg.eigs
+scipy.sparse.linalg.eigs,OPpart,r,Parameters,sigma,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.eigs.html#scipy.sparse.linalg.eigs
+scipy.sparse.linalg.eigsh,mode,buckling,Other Parameters,sigma,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.eigsh.html#scipy.sparse.linalg.eigsh
+scipy.sparse.linalg.eigsh,mode,cayley,Other Parameters,sigma,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.eigsh.html#scipy.sparse.linalg.eigsh
+scipy.sparse.linalg.eigsh,mode,normal,Other Parameters,sigma,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.eigsh.html#scipy.sparse.linalg.eigsh
+scipy.sparse.linalg.eigsh,which,BE,Other Parameters,return_eigenvectors,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.eigsh.html#scipy.sparse.linalg.eigsh
+scipy.sparse.linalg.eigsh,which,LM,Other Parameters,return_eigenvectors,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.eigsh.html#scipy.sparse.linalg.eigsh
+scipy.sparse.linalg.eigsh,which,SM,Other Parameters,return_eigenvectors,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.eigsh.html#scipy.sparse.linalg.eigsh
+scipy.sparse.linalg.svds,solver,arpack,Parameters,ncv,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.svds.html#scipy.sparse.linalg.svds
+scipy.sparse.linalg.svds,solver,arpack,Parameters,solver,https://docs.scipy.org/doc/scipy-1.18.0/reference/sparse.linalg.svds-arpack.html
+scipy.sparse.linalg.svds,solver,lobpcg,Parameters,ncv,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.svds.html#scipy.sparse.linalg.svds
+scipy.sparse.linalg.svds,solver,lobpcg,Parameters,solver,https://docs.scipy.org/doc/scipy-1.18.0/reference/sparse.linalg.svds-lobpcg.html
+scipy.sparse.linalg.svds,solver,propack,Parameters,k,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.svds.html#scipy.sparse.linalg.svds
+scipy.sparse.linalg.svds,solver,propack,Parameters,ncv,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.svds.html#scipy.sparse.linalg.svds
+scipy.sparse.linalg.svds,solver,propack,Parameters,return_singular_vectors,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.svds.html#scipy.sparse.linalg.svds
+scipy.sparse.linalg.svds,solver,propack,Parameters,solver,https://docs.scipy.org/doc/scipy-1.18.0/reference/sparse.linalg.svds-propack.html
+scipy.sparse.linalg.svds(solver='propack'),which,SM,Parameters,which,https://docs.scipy.org/doc/scipy-1.18.0/reference/sparse.linalg.svds-propack.html
+scipy.sparse.tril,format,csr,Parameters,format,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.tril.html#scipy.sparse.tril
+scipy.sparse.triu,format,csr,Parameters,format,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.triu.html#scipy.sparse.triu
+scipy.spatial.KDTree.query_pairs,output_type,ndarray,Returns,results,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.spatial.KDTree.query_pairs.html#scipy.spatial.KDTree.query_pairs
+scipy.spatial.KDTree.sparse_distance_matrix,output_type,ndarray,Returns,result,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.spatial.KDTree.sparse_distance_matrix.html#scipy.spatial.KDTree.sparse_distance_matrix
+scipy.spatial.cKDTree.query_pairs,output_type,ndarray,Returns,results,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.spatial.cKDTree.query_pairs.html#scipy.spatial.cKDTree.query_pairs
+scipy.spatial.cKDTree.sparse_distance_matrix,output_type,ndarray,Returns,result,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.spatial.cKDTree.sparse_distance_matrix.html#scipy.spatial.cKDTree.sparse_distance_matrix
+scipy.special.factorial,extend,complex,Parameters,n,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.special.factorial.html#scipy.special.factorial
+scipy.special.factorial2,extend,complex,Parameters,n,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.special.factorial2.html#scipy.special.factorial2
+scipy.special.factorialk,extend,complex,Parameters,k,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.special.factorialk.html#scipy.special.factorialk
+scipy.special.factorialk,extend,complex,Parameters,n,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.special.factorialk.html#scipy.special.factorialk
+scipy.stats.anderson,method,interpolated,Parameters,method,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.anderson.html#scipy.stats.anderson
+scipy.stats.bootstrap,method,BCa,Parameters,batch,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.bootstrap.html#scipy.stats.bootstrap
+scipy.stats.bootstrap,method,BCa,Warns,DegenerateDataWarning,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.bootstrap.html#scipy.stats.bootstrap
+scipy.stats.boxcox_normmax,method,all,Returns,maxlog,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.boxcox_normmax.html#scipy.stats.boxcox_normmax
+scipy.stats.boxcox_normmax,method,pearsonr,Parameters,ymax,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.boxcox_normmax.html#scipy.stats.boxcox_normmax
+scipy.stats.contingency.odds_ratio,kind,conditional,Parameters,kind,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.contingency.odds_ratio.html#scipy.stats.contingency.odds_ratio
+scipy.stats.contingency.odds_ratio,kind,conditional,Returns,statistic,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.contingency.odds_ratio.html#scipy.stats.contingency.odds_ratio
+scipy.stats.contingency.odds_ratio,kind,sample,Parameters,kind,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.contingency.odds_ratio.html#scipy.stats.contingency.odds_ratio
+scipy.stats.contingency.odds_ratio,kind,sample,Returns,statistic,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.contingency.odds_ratio.html#scipy.stats.contingency.odds_ratio
+scipy.stats.fit,method,mle,Parameters,method,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.fit.html#scipy.stats.fit
+scipy.stats.fit,method,mse,Parameters,method,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.fit.html#scipy.stats.fit
+scipy.stats.fligner,center,trimmed,Parameters,proportiontocut,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.fligner.html#scipy.stats.fligner
+scipy.stats.kendalltau,method,exact,Raises,ValueError,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.kendalltau.html#scipy.stats.kendalltau
+scipy.stats.kendalltau,nan_policy,omit,Raises,ValueError,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.kendalltau.html#scipy.stats.kendalltau
+scipy.stats.kendalltau,variant,b,Raises,ValueError,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.kendalltau.html#scipy.stats.kendalltau
+scipy.stats.levene,center,trimmed,Parameters,proportiontocut,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.levene.html#scipy.stats.levene
+scipy.stats.mannwhitneyu,method,approx,Returns,zstatistic,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.mannwhitneyu.html#scipy.stats.mannwhitneyu
+scipy.stats.mannwhitneyu,method,asymptotic,Parameters,use_continuity,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.mannwhitneyu.html#scipy.stats.mannwhitneyu
+scipy.stats.mannwhitneyu,method,asymptotic,Returns,zstatistic,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.mannwhitneyu.html#scipy.stats.mannwhitneyu
+scipy.stats.median_test,nan_policy,propagate,Returns,table,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.median_test.html#scipy.stats.median_test
+scipy.stats.quantile,method,harrell-davis,Parameters,weights,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.quantile.html#scipy.stats.quantile
+scipy.stats.quantile_test,alternative,greater,Returns,statistic,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.quantile_test.html#scipy.stats.quantile_test
+scipy.stats.quantile_test,alternative,less,Returns,statistic,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.quantile_test.html#scipy.stats.quantile_test
+scipy.stats.quantile_test,alternative,two-sided,Returns,statistic,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.quantile_test.html#scipy.stats.quantile_test
+scipy.stats.wilcoxon,alternative,two-sided,Returns,statistic,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.wilcoxon.html#scipy.stats.wilcoxon
+scipy.stats.wilcoxon,method,asymptotic,Returns,zstatistic,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.wilcoxon.html#scipy.stats.wilcoxon

@@ -1,0 +1,37 @@
+symbol,parameter,adapter,signature,condition,documented,source,scope
+scipy.integrate.nquad,func,LowLevelCallable,"double (int, double *)",,"double func(int n, double *xx)",scipy/integrate/__quadpack.h#L66,public
+scipy.integrate.nquad,func,LowLevelCallable,"double (int, double *, void *)",,"double func(int n, double *xx, void *user_data)",scipy/integrate/__quadpack.h#L64,public
+scipy.integrate.nquad,func,LowLevelCallable,"double (long, double *)",NPY_SIZEOF_LONG == NPY_SIZEOF_INT,,scipy/integrate/__quadpack.h#L72,exposed
+scipy.integrate.nquad,func,LowLevelCallable,"double (long, double *, void *)",NPY_SIZEOF_LONG == NPY_SIZEOF_INT,,scipy/integrate/__quadpack.h#L73,exposed
+scipy.integrate.nquad,func,LowLevelCallable,"double (short, double *)",NPY_SIZEOF_SHORT == NPY_SIZEOF_INT,,scipy/integrate/__quadpack.h#L68,exposed
+scipy.integrate.nquad,func,LowLevelCallable,"double (short, double *, void *)",NPY_SIZEOF_SHORT == NPY_SIZEOF_INT,,scipy/integrate/__quadpack.h#L69,exposed
+scipy.integrate.quad,func,LowLevelCallable,double (double),,double func(double x),scipy/integrate/__quadpack.h#L65,public
+scipy.integrate.quad,func,LowLevelCallable,"double (double, void *)",,"double func(double x, void *user_data)",scipy/integrate/__quadpack.h#L63,public
+scipy.integrate.quad,func,LowLevelCallable,"double (int, double *)",,"double func(int n, double *xx)",scipy/integrate/__quadpack.h#L66,public
+scipy.integrate.quad,func,LowLevelCallable,"double (int, double *, void *)",,"double func(int n, double *xx, void *user_data)",scipy/integrate/__quadpack.h#L64,public
+scipy.integrate.quad,func,LowLevelCallable,"double (long, double *)",NPY_SIZEOF_LONG == NPY_SIZEOF_INT,,scipy/integrate/__quadpack.h#L72,exposed
+scipy.integrate.quad,func,LowLevelCallable,"double (long, double *, void *)",NPY_SIZEOF_LONG == NPY_SIZEOF_INT,,scipy/integrate/__quadpack.h#L73,exposed
+scipy.integrate.quad,func,LowLevelCallable,"double (short, double *)",NPY_SIZEOF_SHORT == NPY_SIZEOF_INT,,scipy/integrate/__quadpack.h#L68,exposed
+scipy.integrate.quad,func,LowLevelCallable,"double (short, double *, void *)",NPY_SIZEOF_SHORT == NPY_SIZEOF_INT,,scipy/integrate/__quadpack.h#L69,exposed
+scipy.integrate.quad,func,ctypes,double (double),,,scipy/integrate/__quadpack.h#L79,compatibility
+scipy.integrate.quad,func,ctypes,"double (int, double)",,,scipy/integrate/__quadpack.h#L80,compatibility
+scipy.integrate.quad,func,ctypes,"double (long, double)",NPY_SIZEOF_LONG == NPY_SIZEOF_INT,,scipy/integrate/__quadpack.h#L85,compatibility
+scipy.integrate.quad,func,ctypes,"double (short, double)",NPY_SIZEOF_SHORT == NPY_SIZEOF_INT,,scipy/integrate/__quadpack.h#L82,compatibility
+scipy.ndimage.generic_filter,function,LowLevelCallable,"int (double *, int, double *, void *)",NPY_SIZEOF_INTP == NPY_SIZEOF_INT,,scipy/ndimage/src/nd_image.c#L513,exposed
+scipy.ndimage.generic_filter,function,LowLevelCallable,"int (double *, intptr_t, double *, void *)",,"int callback(double *buffer, intptr_t filter_size, double *return_value, void *user_data)",scipy/ndimage/src/nd_image.c#L507,public
+scipy.ndimage.generic_filter,function,LowLevelCallable,"int (double *, long long, double *, void *)",NPY_SIZEOF_INTP == NPY_SIZEOF_LONGLONG,,scipy/ndimage/src/nd_image.c#L519,exposed
+scipy.ndimage.generic_filter,function,LowLevelCallable,"int (double *, long, double *, void *)",NPY_SIZEOF_INTP == NPY_SIZEOF_LONG,,scipy/ndimage/src/nd_image.c#L516,exposed
+scipy.ndimage.generic_filter,function,LowLevelCallable,"int (double *, npy_intp, double *, void *)",,"int callback(double *buffer, npy_intp filter_size, double *return_value, void *user_data)",scipy/ndimage/src/nd_image.c#L508,public
+scipy.ndimage.generic_filter,function,LowLevelCallable,"int (double *, short, double *, void *)",NPY_SIZEOF_INTP == NPY_SIZEOF_SHORT,,scipy/ndimage/src/nd_image.c#L510,exposed
+scipy.ndimage.generic_filter1d,function,LowLevelCallable,"int (double *, int, double *, int, void *)",NPY_SIZEOF_INTP == NPY_SIZEOF_INT,,scipy/ndimage/src/nd_image.c#L398,exposed
+scipy.ndimage.generic_filter1d,function,LowLevelCallable,"int (double *, intptr_t, double *, intptr_t, void *)",,"int function(double *input_line, intptr_t input_length, double *output_line, intptr_t output_length, void *user_data)",scipy/ndimage/src/nd_image.c#L392,public
+scipy.ndimage.generic_filter1d,function,LowLevelCallable,"int (double *, long long, double *, long long, void *)",NPY_SIZEOF_INTP == NPY_SIZEOF_LONGLONG,,scipy/ndimage/src/nd_image.c#L404,exposed
+scipy.ndimage.generic_filter1d,function,LowLevelCallable,"int (double *, long, double *, long, void *)",NPY_SIZEOF_INTP == NPY_SIZEOF_LONG,,scipy/ndimage/src/nd_image.c#L401,exposed
+scipy.ndimage.generic_filter1d,function,LowLevelCallable,"int (double *, npy_intp, double *, npy_intp, void *)",,"int function(double *input_line, npy_intp input_length, double *output_line, npy_intp output_length, void *user_data)",scipy/ndimage/src/nd_image.c#L393,public
+scipy.ndimage.generic_filter1d,function,LowLevelCallable,"int (double *, short, double *, short, void *)",NPY_SIZEOF_INTP == NPY_SIZEOF_SHORT,,scipy/ndimage/src/nd_image.c#L395,exposed
+scipy.ndimage.geometric_transform,mapping,LowLevelCallable,"int (int *, double *, int, int, void *)",NPY_SIZEOF_INTP == NPY_SIZEOF_INT,,scipy/ndimage/src/nd_image.c#L710,exposed
+scipy.ndimage.geometric_transform,mapping,LowLevelCallable,"int (intptr_t *, double *, int, int, void *)",,"int mapping(intptr_t *output_coordinates, double *input_coordinates, int output_rank, int input_rank, void *user_data)",scipy/ndimage/src/nd_image.c#L704,public
+scipy.ndimage.geometric_transform,mapping,LowLevelCallable,"int (long *, double *, int, int, void *)",NPY_SIZEOF_INTP == NPY_SIZEOF_LONG,,scipy/ndimage/src/nd_image.c#L713,exposed
+scipy.ndimage.geometric_transform,mapping,LowLevelCallable,"int (long long *, double *, int, int, void *)",NPY_SIZEOF_INTP == NPY_SIZEOF_LONGLONG,,scipy/ndimage/src/nd_image.c#L716,exposed
+scipy.ndimage.geometric_transform,mapping,LowLevelCallable,"int (npy_intp *, double *, int, int, void *)",,"int mapping(npy_intp *output_coordinates, double *input_coordinates, int output_rank, int input_rank, void *user_data)",scipy/ndimage/src/nd_image.c#L705,public
+scipy.ndimage.geometric_transform,mapping,LowLevelCallable,"int (short *, double *, int, int, void *)",NPY_SIZEOF_INTP == NPY_SIZEOF_SHORT,,scipy/ndimage/src/nd_image.c#L707,exposed

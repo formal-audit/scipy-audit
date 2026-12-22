@@ -1,0 +1,11 @@
+profile,system,machine,python,abi,numpy,scipy,execution,facts_sha256
+arm,Linux,aarch64,3.14.11,cpython-314-aarch64-linux-gnu,2.5.5,1.18.1,QEMU,86a9bbd99db1e83650137a38b0b1610dfa24bd7b2d42933d32929e02b0656610
+cp312,Linux,x86_64,3.12.16,cpython-312-x86_64-linux-gnu,2.5.5,1.18.1,native,f9947156bcc547498360101ce80d5cf28587e4bcd0e21c072a3ceefacb4bd479
+cp313,Linux,x86_64,3.13.18,cpython-313-x86_64-linux-gnu,2.5.5,1.18.1,native,86a9bbd99db1e83650137a38b0b1610dfa24bd7b2d42933d32929e02b0656610
+cp314,Linux,x86_64,3.14.10,cpython-314-x86_64-linux-gnu,2.5.5,1.18.1,native,86a9bbd99db1e83650137a38b0b1610dfa24bd7b2d42933d32929e02b0656610
+cp314t,Linux,x86_64,3.14.11,cpython-314t-x86_64-linux-gnu,2.5.5,1.18.1,native,86a9bbd99db1e83650137a38b0b1610dfa24bd7b2d42933d32929e02b0656610
+cp315,Linux,x86_64,3.15.3,cpython-315-x86_64-linux-gnu,2.5.5,1.18.1,native,86a9bbd99db1e83650137a38b0b1610dfa24bd7b2d42933d32929e02b0656610
+cp315t,Linux,x86_64,3.15.3,cpython-315t-x86_64-linux-gnu,2.5.5,1.18.1,native,86a9bbd99db1e83650137a38b0b1610dfa24bd7b2d42933d32929e02b0656610
+muslaarch64,Linux,aarch64,3.14.11,cpython-314-aarch64-linux-musl,2.5.5,1.18.1,QEMU,86a9bbd99db1e83650137a38b0b1610dfa24bd7b2d42933d32929e02b0656610
+muslx86_64,Linux,x86_64,3.14.11,cpython-314-x86_64-linux-musl,2.5.5,1.18.1,musl loader,86a9bbd99db1e83650137a38b0b1610dfa24bd7b2d42933d32929e02b0656610
+win,Windows,AMD64,3.14.10,cp314-win_amd64,2.5.5,1.18.1,Wine,b290df24ab2c2431b43d8909edc8f21c14449cd6354586c15df0e0d24a7aa61b

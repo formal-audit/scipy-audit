@@ -1,0 +1,693 @@
+[scipy]
+LowLevelCallable | Match the callback signature and calling convention to the consumer. Check that user data survives for the full call.
+LowLevelCallable.from_cython | Resolve the capsule by export name and compare the inferred signature with an explicit override.
+show_config | Compare the display and dictionary forms against the linked BLAS, compiler and machine information.
+test | Check module selection, test labels, forwarded pytest arguments and the success flag.
+__version__ | Compare the imported version with distribution metadata and the source tag.
+
+[cluster.vq]
+whiten | Verify the variance along the observation axis and examine constant columns.
+vq py_vq | Compare each code and distance with an exhaustive nearest-centroid search, including ties.
+kmeans | Recompute distortion from the returned code book. Check stopping and empty clusters across starts.
+kmeans2 | Compare label assignments for explicit and seeded initialization. Exercise the missing-cluster policy.
+ClusterError | Trigger an empty cluster with the failure policy and check the exception type.
+
+[cluster.hierarchy]
+fcluster | Check the cut rule at an exact merge height and compare partitions up to label permutation.
+fclusterdata | Compare distance, linkage and cut parameters with the equivalent explicit calls.
+leaders | Match each flat cluster to its subtree and reject a label spanning disjoint branches.
+linkage | Validate child identifiers, merge distances and subtree sizes after each merge.
+single | Reconstruct merge heights from a minimum spanning tree, allowing ties.
+complete | Compute each merge distance as the maximum pairwise distance across the merging groups.
+average | Compare with the mean over all cross-cluster pairs for groups of unequal size.
+weighted | Check equal contributions from the child clusters when their sizes differ.
+centroid | Recompute centroids and examine distance inversions.
+median | Follow midpoint updates through unbalanced merges and check the resulting heights.
+ward | Compare the merge criterion with the change in within-cluster sums of squares on Euclidean inputs.
+cophenet | Recover pair heights from common ancestors and check condensed ordering and correlation.
+from_mlab_linkage to_mlab_linkage | Round-trip identifiers and heights. Verify subtree counts reconstructed from the child indices.
+inconsistent | Recompute neighborhood depth, mean, spread and score for leaves and tied heights.
+maxinconsts maxdists maxRstat | Compare each reported maximum with an explicit traversal of descendant links.
+dendrogram | Match leaf order, colors, truncation labels and coordinates with the tree when plotting is disabled.
+ClusterNode | Check leaf and internal node invariants, counts and traversal order.
+leaves_list | Verify that leaves form a permutation in left-to-right traversal order.
+to_tree | Follow child links back to each input row and verify the optional node collection.
+cut_tree | Compare requested heights and cluster counts with successive partitions.
+optimal_leaf_ordering | Minimize adjacent distances over valid branch flips on a small tree.
+is_valid_im is_valid_linkage | Vary shape, dtype and invalid entries. Distinguish warnings, exceptions and Boolean results.
+is_isomorphic | Check label bijections and reject inconsistent relabeling.
+is_monotonic | Compare successive heights, including equal heights and inversions.
+correspond num_obs_linkage | Reconcile the number of observations implied by the condensed distances and linkage rows.
+set_link_color_palette | Verify palette reuse and restoration across independent diagram calls.
+DisjointSet | Track representatives, subset membership and path compression through repeated merges.
+ClusterWarning | Record the exact input interpretation that triggers the warning.
+
+[constants]
+physical_constants | Trace a named value, its unit and uncertainty to the CODATA row. Exercise historical aliases.
+value unit precision | Compare the lookup with the stored quantity and exercise an unknown key.
+find | Check case folding, ordering, display mode and the set of current keys.
+ConstantWarning | Compare access through an obsolete key and through its supported spelling.
+convert_temperature | Check absolute zero, affine offsets and round trips across scales on array inputs.
+lambda2nu nu2lambda | Check the wavelength-frequency product, units and reciprocal round trip.
+
+[datasets]
+ascent | Verify orientation, pixel range, shape and dtype against the source image.
+face | Compare color channels and the grayscale conversion using identical pixels.
+electrocardiogram | Verify sample order, sampling interval and amplitude conversion against the stored signal.
+download_all | Inspect destinations, checksums and cache reuse with an isolated data directory.
+clear_cache | Verify which managed paths a selection targets using a disposable fixture.
+
+[differentiate]
+derivative | Compare with analytic derivatives. Vary direction, initial step and per-element stopping status.
+jacobian | Verify input and output axis order on a rectangular linear map and batched inputs.
+hessian | Compare mixed partials, symmetry and evaluation counts on a quadratic form.
+
+[fft]
+fft ifft | Compare with a direct Fourier sum for each normalization, axis and requested length.
+fft2 ifft2 fftn ifftn | Factor the transform into axis passes and check padding, truncation and inverse scaling.
+rfft rfft2 rfftn | Compare with the nonredundant part of the complex transform. Check odd lengths and the Nyquist bin.
+irfft irfft2 irfftn | Reconstruct the conjugate spectrum for explicit odd and even output sizes.
+hfft hfft2 hfftn | Supply Hermitian input on the transformed axes and check the real spectrum.
+ihfft ihfft2 ihfftn | Verify Hermitian symmetry and the inverse transform with the original axis lengths.
+dct idct dctn idctn | Compare the cosine basis and endpoint scaling for each type, including orthogonalization.
+dst idst dstn idstn | Compare the sine basis, boundary extension and inverse scaling across types.
+fht ifht | Check logarithmic grid pairing, bias and reversal using a known Hankel pair.
+fhtoffset | Check the low-ringing condition as the initial offset crosses a grid step.
+fftshift ifftshift | Track the zero bin and verify inverse permutations for odd lengths and selected axes.
+fftfreq rfftfreq | Derive bin centers from sample spacing. Check the sign and inclusion of the Nyquist frequency.
+next_fast_len prev_fast_len | Verify the bound relative to the requested size, including targets already supported by the backend.
+set_workers get_workers | Trace the effective worker count inside nested contexts and after an exception.
+set_backend | Exercise coercion, exclusive dispatch, fallback and restoration of a nested backend.
+skip_backend | Confirm that the skipped backend is bypassed only within the intended context.
+set_global_backend register_backend | Follow dispatch priority and fallback when a backend returns `NotImplemented`.
+
+[fftpack]
+fft ifft fft2 ifft2 fftn ifftn | Check normalization, transformed axes and overwriting for real and complex inputs.
+rfft irfft | Trace the packed real and imaginary bins through an odd and an even transform.
+dct idct dctn idctn | Compare cosine basis vectors and inverse scaling under each normalization.
+dst idst dstn idstn | Verify the implicit boundary conditions and inverse scale on basis vectors.
+diff | Differentiate a periodic Fourier mode and check the zero and Nyquist modes.
+tilbert itilbert hilbert ihilbert | Check the frequency multiplier, sign convention and inverse on mean-free periodic signals.
+cs_diff sc_diff ss_diff cc_diff | Apply the kernel to individual harmonics and check the limiting value at zero frequency.
+shift | Compare a periodic shift with the analytic phase of each Fourier mode.
+fftshift ifftshift | Trace index permutations for odd lengths and partial axis selections.
+fftfreq rfftfreq | Match each frequency to the corresponding packed output slot.
+next_fast_len | Check admissible factorization and minimality near an existing transform length.
+
+[fftpack.convolve]
+convolve convolve_z | Compare a periodic convolution with its direct sum and verify real and imaginary kernel placement.
+init_convolution_kernel | Verify coefficient indexing, sign and the treatment of unpaired modes.
+destroy_convolve_cache | Compare equivalent calls before and after a cache reset.
+
+[integrate]
+quad | Compare the integral and error estimate with an analytic value. Vary breakpoints, weights and diagnostic output.
+quad_vec | Check the chosen vector norm, subdivision error and evaluation count against separate scalar integrals.
+cubature | Sum region contributions and errors on a rectangular domain. Check orientation and vector-valued integrands.
+dblquad tplquad nquad | Trace argument order and variable limits on a nonsymmetric region. Check per-level tolerances.
+tanhsinh | Compare accuracy near singular endpoints with an analytic integral and test logarithmic evaluation.
+fixed_quad | Check polynomial exactness for the chosen order and the axis used to combine quadrature nodes.
+newton_cotes | Verify moments of the rule and the sign and degree of the reported error coefficient.
+lebedev_rule | Check node norms, total spherical area and cancellation of odd moments.
+qmc_quad | Verify replicate independence, point layout and standard error on a separable integrand.
+IntegrationWarning | Record the convergence condition and distinguish warning behavior from diagnostic return modes.
+trapezoid cumulative_trapezoid | Sum adjacent trapezoids in sample order, including reversed coordinates and the initial prefix.
+simpson cumulative_simpson | Integrate local interpolation polynomials on unequal intervals and check incomplete end panels.
+romb | Reconstruct the extrapolation tableau and validate the required sample spacing and length.
+nsum | Compare finite sums with direct enumeration and check the tail estimate for a convergent infinite series.
+solve_ivp | Follow accepted steps, interpolation, terminal events, direction filters and status on a known trajectory.
+RK23 RK45 DOP853 | Check embedded error control and dense output across changes in the accepted step.
+Radau BDF | Verify Jacobian reuse and convergence on a stiff linear system with dense and sparse Jacobians.
+LSODA | Compare method switching and banded Jacobian handling on a system with separated time scales.
+OdeSolver | Exercise initialization, step rejection, endpoint clipping and terminal status transitions.
+DenseOutput OdeSolution | Check interpolation on either side of a segment boundary in both time directions.
+odeint | Compare derivative argument order, repeated times and full diagnostics with a known solution.
+ode complex_ode | Trace integrator selection, parameter forwarding and state reuse after resetting the initial value.
+ODEintWarning | Trigger a documented integration failure and inspect status and emitted warning together.
+solve_bvp | Check the boundary residuals, collocation residuals, mesh refinement and unknown parameters.
+
+[interpolate]
+make_interp_spline | Check knot multiplicities, endpoint derivative constraints and interpolation along a nonleading axis.
+CubicSpline | Match values and derivatives at knots under each boundary condition.
+PchipInterpolator pchip_interpolate | Check monotonicity and endpoint slopes on adjacent flat and steep intervals.
+Akima1DInterpolator | Recompute slope weights near repeated slopes and compare the interpolation modes.
+FloaterHormannInterpolator | Check exact nodes, local polynomial reproduction and removable singularities.
+BarycentricInterpolator barycentric_interpolate | Verify node values and derivatives after reordering nodes and updating ordinates.
+KroghInterpolator krogh_interpolate | Match derivative constraints encoded by repeated abscissae.
+CubicHermiteSpline | Evaluate both endpoint values and derivatives on each interval.
+PPoly BPoly | Compare equivalent polynomial bases, coefficient ordering and endpoint ownership.
+BSpline | Verify support, partition of unity, boundary extrapolation and the integral of each basis function.
+LinearNDInterpolator | Reconstruct values with simplex coordinates and check the convex hull boundary.
+NearestNDInterpolator | Compare nearest samples with exhaustive distances and test rescaling and ties.
+CloughTocher2DInterpolator | Compare gradients across triangle edges and exercise convergence controls.
+RBFInterpolator Rbf | Check interpolation at centers, polynomial reproduction and the influence of smoothing and scale.
+RegularGridInterpolator interpn | Verify coordinate order, descending grids, singleton axes and out-of-bounds handling.
+NdPPoly NdBSpline | Evaluate a tensor product by independent axis contractions and check mixed derivatives.
+make_lsq_spline LSQUnivariateSpline | Compare weighted residuals with a direct least-squares solve on the basis matrix.
+make_smoothing_spline | Compare data misfit and roughness under explicit and selected regularization.
+make_splrep make_splprep | Check the smoothing bound, knot selection and endpoint behavior for scalar and parametric fits.
+generate_knots | Verify knot ordering, multiplicity, insertion location and the stopping criterion.
+AAA | Inspect support points and residuals. Check pole, residue and zero consistency.
+splrep splprep | Reconcile knot and coefficient lengths with the degree and full-output diagnostics.
+splev spalde | Evaluate derivative orders at knots and across extrapolation boundaries.
+splint | Compare against the corresponding antiderivative difference, including reversed limits.
+sproot | Substitute reported roots and check roots at knots and interval endpoints.
+splder splantider | Track the effect on degree, knot multiplicities and integration constants.
+insert | Check that knot insertion preserves values and valid derivatives on both sides.
+UnivariateSpline InterpolatedUnivariateSpline | Verify input ordering, smoothing residuals and behavior beyond the fitted interval.
+RectBivariateSpline | Compare grid and paired-coordinate evaluation and verify axis orientation.
+RectSphereBivariateSpline | Check periodicity at the longitude seam and continuity at the poles.
+BivariateSpline | Compare tensor-product evaluation, partial derivatives and integral limits.
+SmoothBivariateSpline SmoothSphereBivariateSpline | Check weighted residuals and fitted surface continuity at patch boundaries.
+LSQBivariateSpline LSQSphereBivariateSpline | Verify interior knot constraints and inspect rank-deficient fits.
+bisplrep bisplev | Check coefficient flattening and derivative ordering against direct tensor products.
+lagrange | Substitute each node and compare the coefficient order with polynomial evaluation.
+approximate_taylor_polynomial | Verify the expansion center, derivative scaling and sensitivity to the fitting interval.
+pade | Multiply the approximant by its denominator and compare the requested Taylor coefficients.
+griddata | Compare the selected interpolator and verify fill behavior outside the data hull.
+interp1d | Check sorting, axis alignment and asymmetric endpoint fills.
+interp2d | Verify that construction raises `NotImplementedError` and check the guidance in the exception.
+
+[io]
+loadmat | Exercise variable selection, squeezing, nested structures, character decoding and sparse representation.
+savemat | Round-trip row and column vectors, nested fields, compression and name restrictions.
+whosmat | Match stored names, shapes and MATLAB classes against the loaded variables.
+readsav | Check byte order, compressed records, object references and key normalization.
+mminfo | Match the header to the dimensions, storage, field and symmetry of the matrix.
+mmread mmwrite | Round-trip coordinate and array storage with explicit symmetry, duplicates and complex fields.
+FortranFile | Check record markers, dtype endianness and multidimensional array order across writes and reads.
+FortranEOFError FortranFormattingError | Distinguish a clean record boundary from an incomplete record.
+netcdf_file | Check dimensions, attribute persistence, append behavior and buffer lifetime after closing.
+netcdf_variable | Round-trip slicing, unlimited dimensions, fill values and scale or offset metadata.
+hb_read hb_write | Compare the sparse structure and values with the fixed-width index and data records.
+
+[io.wavfile]
+read | Verify sample alignment, channel order and signedness against the declared PCM width.
+write | Inspect the format code, sample width, channel count, padding and data length in the output header.
+WavFileWarning | Check the warning and reader position after an unsupported ancillary chunk.
+
+[io.arff]
+loadarff | Compare field order, nominal values, missing values and metadata with the declared attributes.
+MetaData | Match the relation, ordered names and allowed attribute domains with the input header.
+ArffError ParseArffError | Check exception inheritance and distinguish invalid declarations from unsupported attribute types.
+
+[io.matlab]
+matfile_version | Compare format detection with known headers in each supported byte order.
+MatReadError MatReadWarning | Distinguish a failed variable read from a recoverable warning.
+MatWriteError MatWriteWarning | Verify reporting for unsupported representations and omitted names.
+mat_struct MatlabObject MatlabOpaque MatlabFunction | Check type identity and stored fields when loading structured MATLAB values.
+varmats_from_mat | Reassemble the per-variable streams and verify names and data against the original file.
+
+[linalg]
+inv | Check both matrix products against the identity and compare residuals with the condition estimate.
+solve | Substitute the solution in the original system. Compare structure hints, batch axes and vector or matrix right-hand sides.
+solve_banded solveh_banded | Expand the stored diagonals explicitly and check residuals for asymmetric bandwidths.
+solve_circulant | Compare with the dense system and examine the singular-frequency policy.
+solve_triangular | Change triangle, transpose and unit-diagonal flags while varying only the ignored entries.
+solve_toeplitz matmul_toeplitz | Construct the dense matrix from its first column and row, including conjugate defaults.
+det | Compare with the diagonal product and permutation parity of an LU factorization.
+norm | Check the reduction axes and compare induced matrix norms with vector norms on the same data.
+lstsq | Compare normal-equation residuals, numerical rank and the residual array in underdetermined cases.
+pinv pinvh | Check the Moore-Penrose identities on singular inputs and inspect the rank threshold.
+khatri_rao | Compare every output column with the Kronecker product of the corresponding input columns.
+orthogonal_procrustes | Verify orthogonality and the optimal residual against a singular value decomposition.
+matrix_balance | Undo the scaling and permutations to recover the input and check isolated rows.
+subspace_angles | Compare principal angles with the singular values of the cross-Gram matrix.
+bandwidth | Find the furthest nonzero diagonals in rectangular and all-zero matrices.
+issymmetric ishermitian | Vary complex conjugation, diagonal entries and tolerance thresholds independently.
+LinAlgError LinAlgWarning | Distinguish solver failure from a returned result accompanied by a conditioning warning.
+eig eigvals | Check ordinary and generalized eigenvalue residuals, including homogeneous pairs when the second matrix is singular.
+eigh eigvalsh | Verify the selected triangle, spectral subset and normalization under the chosen generalized problem type.
+eig_banded eigvals_banded | Compare upper and lower band storage against the same dense Hermitian problem.
+eigh_tridiagonal eigvalsh_tridiagonal | Reconstruct the tridiagonal matrix and check index and value interval endpoints.
+lu lu_factor lu_solve | Replay pivot swaps in order and compare the reconstructed matrix and transposed solves.
+svd svdvals diagsvd | Check reconstruction, singular value order and full versus reduced dimensions on a rectangular matrix.
+orth null_space | Test orthonormality, the defining subspace property and rank decisions at the cutoff.
+ldl | Reconstruct with the correct transpose or adjoint and verify the permutation of the triangular factor.
+cholesky cholesky_banded cho_factor | Reconstruct the chosen triangle and identify the failure index for a nonpositive pivot.
+cho_solve cho_solve_banded | Substitute the solution in the system reconstructed from the supplied factor.
+polar | Check the isometry and positive semidefinite factor for left and right decompositions.
+qr qr_multiply | Test reconstruction, pivot order and multiplication by the implicit orthogonal factor.
+qr_update qr_delete qr_insert | Compare the updated factors with the specified modification of the original matrix.
+rq | Check the order of factors and trapezoidal placement in wide and tall cases.
+qz ordqz | Reconstruct both matrices and verify that selected generalized eigenvalues occupy the requested block.
+schur rsf2csf | Check unitary similarity, conjugate-pair blocks and the eigenvalue ordering.
+hessenberg | Verify similarity and the entries below the first subdiagonal.
+cdf2rdf | Match conjugate pairs to real invariant blocks and verify the real eigenvector relation.
+cossin | Reconstruct a partitioned unitary matrix and check block sizes and sign conventions.
+expm | Compare with a finite series on nilpotent matrices and verify the semigroup law for a common generator.
+logm | Check the branch choice and the residual after exponentiating the result.
+cosm sinm tanm | Test the defining exponential identities and behavior near a singular cosine.
+coshm sinhm tanhm | Compare with sums, differences and linear solves formed from matrix exponentials.
+signm | Check the involution and the invariant subspaces on either side of the imaginary axis.
+sqrtm | Square the result and measure a scaled residual, including inputs requiring complex arithmetic.
+funm | Check polynomial functions on triangular matrices and probe repeated eigenvalues.
+expm_frechet expm_cond | Compare directional changes with a block exponential and check the reported relative conditioning.
+fractional_matrix_power | Verify branch selection and consistency with integer powers on diagonalizable examples.
+solve_sylvester | Substitute the solution and examine nearly coincident spectra with opposite signs.
+solve_continuous_are solve_discrete_are | Check the Riccati residual, Hermitian symmetry and stability of the resulting feedback system.
+solve_continuous_lyapunov solve_discrete_lyapunov | Substitute the solution with the correct sign of the forcing term and compare generalized stability cases.
+clarkson_woodruff_transform | Trace the seeded bucket and sign assignment for each input row.
+block_diag | Check diagonal offsets and batch broadcasting for rectangular and empty blocks.
+circulant toeplitz hankel | Derive every index from the defining vectors and verify the shared corner convention.
+companion fiedler_companion | Compare the characteristic polynomial with the normalized input coefficients.
+convolution_matrix | Compare matrix-vector multiplication with direct convolution in each output mode.
+dft | Verify the sign and normalization by transforming basis vectors.
+fiedler | Compare entries with pairwise absolute differences and verify symmetry.
+hadamard helmert | Check row norms and orthogonality under the size and normalization conventions.
+hilbert invhilbert pascal invpascal | Compare the entries with exact formulas on small orders and multiply by the matching inverse.
+leslie | Verify the survival and fertility placement by advancing a population vector.
+get_blas_funcs get_lapack_funcs find_best_blas_type | Trace dtype selection, memory order, integer ABI and alias resolution through the selected wrapper.
+
+[linalg.interpolative]
+interp_decomp | Compare the selected skeleton and interpolation residual with the requested rank or tolerance.
+reconstruct_matrix_from_id reconstruct_interp_matrix reconstruct_skel_matrix | Undo the column permutation explicitly and verify the identity block and skeleton columns.
+id_to_svd svd | Check the low-rank reconstruction and the orthonormality of the returned singular vectors.
+estimate_spectral_norm estimate_spectral_norm_diff estimate_rank | Compare repeated estimates with dense singular values and test a matrix-free operator.
+
+[ndimage]
+convolve convolve1d correlate correlate1d | Trace an asymmetric kernel at the boundary with a noncentral origin and compare convolution and correlation indexing.
+gaussian_filter gaussian_filter1d | Rebuild the truncated kernel and check axis passes, derivative orders and output precision.
+gaussian_gradient_magnitude gaussian_laplace | Reconstruct from per-axis Gaussian derivatives and verify the handling of zero smoothing.
+generic_filter generic_filter1d vectorized_filter | Inspect callback input layout, padding, output dtype and footprint selection.
+generic_gradient_magnitude generic_laplace | Track each derivative callback, its axis and the combination of intermediate outputs.
+laplace prewitt sobel | Compare the derivative stencil with analytic slopes on constant and affine data.
+maximum_filter maximum_filter1d minimum_filter minimum_filter1d | Enumerate footprint extremes at interior and edge locations with shifted origins.
+median_filter percentile_filter rank_filter | Sort selected pixels directly and verify the chosen order statistic for even footprints and endpoint ranks.
+uniform_filter uniform_filter1d | Compare a moving sum with the normalized filter. Check accumulator precision and boundary extension.
+fourier_ellipsoid fourier_gaussian fourier_uniform | Match the transfer function at zero and at individual Fourier bins, including real-transform storage.
+fourier_shift | Check the phase ramp against an integer circular shift and a fractional sinusoidal shift.
+affine_transform geometric_transform map_coordinates | Follow output coordinates back to input coordinates and check prefiltering and boundary extension.
+rotate shift zoom | Track an impulse under the coordinate transform and verify the center, output shape and interpolation order.
+spline_filter spline_filter1d | Reconstruct sampled values from spline coefficients under a matching boundary mode.
+center_of_mass | Compute weighted coordinates directly and check zero total mass.
+extrema maximum maximum_position minimum minimum_position | Compare values and positions by label, including ties and absent labels.
+find_objects | Verify minimal bounding slices and gaps in the label sequence.
+histogram | Check bin endpoints and label selection against explicit counts.
+label | Compare connected components under different structures. Check the output label dtype and in-place convention.
+labeled_comprehension | Compare callback inputs and optional flat positions with explicit indexing by label.
+mean median standard_deviation sum_labels sum variance | Check per-label selection, accumulation dtype and empty groups.
+value_indices | Use the returned coordinate tuples to reconstruct the selected values and ignored entries.
+watershed_ift | Trace propagation from competing markers across equal costs and connectivity choices.
+binary_closing binary_opening grey_closing grey_opening | Verify the order of dilation and erosion and test idempotence away from the boundary.
+binary_dilation binary_erosion grey_dilation grey_erosion | Compare footprint reflection, origin and edge padding against a direct neighborhood calculation.
+binary_fill_holes binary_propagation | Compare reachability from the seeded set with a graph traversal restricted by the mask.
+binary_hit_or_miss | Match foreground and background requirements independently for translated patterns.
+black_tophat white_tophat morphological_gradient morphological_laplace | Recombine elementary morphology operations and check subtraction in the output dtype.
+distance_transform_bf distance_transform_cdt distance_transform_edt | Enumerate nearest background coordinates and verify the distances and witness indices for the selected metric.
+generate_binary_structure iterate_structure | Compare the neighborhood with repeated expansion from a single marked site.
+
+[odr]
+Data RealData | Map weights, standard deviations and covariance matrices to the residual metric. Check fixed-coordinate masks.
+Model | Compare the analytic Jacobians with perturbations of parameters and observations separately.
+ODR odr | Check data layout, fit type, restart state and the stopping reason on a line with known orthogonal residuals.
+Output | Reconcile fitted parameters, covariance scaling, residual variance and reported sums of squares.
+OdrWarning OdrError OdrStop | Distinguish invalid inputs, solver failures and a requested termination from inside a callback.
+polynomial exponential multilinear unilinear quadratic | Match the model, initial estimate and Jacobians to the documented parameter order.
+
+[optimize]
+show_options | Match solver and method spellings to option names. Compare printed output and the returned text.
+OptimizeResult | Compare mapping and attribute access to solver-specific fields and examine missing keys.
+OptimizeWarning | Check the category and timing of warnings for unused options and ill-conditioned estimates.
+minimize_scalar | Verify bracket or bound handling, the stopping tolerance and the result at an endpoint optimum.
+minimize | Trace dispatch, derivatives, tolerance translation and callback termination. Check stationarity and feasibility at the reported point.
+NonlinearConstraint LinearConstraint Bounds | Verify lower and upper residuals, broadcasting and feasibility rules for equalities and one-sided bounds.
+BFGS SR1 | Check the secant equation after an accepted update and the configured response to inadequate curvature.
+basinhopping | Trace proposals, local minimization, acceptance tests and the best solution across seeded steps.
+brute | Enumerate the grid explicitly and distinguish the grid minimizer from optional local refinement.
+differential_evolution | Check mutation, crossover, bound repair and seeded population updates under each evaluation mode.
+shgo | Recompute objective and feasibility at each local minimizer and inspect termination on a bounded domain.
+dual_annealing | Follow the seeded trial sequence, acceptance rule, restart threshold and local search bounds.
+direct | Check that sampled rectangle centers remain feasible and that the returned value matches the best evaluation.
+least_squares | Compare residual and Jacobian shapes, robust cost, active bounds and optimality for each algorithm.
+nnls | Check primal nonnegativity and complementarity with the least-squares gradient.
+lsq_linear | Compare active-set status with the signs of the gradient at both bounds.
+isotonic_regression | Check block membership, weighted means and monotone order, including ties.
+curve_fit | Reconstruct the weighted residuals and compare covariance scaling for absolute and relative uncertainty.
+root_scalar | Check method selection from bracket, starts and derivatives. Confirm the returned root and termination status.
+brentq brenth ridder bisect toms748 | Verify the initial sign condition, endpoint roots, tolerance and failure reporting on a continuous example.
+newton | Compare Newton, secant and Halley branches, including zero derivatives and per-element convergence.
+RootResults | Reconcile method, convergence, flag and function-call data with a recorded iteration trace.
+fixed_point | Substitute the iterate in the original map and compare accelerated and direct iteration.
+root | Check residual size and method-specific termination even when the reported step is small.
+milp | Enumerate a bounded integer example. Check integrality, constraints, objective and reported gap.
+linprog | Recompute slack and equality residuals and compare marginal signs with small changes to a right-hand side.
+linprog_verbose_callback | Capture the phase and completion output associated with a known iteration record.
+linear_sum_assignment | Enumerate feasible matchings of a rectangular cost matrix for both objective directions.
+quadratic_assignment | Check that the result is a permutation, preserves fixed matches and yields the reported objective.
+approx_fprime check_grad | Compare coordinate and directional differences with exact derivatives at multiple step sizes.
+bracket | Check the order and objective inequalities of the final points and the evaluation limit.
+line_search | Verify sufficient decrease and curvature using the returned step and gradient evaluation.
+LbfgsInvHessProduct | Compare operator products with explicit application of the stored correction pairs.
+HessianUpdateStrategy | Trace initialization, shape validation, skip behavior and matrix products across updates.
+rosen rosen_der rosen_hess rosen_hess_prod | Verify derivatives by directional differences and compare the Hessian product with matrix multiplication.
+fmin fmin_powell fmin_cg fmin_bfgs fmin_ncg | Check the stopping test, evaluation trace, callback arguments and optional output tuple on a quadratic.
+fmin_l_bfgs_b fmin_tnc fmin_cobyla fmin_slsqp | Verify feasibility and the interpretation of status codes on an optimum at a constraint.
+fminbound brent golden | Track interval reduction and compare the result with an analytically known scalar optimum.
+leastsq fsolve | Reconstruct residuals and inspect the returned Jacobian factors and termination flag.
+broyden1 broyden2 BroydenFirst diagbroyden | Test the Jacobian approximation and rank controls on a system with an explicit linearization.
+NoConvergence | Check the attached iterate and residual after exhausting the iteration budget.
+newton_krylov KrylovJacobian InverseJacobian | Compare Jacobian-vector or inverse actions with a small dense system and inspect preconditioner updates.
+anderson | Check the residual history and regularization when successive differences are dependent.
+excitingmixing linearmixing | Verify the step direction and scaling for residuals of known sign.
+
+[optimize.elementwise]
+find_root bracket_root | Check the bracket, endpoint roots, per-element status and evaluation counts for mixed success and failure.
+find_minimum bracket_minimum | Verify the ordered bracket, objective comparisons and per-element termination at finite bounds.
+
+[signal]
+convolve correlate convolve2d correlate2d | Compare with explicit shifts and products. Test conjugation, centering and cropping for even kernels.
+fftconvolve oaconvolve | Compare padding, overlap boundaries and selected axes with direct linear convolution.
+sepfir2d | Compare successive row and column filters with the outer-product kernel under mirror extension.
+choose_conv_method | Check returned method availability, integer precision constraints and the measurement result.
+correlation_lags | Align lag coordinates to the correlation peak for unequal lengths and each output mode.
+gauss_spline | Compare the variance and peak with the Gaussian approximation at the requested order.
+cspline1d qspline1d cspline2d qspline2d spline_filter | Reconstruct knot samples and examine boundary conditions and smoothing.
+cspline1d_eval qspline1d_eval | Trace coordinates through grid offsets, spacing and reflected endpoint evaluation.
+whittaker_henderson | Compare with an explicit weighted penalized least-squares system.
+order_filter medfilt medfilt2d | Sort the footprint samples directly and check rank and zero padding.
+wiener | Recompute local moments and test constant regions and explicit noise power.
+symiirorder1 symiirorder2 | Verify the symmetric extension and initialization of the recursive filter.
+lfilter lfiltic lfilter_zi | Reproduce the difference equation and check initial and terminal state across chunk boundaries.
+filtfilt sosfiltfilt | Test forward and reverse passes, edge treatment and zero phase on a sinusoid.
+sosfilt sosfilt_zi | Cascade the sections explicitly and compare state order and chunked output.
+savgol_filter savgol_coeffs | Verify polynomial and derivative reproduction, sample spacing and endpoint extrapolation.
+deconvolve | Convolve the quotient with the divisor and add the remainder to recover the signal.
+hilbert hilbert2 envelope | Trace which Fourier bins are suppressed, retained or doubled for odd and even lengths.
+decimate resample resample_poly upfirdn | Trace output sample times, gain and endpoint alignment through filtering and rate conversion.
+detrend | Check residual means and slopes separately on each breakpoint interval.
+bilinear bilinear_zpk | Track poles, zeros and gain through the frequency transformation.
+findfreqs | Compare the selected range with pole and zero magnitudes and examine singular scales.
+firls firwin firwin2 firwin_2d remez | Check passband response, transition edges, symmetry and length constraints on the designed coefficients.
+freqs freqs_zpk freqz sosfreqz freqz_sos freqz_zpk | Compare the response with direct polynomial or factored evaluation at the same physical frequencies.
+gammatone | Check peak frequency and gain against the specified center and sampling rate.
+group_delay | Compare with the negative slope of unwrapped phase away from response zeros.
+iirdesign iirfilter | Check passband and stopband constraints and compare coefficient, pole-zero and section representations.
+kaiser_atten kaiser_beta kaiserord | Check normalized transition width, attenuation units and the rounding of the required length.
+minimum_phase | Compare zero locations and the target magnitude response under each length convention.
+unique_roots | Trace grouping within the tolerance and verify multiplicities and representative selection.
+residue residuez invres invresz | Reconstruct the rational function, including repeated poles and the direct polynomial term.
+BadCoefficients | Check when normalization discards leading coefficients and how the condition is reported.
+abcd_normalize | Infer state, input and output dimensions separately. Check the shapes of omitted matrices.
+band_stop_obj | Recompute the order from the proposed passband edge and check which edge varies.
+besselap buttap cheb1ap cheb2ap ellipap | Check stability, prototype normalization, conjugate pairs and gain at the reference frequency.
+lp2bp lp2bp_zpk lp2bs lp2bs_zpk lp2hp lp2hp_zpk lp2lp lp2lp_zpk | Substitute the frequency mapping into the prototype. Compare gain, zeros at the origin and relative degree.
+normalize | Check division by the leading denominator coefficient and the handling of nearly zero numerators.
+butter cheby1 cheby2 ellip bessel | Check the meaning of the critical frequencies and magnitude at each edge. Compare analog and digital responses.
+buttord cheb1ord cheb2ord ellipord | Verify feasibility at the reported order and test whether a smaller order meets the constraints.
+iirnotch iirpeak iircomb | Check center frequencies, bandwidth and gain with a sampling rate given in physical units.
+lti StateSpace TransferFunction ZerosPolesGain dlti | Trace constructor dispatch, timebase and state dimensions. Compare transfer responses across representations.
+lsim dlsim | Compare the returned states with a known recurrence or analytic solution. Vary initial conditions and sample times.
+impulse step dimpulse dstep | Check time origin, direct feedthrough and the relation between step and impulse responses.
+freqresp bode dfreqresp dbode | Evaluate the transfer function at the requested frequencies and compare magnitude, phase and time units.
+tf2zpk tf2sos tf2ss zpk2tf zpk2sos zpk2ss ss2tf ss2zpk sos2zpk sos2tf | Round trip a stable filter and compare transfer values. Allow equivalent realizations, pole order and scaling.
+cont2discrete | Check the sample interval, hold convention and feedthrough against an exactly solvable system.
+place_poles | Compare the eigenvalues of the closed loop with the requested poles. Check rank and convergence diagnostics.
+chirp sweep_poly | Integrate the specified frequency law and compare phase at both endpoints.
+gausspulse | Check the envelope, cutoff time and quadrature component against the reference bandwidth.
+max_len_seq | Verify the recurrence period, forbidden initial states and continuation from the returned state.
+sawtooth square | Test discontinuities, endpoint conventions and time-dependent width or duty cycle.
+unit_impulse | Check the location of the nonzero sample on even, odd and multidimensional grids.
+get_window | Match every spelling to its window constructor and check the default periodicity.
+argrelmin argrelmax argrelextrema | Reconstruct neighbor comparisons for flat runs, wraparound and clipped edges.
+find_peaks | Trace the order of filters and check plateau boundaries, peak spacing and returned properties.
+find_peaks_cwt | Track ridges across scales and verify the distance, gap and signal-to-noise thresholds.
+peak_prominences peak_widths | Locate both bases and interpolate the crossings at the requested height. Vary the search window.
+periodogram welch csd | Integrate the spectrum and check power, segment overlap, scaling and conjugation on real and complex signals.
+coherence | Compare with the normalized cross spectrum. Check coincident, uncorrelated and zero-power segments.
+spectrogram ShortTimeFFT stft istft | Map each frame to its sample interval. Test reconstruction, padding, phase and normalization.
+closest_STFT_dual_window | Check the dual constraints and compare distances to other feasible windows.
+check_COLA check_NOLA | Explicitly sum shifted windows or their squares over a period and compare the tolerance decision.
+lombscargle | Compare fits on irregular samples with weighted sine and cosine regression. Check angular frequency and offsets.
+vectorstrength | Compute the complex mean of event phases. Check wraparound and cancellation.
+czt zoom_fft CZT ZoomFFT czt_points | Enumerate transform points and compare with direct polynomial evaluation. Check endpoint inclusion.
+
+[signal.windows]
+barthann bartlett blackman blackmanharris bohman boxcar cosine flattop hamming hann lanczos nuttall parzen triang | Check the defining samples, symmetry and peak normalization. Compare periodic output to a truncated symmetric window.
+chebwin taylor | Measure sidelobe levels on a dense frequency grid and check the normalization convention.
+dpss | Check orthogonality, concentration ordering, sign conventions and the normalization used for a single taper.
+exponential gaussian general_gaussian | Check center, decay and width on odd and even grids. Test a shifted center when allowed.
+general_cosine general_hamming | Expand the coefficients directly and compare with named windows at matching parameters.
+kaiser | Check the limiting rectangular case and the stability of the Bessel ratio for large shape parameters.
+kaiser_bessel_derived | Check the allowed lengths and the sum of squares at half-length displacement.
+tukey | Compare the limiting tapers with rectangular and Hann windows and test the transition samples.
+
+[sparse]
+bsr_array bsr_matrix | Reconstruct each stored block and inspect partial block rejection, duplicate blocks and explicit zeros.
+coo_array coo_matrix | Accumulate repeated coordinates into a dense oracle and check coalescing, sorting and coordinate bounds.
+csc_array csc_matrix csr_array csr_matrix | Check pointer monotonicity, terminal offset, sorted indices and duplicate handling along the compressed axis.
+dia_array dia_matrix | Align diagonals by offset and check which padding values are ignored on rectangular shapes.
+dok_array dok_matrix | Compare mapping operations and indexed assignment. Track stored keys when a value becomes zero.
+lil_array lil_matrix | Check per-row index order, replacement and whether slicing preserves or copies storage.
+sparray spmatrix | Compare indexing, multiplication, reductions and dimensionality across storage formats and container types.
+diags_array diags spdiags | Place each diagonal in a rectangular dense reference and distinguish padded from unpadded inputs.
+eye_array eye identity | Check positive and negative offsets, rectangular shapes and the requested output format.
+random_array random rand | Check the sampling population, density rounding, data generator and reproducibility with a supplied random stream.
+block_array bmat block_diag | Compare block placements, inferred empty shapes and result type with a dense assembly.
+kron kronsum | Expand small factors explicitly to check index ordering, identity dimensions and output format.
+tril triu | Compare the selected coordinates with the offset inequality, including duplicate entries.
+hstack vstack | Check offsets across unequal blocks, shape compatibility and promotion of formats and dtypes.
+matrix_transpose swapaxes expand_dims permute_dims | Permute coordinates by hand and check negative axes, dimensionality and any shared storage.
+save_npz load_npz | Round trip each format and inspect the stored shape, format identifier, index width and array or matrix marker.
+find | Compare reported coordinates and values with the dense result after duplicate cancellation.
+get_index_dtype safely_cast_index_arrays | Check shape bounds and actual index contents at integer limits without allocating a dense matrix.
+issparse isspmatrix | Exercise sparse arrays, matrices, subclasses and dense lookalikes.
+SparseEfficiencyWarning SparseWarning | Check warning categories and filters on the operation that emits the diagnostic.
+isspmatrix_csc isspmatrix_csr isspmatrix_bsr isspmatrix_lil isspmatrix_dok isspmatrix_coo isspmatrix_dia | Compare the named matrix format with the corresponding array, a different format and a subclass.
+
+[sparse.linalg]
+LinearOperator aslinearoperator | Compare matrix and vector actions, dtype inference and the adjoint inner product identity.
+inv | Check products in both orders on a small nonsingular input and inspect fill-in.
+expm expm_multiply funm_multiply_krylov | Compare the action with a dense reference on diagonal and nonnormal matrices. Vary the right-hand sides.
+matrix_power | Compare integer powers with repeated products and check the zero exponent and shape rules.
+norm onenormest | Compare with exact dense norms on small shapes. Check the estimate direction and any witness vectors.
+spsolve spsolve_triangular factorized | Substitute each solution in the original system, including permuted, multiple and repeated right-hand sides.
+is_sptriangular spbandwidth | Inspect occupied diagonals and vary explicit zeros, ordering and sparse format.
+MatrixRankWarning | Trace singular input through the selected solver. Check warning class and returned values.
+use_solver | Verify backend selection, index restrictions and the effect on subsequent solves.
+bicg bicgstab cg cgs gmres lgmres minres qmr gcrotmk tfqmr | Compare the true residual with the stopping rule. Check matrix assumptions, preconditioner, callbacks and breakdown codes.
+lsqr lsmr | Check residual and normal-equation norms for inconsistent and damped systems. Match termination codes to the estimates.
+eigs eigsh lobpcg | Verify eigenpair residuals and normalization in the appropriate inner product. Test clustered spectra and selection rules.
+svds | Check both singular vector equations and orthogonality. Compare subspaces for repeated values.
+splu spilu SuperLU | Reconstruct the permuted factors and check solves, transposes, drop rules and singularity handling.
+LaplacianNd | Compare interior and boundary rows with the grid stencil and verify the known constant modes.
+ArpackNoConvergence ArpackError | Match the driver status to the exception and verify any converged eigenpairs it carries.
+
+[sparse.csgraph]
+connected_components | Verify the partition by reachability, including isolated vertices and weak or strong connectivity.
+laplacian | Assemble degree and adjacency terms by hand. Check directed, normalized and isolated-node cases.
+shortest_path dijkstra floyd_warshall bellman_ford johnson | Enumerate small paths and reconstruct predecessors. Include unreachable vertices, stored zero weights and applicable negative edges.
+yen | Enumerate simple paths in increasing cost order. Verify ties, uniqueness and fewer paths than requested.
+breadth_first_order depth_first_order breadth_first_tree depth_first_tree | Reconstruct the traversal from adjacency order and compare discovery parents, disconnected nodes and direction.
+minimum_spanning_tree | Check acyclicity, component coverage and total weight against an enumerated forest.
+reverse_cuthill_mckee | Verify the permutation and inspect bandwidth under the specified symmetry convention.
+maximum_flow | Check capacities, antisymmetry, flow conservation and equality to a minimum cut.
+maximum_bipartite_matching min_weight_full_bipartite_matching | Check matched endpoints and compare cardinality or cost against enumeration on rectangular graphs.
+structural_rank | Compare with maximum matching size and test sensitivity to stored zero entries.
+NegativeCycleError | Check which reachable cycles trigger failure under each path algorithm.
+construct_dist_matrix reconstruct_path | Trace each predecessor chain and check edge weights, unreachable sentinels and directedness.
+csgraph_from_dense csgraph_from_masked csgraph_masked_from_dense csgraph_to_dense csgraph_to_masked | Round trip null edges separately from genuine zero weights. Check masks, infinities and copy guarantees.
+
+[spatial]
+KDTree cKDTree | Compare search results with a full distance matrix, including ties, missing neighbors, periodic bounds and approximation guarantees.
+Rectangle | Check containment, split bounds and extremal point distances against the rectangle corners and projections.
+Delaunay | Check simplex orientation, adjacency, barycentric coordinates and the empty circumsphere condition.
+ConvexHull | Verify facet equations on every input point and compare area and volume on a known polytope.
+Voronoi | Compare region membership with nearest-site distance and trace unbounded ridges and duplicate points.
+SphericalVoronoi | Check radius, cyclic ordering, equal vertex distances and the sum of region areas.
+HalfspaceIntersection | Substitute every vertex in the inequalities and check feasibility and active constraints.
+delaunay_plot_2d convex_hull_plot_2d voronoi_plot_2d | Match plotted segments and markers to the geometric object. Check unbounded rays and supplied axes.
+tsearch | Reconstruct the selected simplex using barycentric coordinates. Check faces and exterior points.
+distance_matrix minkowski_distance minkowski_distance_p | Compare with explicit coordinate differences. Vary the norm order, broadcast shapes and memory threshold where supported.
+procrustes | Verify centering, scale, orthogonal alignment and the sum of squared residuals.
+geometric_slerp | Check endpoint reproduction, constant radius and angular increments near coincident and antipodal points.
+QhullError | Exercise degenerate inputs and verify which geometry and option failures surface through the exception.
+
+[spatial.distance]
+pdist cdist | Compare each output slot with a direct pair evaluation. Exercise metric aliases, custom callbacks and output buffers.
+squareform | Verify the condensed index formula in both directions, including empty and singleton inputs.
+directed_hausdorff | Compare the witness pair with a direct max of nearest-neighbor distances and test randomized traversal.
+is_valid_dm is_valid_y num_obs_dm num_obs_y | Separate shape and length checks from symmetry and diagonal checks. Vary tolerance and failure reporting.
+braycurtis canberra | Recompute numerator and denominator terms, checking zero coordinates, cancellation and weights.
+chebyshev cityblock euclidean minkowski seuclidean sqeuclidean | Compare with the defining weighted norm or squared norm and check zero weights and degenerate scales.
+correlation cosine | Compare normalized inner products with the appropriate centering, including constant or zero vectors.
+jensenshannon | Normalize each distribution and check the logarithm base, square root and disjoint support.
+mahalanobis | Expand the inverse-covariance quadratic form and test correlated coordinates.
+dice hamming jaccard rogerstanimoto russellrao sokalsneath yule | Build a weighted contingency table by hand and check joint absences, nonbinary inputs and zero denominators.
+
+[spatial.transform]
+RigidTransform | Compose a rotation and a translation in both orders. Check point action, inversion and batch broadcasting.
+Rotation | Compare representations through their action on basis vectors. Check handedness, quaternion signs and singular angle conventions.
+Slerp RotationSpline | Verify keyframes and angular motion between them. Check the time range and behavior at interior knots.
+
+[special]
+geterr seterr errstate | Trigger distinct error categories and check nesting, restoration on exceptions and independence from NumPy settings.
+SpecialFunctionWarning SpecialFunctionError | Compare reporting modes and the diagnostic category for the same failing input.
+airy airye | Verify derivative outputs, the Wronskian and the exponential scaling along real and complex directions.
+ai_zeros bi_zeros | Evaluate the function and its derivative at the reported roots and check companion values and ordering.
+itairy | Differentiate each integral with the correct sign and verify its value at zero.
+ellipj | Check the Jacobi identities, amplitude and limiting parameter values.
+ellipk ellipkm1 ellipkinc ellipe ellipeinc | Compare with quadrature using the documented parameter convention. Check complete limits and behavior near unity.
+elliprc elliprd elliprf elliprg elliprj | Check symmetry in interchangeable arguments, homogeneity and coincident-argument limits.
+jv jve yn yv yve iv ive kn kv kve hankel1 hankel1e hankel2 hankel2e j0 j1 y0 y1 i0 i0e i1 i1e k0 k0e k1 k1e | Check recurrence in order, scaling conventions and limits near the origin. Compare branch values where complex inputs are supported.
+wright_bessel log_wright_bessel | Compare with the defining series and check consistency of ordinary and logarithmic values in their overlap.
+lmbda | Verify the order sequence, derivative and normalization at the origin.
+jnjnp_zeros jnyn_zeros jn_zeros jnp_zeros yn_zeros ynp_zeros y0_zeros y1_zeros y1p_zeros | Substitute each root into the requested function or derivative. Check ordering, order labels and companion values.
+itj0y0 it2j0y0 iti0k0 it2i0k0 besselpoly | Compare with direct quadrature away from singularities and check endpoint limits.
+jvp yvp ivp kvp h1vp h2vp | Compare derivative orders with neighboring-order identities and direct differentiation away from cuts.
+spherical_jn spherical_yn spherical_in spherical_kn riccati_jn riccati_yn | Compare with half-integer Bessel forms and check recurrence, derivative and small-argument limits.
+struve modstruve itstruve0 it2struve0 itmodstruve0 | Compare with the power series or integral definition and test the transition to large-argument asymptotics.
+bdtr bdtrc bdtri bdtrik bdtrin btdtria btdtrib fdtr fdtrc fdtri fdtridfd gdtr gdtrc gdtria gdtrib gdtrix nbdtr nbdtrc nbdtri nbdtrik nbdtrin ncfdtr ncfdtridfd ncfdtridfn ncfdtri ncfdtrinc nctdtr nctdtridf nctdtrit nctdtrinc nrdtrimn nrdtrisd pdtr pdtrc pdtri pdtrik stdtr stdtridf stdtrit chdtr chdtrc chdtri chdtriv chndtr chndtridf chndtrinc chndtrix | Identify the parameter being varied or inverted. Compare with a probability sum or integral and test endpoint and tail accuracy.
+ndtr log_ndtr ndtri ndtri_exp | Round trip probabilities in ordinary and logarithmic form, including tails where exponentiation underflows.
+smirnov smirnovi kolmogorov kolmogi | Check the tail convention, monotonicity and inverse consistency on the allowed domain.
+boxcox boxcox1p inv_boxcox inv_boxcox1p | Round trip near zero power and the boundary of the logarithm. Test small increments separately.
+logit expit log_expit | Check inverse identities, limiting signs and the accuracy of small negative log probabilities.
+tklmbda | Compare the CDF with the defining quantile and check the support as the shape changes sign.
+owens_t | Compare with quadrature and test reflection in each argument independently.
+entr rel_entr kl_div | Check the extended-real convention at zero, infinities and negative inputs against the piecewise definition.
+huber pseudo_huber | Compare small-residual curvature and large-residual slope. Check the transition point and invalid scales.
+gamma gammaln loggamma gammasgn rgamma | Check recurrence, reflection, sign and values near poles. Distinguish real log magnitude from complex phase.
+gammainc gammaincinv gammaincc gammainccinv beta betaln betainc betaincc betaincinv betainccinv | Compare with defining integrals and check normalization, complement or inverse identities as applicable. Include endpoint tails.
+psi polygamma multigammaln poch | Reconstruct the defining derivatives, products or sums from gamma identities. Check poles and parameter boundaries.
+erf erfc erfcx erfi erfinv erfcinv wofz dawsn | Check reflection, differentiation and the correct scale or inverse relation in the tails.
+fresnel modfresnelp modfresnelm | Compare with the oscillatory integrals and check the order and phase of the returned components.
+fresnel_zeros erf_zeros fresnelc_zeros fresnels_zeros | Substitute the complex roots and verify their sector, ordering and residuals.
+voigt_profile | Check unit area and the limiting Gaussian and Lorentzian cases.
+legendre_p legendre_p_all assoc_legendre_p assoc_legendre_p_all sph_legendre_p sph_legendre_p_all sph_harm_y sph_harm_y_all | Check degree and order indexing, phase, normalization and derivative axes. Compare bulk evaluation with single modes.
+lpmv lqn lqmn | Check recurrence in degree, the phase convention and behavior on either side of the singular endpoints.
+ellip_harm ellip_harm_2 ellip_normal | Check index ranges, normalization and the branch determined by the coordinate region.
+assoc_laguerre eval_legendre eval_chebyt eval_chebyu eval_chebyc eval_chebys eval_jacobi eval_laguerre eval_genlaguerre eval_hermite eval_hermitenorm eval_gegenbauer eval_sh_legendre eval_sh_chebyt eval_sh_chebyu eval_sh_jacobi | Compare small degrees with direct coefficients and verify recurrence and normalization on the correct interval.
+roots_legendre roots_chebyt roots_chebyu roots_chebyc roots_chebys roots_jacobi roots_laguerre roots_genlaguerre roots_hermite roots_hermitenorm roots_gegenbauer roots_sh_legendre roots_sh_chebyt roots_sh_chebyu roots_sh_jacobi | Check the polynomial residual at each node and integrate monomials through the quadrature exactness limit.
+legendre chebyt chebyu chebyc chebys jacobi laguerre genlaguerre hermite hermitenorm gegenbauer sh_legendre sh_chebyt sh_chebyu sh_jacobi | Compare coefficient evaluation with recurrence and quadrature nodes. Check the leading coefficient with each normalization.
+hyp2f1 hyp1f1 hyperu hyp0f1 | Check terminating series, differential equations, singular parameters and continuation near the convergence boundary.
+pbdv pbvv pbwa pbdv_seq pbvv_seq pbdn_seq | Test recurrence across orders and compare the reported derivative with the differential equation.
+mathieu_a mathieu_b mathieu_even_coef mathieu_odd_coef | Check parity, characteristic values and coefficient recurrence at zero and nonzero parameter.
+mathieu_cem mathieu_sem mathieu_modcem1 mathieu_modcem2 mathieu_modsem1 mathieu_modsem2 | Verify the equation, parity or branch and the argument units used for the derivative.
+pro_ang1 pro_rad1 pro_rad2 obl_ang1 obl_rad1 obl_rad2 pro_cv obl_cv pro_cv_seq obl_cv_seq pro_ang1_cv pro_rad1_cv pro_rad2_cv obl_ang1_cv obl_rad1_cv obl_rad2_cv | Check order bounds and the zero-parameter limit. Compare explicit characteristic values with internally computed ones.
+kelvin ber bei berp beip ker kei kerp keip | Reconstruct real and imaginary parts from complex Bessel functions and verify derivative signs.
+kelvin_zeros ber_zeros bei_zeros berp_zeros beip_zeros ker_zeros kei_zeros kerp_zeros keip_zeros | Evaluate the corresponding Kelvin component at each root. Check ordering and the zero at the origin convention.
+comb perm stirling2 | Compare with integer recurrences and enumerate small examples. Check admissible arguments in exact and floating modes.
+lambertw | Check the defining product and the selected branch near zero and the branch point.
+wrightomega | Check the logarithmic defining equation with the correct phase across branch boundaries.
+agm | Iterate arithmetic and geometric means and test symmetry, scaling and degenerate inputs.
+bernoulli euler | Check the generating series, index range, parity and sign convention.
+binom | Compare with the finite product and gamma quotient, including nonintegral and singular arguments.
+diric | Verify the trigonometric sum and removable singularities for both parities.
+expn exp1 expi shichi sici | Check derivatives and asymptotics against the integral definition. Test signed zero and cut limits where supported.
+factorial factorial2 factorialk | Check the stride recurrence, terminal convention and promotion when exact products exceed machine integers.
+softmax log_softmax logsumexp | Compare with a shifted calculation across each reduction axis. Check infinities, cancellation and retained dimensions.
+spence | Check normalization, reflection and the side of the branch cut used for continuation.
+zeta zetac | Compare with a convergent series and test the pole and the loss of the small remainder near unity.
+softplus | Compare with stable logarithmic identities on both tails and at the origin.
+cbrt exp10 exp2 | Compare powers or inverse powers at representable boundaries, including subnormal and infinite values.
+radian cosdg sindg tandg cotdg | Check degree conversion, exact quadrantal angles, periodicity where applicable and signed zeros.
+log1p expm1 cosm1 powm1 xlogy xlog1py exprel | Compare a local series with the direct formula. Test removable singularities, signed zeros and cancellation.
+round | Check ties, sign of zero and already integral values near the precision limit.
+sinc | Verify the normalization of the argument, removable value at zero and integer zeros.
+
+[stats]
+rv_continuous rv_discrete rv_histogram | Compare direct and frozen calls. Check support, location and scale rules, subclass hooks, sampling and normalization.
+CensoredData | Trace exact, interval and one-sided observations through the likelihood. Check counts and interval ordering.
+Covariance | Compare whitening, coloring, rank and log pseudo-determinant across equivalent representations, including singular cases.
+describe | Check the sample size used by each summary and reconcile the variance and higher moment conventions.
+gmean hmean pmean gstd | Recompute in the appropriate transformed scale. Check zeros, signs, weighting where available and degenerate samples.
+kurtosis moment lmoment skew kstat kstatvar | Expand the defining sample statistic. Check centering, bias or order conventions and small-sample limits.
+mode | Count ties and check the selected value, frequency and axis shape.
+expectile | Verify the weighted residual balance and the mean at the central level.
+tmean tvar tmin tmax tstd tsem | Apply the limits explicitly and compare with the summary of retained values, including an empty interval.
+variation sem | Check the divisor, sign of the mean where applicable, and behavior when the sample size does not exceed the correction.
+rankdata tiecorrect | Enumerate tie blocks. Check each rank rule, the normalization and the all-equal case.
+trim_mean trimboth trim1 | Sort by hand and verify how fractional cuts become index bounds, including unequal tails where supported.
+iqr median_abs_deviation | Recompute the scale from ordered observations. Test custom percentiles or centers, normalization and tied data.
+bayes_mvs mvsdist | Compare the reported moments or credible limits with the underlying marginal distributions. Check existence thresholds.
+entropy | Compare normalized probability masses and relative entropy with explicit sums. Check zeros, logarithm base and axes.
+differential_entropy | Reconstruct the selected spacing estimator and test admissible sample and window lengths.
+quantile scoreatpercentile | Trace the order statistics and interpolation weights at ties and endpoints. Vary the sample axis.
+estimated_cdf | Check inversion of the selected quantile convention and jumps at equal observations.
+cumfreq relfreq | Rebuild bin edges and counts, including out-of-range values. Check cumulative or normalized totals.
+percentileofscore | Compare the ranks immediately below, at and above a tied score under each convention.
+binned_statistic binned_statistic_2d binned_statistic_dd | Assign samples on every edge and compare bin labels and aggregates, including empty and outlying bins.
+ttest_1samp ttest_rel ttest_ind ttest_ind_from_stats | Recompute the standard error, degrees of freedom and tail probability. Check pairing, variance assumptions and zero variance.
+binomtest quantile_test | Enumerate the relevant binomial probabilities. Check tail inclusion, ties and interval coverage conventions.
+skewtest kurtosistest normaltest jarque_bera | Recompute moment transformations and the reference tail. Check finite-sample thresholds and constant input.
+shapiro anderson cramervonmises ks_1samp | Trace the contributions of ordered observations and check calibration, parameter fitting and sample-size limits.
+goodness_of_fit | Identify which parameters are held fixed and which are refitted for simulated samples. Verify the p-value formula.
+chisquare power_divergence | Check observed and expected totals, zero cells, limiting exponents and the degrees-of-freedom adjustment.
+wilcoxon | Hand-rank absolute differences and track zeros, ties and the direction of the alternative through the chosen method.
+linregress | Reconstruct slope, intercept, residual variance and standard errors. Check constant predictors and paired missing values.
+pearsonr spearmanrho spearmanr pointbiserialr | Recompute the correlation from centered observations or ranks. Check constant inputs, alternatives and the p-value method.
+kendalltau weightedtau somersd chatterjeexi | Enumerate ordered pairs or rank neighbors and check the tie, weight and orientation conventions.
+siegelslopes theilslopes | Enumerate admissible slopes, including duplicate abscissae, and verify the intercept convention.
+page_trend_test | Reconstruct ranks within blocks and compare the exact tail with a permutation enumeration.
+multiscale_graphcorr | Recompute local correlations on small distance matrices and verify the selected scale and resampling convention.
+chi2_contingency | Compute expected counts from margins. Check the independence model, degrees of freedom and correction choice.
+fisher_exact barnard_exact boschloo_exact | Enumerate small tables and identify the conditioning scheme, extremeness rule and nuisance treatment.
+poisson_means_test | Rebuild the statistic with unequal exposure times. Check both tail directions and zero counts.
+mannwhitneyu ranksums brunnermunzel | Enumerate cross-sample comparisons and tie contributions. Verify the direction and normalization of the statistic.
+bws_test mood ansari | Hand-compute pooled rank contributions and compare the small-sample tail, including ties.
+cramervonmises_2samp epps_singleton_2samp ks_2samp kstest | Recompute the discrepancy between empirical or reference laws. Check sample direction and the selected probability method.
+f_oneway alexandergovern | Recompute within-group and between-group components under the stated variance model. Test imbalanced and constant groups.
+tukey_hsd dunnett | Identify the comparison family and verify contrast direction, simultaneous intervals and adjusted probabilities.
+kruskal friedmanchisquare | Reconstruct rank sums and tie correction. Check the grouping or paired block assumption.
+fligner levene bartlett obrientransform | Rebuild group dispersion terms and test the effect of centering, unequal sizes and zero variance.
+median_test | Tabulate observations on either side of the pooled median and trace ties through the contingency test.
+anderson_ksamp | Compare the pooled empirical ranks and weighting with the selected tie convention and calibration.
+monte_carlo_test permutation_test bootstrap power | Trace the sampling unit, null or resampling law and vectorization axis. Compare batched and unbatched runs with a controlled stream.
+MonteCarloMethod PermutationMethod BootstrapMethod | Check that the consumer forwards the requested sample budget, random stream and method settings.
+combine_pvalues | Compare the transform and reference tail with a hand calculation. Test extreme probabilities and weight handling.
+false_discovery_control | Sort, apply the rank adjustment and restore order. Verify monotonicity, ties and clipping.
+make_distribution | Build a class from a supported distribution and a custom provider. Check parameter domains, support and method fallback.
+Normal Logistic Uniform Binomial | Compare parameterizations, support endpoints, complementary tails and inverse probabilities. Include broadcast parameter arrays.
+Mixture | Compare density or mass and cumulative probabilities with the weighted component sum. Check support gaps and invalid weights.
+order_statistic | Verify the rank convention against sorted draws and a binomial probability calculation.
+truncate | Compute the normalization over the retained interval and verify endpoint and tail conventions.
+abs exp log | Map the support and each inverse branch explicitly. Check probability conservation and the density Jacobian.
+boxcox yeojohnson | Compare the defining branches near singular powers. Check admissible data and fitted versus supplied powers.
+boxcox_normmax yeojohnson_normmax boxcox_llf yeojohnson_llf | Compare the objective on a local grid and check log-Jacobian, variance and optimization bounds.
+sigmaclip | Trace successive rejection sets to a fixed point and verify the final lower and upper bounds.
+zmap zscore gzscore | Recompute the location and scale from the reference population and check constant slices and missing data.
+wasserstein_distance wasserstein_distance_nd energy_distance | Evaluate small discrete measures directly with normalized weights. Check symmetry and coincident supports.
+fit | Check parameter bounds, integrality and fixed values. Substitute the estimates into the fitting objective.
+ecdf | Tabulate risk sets, jumps and survival probabilities. Check repeated times and right censoring.
+logrank | Accumulate observed minus expected events and variance over combined risk sets. Check ties and group order.
+directional_stats circmean circvar circstd | Compare with a vector resultant and verify axis conventions, angular units, wrapping and cancellation.
+sobol_indices | Check analytic sensitivities on an additive model, then add an interaction and compare total effects.
+ppcc_max ppcc_plot probplot boxcox_normplot yeojohnson_normplot | Verify plotting positions, ordered data and correlation optima. Compare returned coordinates with plotted values.
+gaussian_kde | Check normalization, covariance scaling, weights, integration and resampling on a simple mixture.
+DegenerateDataWarning ConstantInputWarning NearConstantInputWarning FitError | Reproduce the triggering sample condition and inspect the diagnostic class and any accompanying estimates.
+
+[stats.contingency]
+relative_risk odds_ratio | Fix the orientation of groups and outcomes. Check the estimator and interval at zero cells.
+crosstab | Tabulate category combinations manually and test level order, missing levels and sparse output.
+association | Recompute the normalization from table shape, sample total and the chosen contingency statistic.
+expected_freq margins | Sum over complementary axes and reconstruct the independence table, including empty margins.
+
+[stats.mstats]
+mquantiles hdmedian hdquantiles hdquantiles_sd idealfourths plotting_positions | Recompute positions or weights using the unmasked sample size. Check endpoints, ties and an entirely masked slice.
+trimmed_mean trimmed_mean_ci trimmed_std trimmed_var trimmed_stde | Derive retained and winsorized samples by hand. Verify the effective degrees of freedom and tail rounding.
+find_repeats count_tied_groups | Count equal unmasked values by hand and trace the treatment of masked observations.
+kendalltau_seasonal sen_seasonal_slopes | Enumerate comparisons within seasons, then check the aggregation with unequal missing patterns.
+trim trima trimr trimtail winsorize | Trace observations at each cut. Check mask preservation, rounding rules and whether input storage is shared.
+argstoarray | Check alignment, dtype promotion and the mask used to pad unequal inputs.
+msign | Verify real and complex sign behavior and propagation of the input mask.
+compare_medians_ms median_cihs mjci mquantiles_cimj | Verify ordered sample indices, uncertainty or interval construction and the effect of missing observations.
+rsh | Compare the histogram width on the retained observations with the stated rule and test a zero spread.
+
+[stats.qmc]
+QMCEngine Sobol Halton LatinHypercube PoissonDisk | Check dimension, domain and construction-specific constraints. Compare sequential draws with reset and continuation where supported.
+MultinomialQMC MultivariateNormalQMC | Trace the transform of a fixed low-discrepancy sequence and check totals, covariance structure and shape.
+discrepancy geometric_discrepancy update_discrepancy | Recompute the requested criterion on a small design. Compare incremental and batch evaluation where supported.
+scale | Verify affine mapping and inverse bounds, including the upper endpoint and incompatible dimensions.
+
+[stats.sampling]
+NumericalInverseHermite NumericalInversePolynomial FastGeneratorInversion | Compose approximate quantiles with the target CDF. Check domain truncation, tail error and stream control.
+TransformedDensityRejection SimpleRatioUniforms RatioUniforms | Verify the proposal envelope or bounding region and check draws against the target support and quantiles.
+DiscreteAliasUrn DiscreteGuideTable | Reconstruct the discrete probabilities and verify support offsets, zero weights and normalization.
+UNURANError | Check the diagnostic raised for invalid distribution data and its interaction with Python callback exceptions.
+
+[stats._result_classes]
+RelativeRiskResult OddsRatioResult | Match the estimate and confidence limits to the original table orientation. Include zero cells.
+BinomTestResult | Check the tail convention and recompute the interval using the sample proportion and trial count.
+TukeyHSDResult DunnettResult | Verify comparison order and simultaneous coverage against the original groups and reference group where applicable.
+PearsonRResult TtestResult | Compare named attributes, tuple unpacking and interval bounds with the original test and its alternative.
+FitResult | Evaluate the fitted parameters under the objective and distinguish convergence from a finite likelihood.
+ECDFResult EmpiricalDistributionFunction | Verify jump locations, endpoint extension and the relation between distribution and survival estimates.

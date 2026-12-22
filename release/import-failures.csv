@@ -1,0 +1,4 @@
+profile,module,reason
+ilp64,scipy.odr,missing reference
+ilp64,scipy.odr.models,ModuleNotFoundError
+ilp64,scipy.odr.odrpack,ModuleNotFoundError

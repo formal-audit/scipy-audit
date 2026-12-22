@@ -1,0 +1,2 @@
+symbol,reason,source
+scipy.stats.sampling.FastGeneratorInversion.cdf,manual only,scipy/stats/_sampling.py#L423

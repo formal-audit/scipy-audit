@@ -1,0 +1,929 @@
+contract,spelling,use,source,lines
+scipy,scipy,import,examples/file_formats.py,10
+scipy,scipy,import,examples/instances.py,11
+scipy,scipy,import,examples/linear_algebra.py,10
+scipy,scipy,import,examples/results.py,8
+scipy,scipy,reference,examples/file_formats.py,114
+scipy,scipy,reference,examples/instances.py,19 38
+scipy,scipy,reference,examples/linear_algebra.py,121
+scipy,scipy,reference,examples/results.py,911
+scipy.LowLevelCallable,scipy.LowLevelCallable,attribute,examples/instances.py,19
+scipy.LowLevelCallable,scipy.LowLevelCallable,call,examples/instances.py,19
+scipy.LowLevelCallable,scipy.LowLevelCallable,import,examples/native.py,20
+scipy.LowLevelCallable,scipy.LowLevelCallable,reference,examples/native.py,118
+scipy.LowLevelCallable.from_cython,scipy.LowLevelCallable.from_cython,attribute,examples/native.py,118
+scipy.LowLevelCallable.from_cython,scipy.LowLevelCallable.from_cython,call,examples/native.py,118
+scipy.__version__,scipy.__version__,attribute,examples/linear_algebra.py,121
+scipy.cluster,scipy.cluster,import,examples/backends.py,101
+scipy.cluster,scipy.cluster,import,examples/results.py,662
+scipy.cluster,scipy.cluster,reference,examples/backends.py,127
+scipy.cluster,scipy.cluster,reference,examples/results.py,675 684 685
+scipy.cluster.hierarchy,scipy.cluster.hierarchy,attribute,examples/backends.py,127
+scipy.cluster.hierarchy,scipy.cluster.hierarchy,attribute,examples/results.py,675
+scipy.cluster.hierarchy,scipy.cluster.hierarchy,reference,examples/results.py,676 677 678 682
+scipy.cluster.hierarchy.ClusterNode,scipy.cluster.hierarchy.ClusterNode,call,examples/instances.py,20
+scipy.cluster.hierarchy.ClusterNode,scipy.cluster.hierarchy.ClusterNode,import,examples/instances.py,16
+scipy.cluster.hierarchy.ClusterNode,scipy.cluster.hierarchy.ClusterNode,reference,examples/instances.py,20
+scipy.cluster.hierarchy.DisjointSet,scipy.cluster.hierarchy.DisjointSet,call,examples/instances.py,21
+scipy.cluster.hierarchy.DisjointSet,scipy.cluster.hierarchy.DisjointSet,import,examples/instances.py,16
+scipy.cluster.hierarchy.DisjointSet,scipy.cluster.hierarchy.DisjointSet,reference,examples/instances.py,21
+scipy.cluster.hierarchy.cophenet,scipy.cluster.hierarchy.cophenet,attribute,examples/results.py,682
+scipy.cluster.hierarchy.cophenet,scipy.cluster.hierarchy.cophenet,call,examples/results.py,682
+scipy.cluster.hierarchy.dendrogram,scipy.cluster.hierarchy.dendrogram,attribute,examples/results.py,677
+scipy.cluster.hierarchy.dendrogram,scipy.cluster.hierarchy.dendrogram,call,examples/results.py,677
+scipy.cluster.hierarchy.linkage,scipy.cluster.hierarchy.linkage,attribute,examples/backends.py,127
+scipy.cluster.hierarchy.linkage,scipy.cluster.hierarchy.linkage,attribute,examples/results.py,676
+scipy.cluster.hierarchy.linkage,scipy.cluster.hierarchy.linkage,call,examples/backends.py,127
+scipy.cluster.hierarchy.linkage,scipy.cluster.hierarchy.linkage,call,examples/results.py,676
+scipy.cluster.hierarchy.to_tree,scipy.cluster.hierarchy.to_tree,attribute,examples/results.py,678
+scipy.cluster.hierarchy.to_tree,scipy.cluster.hierarchy.to_tree,call,examples/results.py,678
+scipy.cluster.vq,scipy.cluster.vq,attribute,examples/results.py,684 685
+scipy.cluster.vq.kmeans2,scipy.cluster.vq.kmeans2,attribute,examples/results.py,685
+scipy.cluster.vq.kmeans2,scipy.cluster.vq.kmeans2,call,examples/results.py,685
+scipy.cluster.vq.kmeans2(minit='matrix'),scipy.cluster.vq.kmeans2(minit='matrix'),option,examples/results.py,685
+scipy.cluster.vq.vq,scipy.cluster.vq.vq,attribute,examples/results.py,684
+scipy.cluster.vq.vq,scipy.cluster.vq.vq,call,examples/results.py,684
+scipy.differentiate,scipy.differentiate,import,examples/results.py,450
+scipy.differentiate,scipy.differentiate,reference,examples/results.py,462 466 471
+scipy.differentiate.derivative,scipy.differentiate.derivative,attribute,examples/results.py,462
+scipy.differentiate.derivative,scipy.differentiate.derivative,call,examples/results.py,462
+scipy.differentiate.hessian,scipy.differentiate.hessian,attribute,examples/results.py,471
+scipy.differentiate.hessian,scipy.differentiate.hessian,call,examples/results.py,471
+scipy.differentiate.jacobian,scipy.differentiate.jacobian,attribute,examples/results.py,466
+scipy.differentiate.jacobian,scipy.differentiate.jacobian,call,examples/results.py,466
+scipy.fft,scipy.fft,import,examples/backends.py,101
+scipy.fft,scipy.fft,import,examples/protocols.py,6
+scipy.fft,scipy.fft,reference,examples/backends.py,124
+scipy.fft,scipy.fft,reference,examples/protocols.py,55 60 61 62 63
+scipy.fft.fft,scipy.fft.fft,attribute,examples/backends.py,124
+scipy.fft.fft,scipy.fft.fft,attribute,examples/protocols.py,55 60 62 63
+scipy.fft.fft,scipy.fft.fft,call,examples/backends.py,124
+scipy.fft.fft,scipy.fft.fft,call,examples/protocols.py,60 62 63
+scipy.fft.set_backend,scipy.fft.set_backend,attribute,examples/protocols.py,61
+scipy.fft.set_backend,scipy.fft.set_backend,call,examples/protocols.py,61
+scipy.fftpack.convolve,scipy.fftpack.convolve,import,examples/protocols.py,7
+scipy.fftpack.convolve,scipy.fftpack.convolve,reference,examples/protocols.py,16 18 20 22
+scipy.fftpack.convolve.convolve,scipy.fftpack.convolve.convolve,attribute,examples/protocols.py,18
+scipy.fftpack.convolve.convolve,scipy.fftpack.convolve.convolve,call,examples/protocols.py,18
+scipy.fftpack.convolve.convolve_z,scipy.fftpack.convolve.convolve_z,attribute,examples/protocols.py,20
+scipy.fftpack.convolve.convolve_z,scipy.fftpack.convolve.convolve_z,call,examples/protocols.py,20
+scipy.fftpack.convolve.destroy_convolve_cache,scipy.fftpack.convolve.destroy_convolve_cache,attribute,examples/protocols.py,22
+scipy.fftpack.convolve.destroy_convolve_cache,scipy.fftpack.convolve.destroy_convolve_cache,call,examples/protocols.py,22
+scipy.fftpack.convolve.init_convolution_kernel,scipy.fftpack.convolve.init_convolution_kernel,attribute,examples/protocols.py,16
+scipy.fftpack.convolve.init_convolution_kernel,scipy.fftpack.convolve.init_convolution_kernel,call,examples/protocols.py,16
+scipy.integrate,scipy.integrate,import,examples/instances.py,15
+scipy.integrate,scipy.integrate,import,examples/native.py,20
+scipy.integrate,scipy.integrate,import,examples/results.py,451
+scipy.integrate,scipy.integrate,reference,examples/instances.py,26 30 31 34 35 36
+scipy.integrate,scipy.integrate,reference,examples/native.py,126 127 128
+scipy.integrate,scipy.integrate,reference,examples/results.py,453 473 477 482 495 500 505 512 517 522 524 525 529 534 546 558 563
+scipy.integrate.BDF,scipy.integrate.BDF,attribute,examples/instances.py,26
+scipy.integrate.BDF,scipy.integrate.BDF,attribute,examples/results.py,453
+scipy.integrate.DOP853,scipy.integrate.DOP853,attribute,examples/instances.py,26
+scipy.integrate.DOP853,scipy.integrate.DOP853,attribute,examples/results.py,453
+scipy.integrate.DenseOutput,scipy.integrate.DenseOutput,attribute,examples/instances.py,34
+scipy.integrate.LSODA,scipy.integrate.LSODA,attribute,examples/instances.py,26
+scipy.integrate.LSODA,scipy.integrate.LSODA,attribute,examples/results.py,453
+scipy.integrate.OdeSolution,scipy.integrate.OdeSolution,attribute,examples/instances.py,35
+scipy.integrate.OdeSolution,scipy.integrate.OdeSolution,call,examples/instances.py,35
+scipy.integrate.OdeSolver,scipy.integrate.OdeSolver,attribute,examples/instances.py,31
+scipy.integrate.RK23,scipy.integrate.RK23,attribute,examples/instances.py,26
+scipy.integrate.RK23,scipy.integrate.RK23,attribute,examples/results.py,453
+scipy.integrate.RK45,scipy.integrate.RK45,attribute,examples/instances.py,26 30
+scipy.integrate.RK45,scipy.integrate.RK45,attribute,examples/results.py,453
+scipy.integrate.RK45,scipy.integrate.RK45,call,examples/instances.py,30
+scipy.integrate.RK45,scipy.integrate.RK45,instance use,examples/instances.py,34 35
+scipy.integrate.RK45.dense_output,scipy.integrate.RK45().dense_output,attribute,examples/instances.py,33
+scipy.integrate.RK45.dense_output,scipy.integrate.RK45().dense_output,call,examples/instances.py,33
+scipy.integrate.RK45.step,scipy.integrate.RK45().step,attribute,examples/instances.py,32
+scipy.integrate.RK45.step,scipy.integrate.RK45().step,call,examples/instances.py,32
+scipy.integrate.RK45.t,scipy.integrate.RK45().t,attribute,examples/instances.py,35
+scipy.integrate.Radau,scipy.integrate.Radau,attribute,examples/instances.py,26
+scipy.integrate.Radau,scipy.integrate.Radau,attribute,examples/results.py,453
+scipy.integrate.complex_ode,scipy.integrate.complex_ode,attribute,examples/instances.py,36
+scipy.integrate.cubature,scipy.integrate.cubature,attribute,examples/results.py,529
+scipy.integrate.cubature,scipy.integrate.cubature,call,examples/results.py,529
+scipy.integrate.nquad,scipy.integrate.nquad,attribute,examples/native.py,127 128
+scipy.integrate.nquad,scipy.integrate.nquad,attribute,examples/results.py,522
+scipy.integrate.nquad,scipy.integrate.nquad,call,examples/native.py,127 128
+scipy.integrate.nquad,scipy.integrate.nquad,call,examples/results.py,522
+scipy.integrate.nquad()[0],scipy.integrate.nquad()[0],index,examples/native.py,127 128
+scipy.integrate.nsum,scipy.integrate.nsum,attribute,examples/results.py,525
+scipy.integrate.nsum,scipy.integrate.nsum,call,examples/results.py,525
+scipy.integrate.ode,scipy.integrate.ode,attribute,examples/instances.py,36
+scipy.integrate.odeint,scipy.integrate.odeint,attribute,examples/results.py,558
+scipy.integrate.odeint,scipy.integrate.odeint,call,examples/results.py,558
+scipy.integrate.qmc_quad,scipy.integrate.qmc_quad,attribute,examples/results.py,534
+scipy.integrate.qmc_quad,scipy.integrate.qmc_quad,call,examples/results.py,534
+scipy.integrate.quad,scipy.integrate.quad,attribute,examples/native.py,126
+scipy.integrate.quad,scipy.integrate.quad,attribute,examples/results.py,473 477 482 495 500 505 512
+scipy.integrate.quad,scipy.integrate.quad,call,examples/native.py,126
+scipy.integrate.quad,scipy.integrate.quad,call,examples/quadrature.py,15
+scipy.integrate.quad,scipy.integrate.quad,call,examples/results.py,473 477 482 495 500 505 512
+scipy.integrate.quad,scipy.integrate.quad,import,examples/quadrature.py,5
+scipy.integrate.quad,scipy.integrate.quad,reference,examples/quadrature.py,15
+scipy.integrate.quad()[0],scipy.integrate.quad()[0],index,examples/native.py,126
+scipy.integrate.quad(weight='cos'),scipy.integrate.quad(weight='cos'),option,examples/results.py,482 500
+scipy.integrate.quad(weight='sin'),scipy.integrate.quad(weight='sin'),option,examples/results.py,505
+scipy.integrate.quad_vec,scipy.integrate.quad_vec,attribute,examples/results.py,517
+scipy.integrate.quad_vec,scipy.integrate.quad_vec,call,examples/results.py,517
+scipy.integrate.solve_bvp,scipy.integrate.solve_bvp,attribute,examples/results.py,563
+scipy.integrate.solve_bvp,scipy.integrate.solve_bvp,call,examples/results.py,563
+scipy.integrate.solve_ivp,scipy.integrate.solve_ivp,attribute,examples/results.py,546
+scipy.integrate.solve_ivp,scipy.integrate.solve_ivp,call,examples/results.py,546
+scipy.integrate.tanhsinh,scipy.integrate.tanhsinh,attribute,examples/results.py,524
+scipy.integrate.tanhsinh,scipy.integrate.tanhsinh,call,examples/results.py,524
+scipy.interpolate,scipy.interpolate,import,examples/instances.py,42
+scipy.interpolate,scipy.interpolate,import,examples/results.py,663 764
+scipy.interpolate,scipy.interpolate,reference,examples/instances.py,47 48 49 50 51 52 53 54 55 56 59 60 61 62 64 65 66 67 70 71 72 73 77 80 81 82 84 85 92 94 95 98 99 102 104
+scipy.interpolate,scipy.interpolate,reference,examples/results.py,699 700 701 702 706 818 823 828 830 834 839 841
+scipy.interpolate.AAA,scipy.interpolate.AAA,attribute,examples/instances.py,52
+scipy.interpolate.AAA,scipy.interpolate.AAA,attribute,examples/results.py,841
+scipy.interpolate.AAA,scipy.interpolate.AAA,call,examples/results.py,841
+scipy.interpolate.Akima1DInterpolator,scipy.interpolate.Akima1DInterpolator,attribute,examples/instances.py,49
+scipy.interpolate.BPoly,scipy.interpolate.BPoly,attribute,examples/instances.py,62
+scipy.interpolate.BSpline,scipy.interpolate.BSpline,attribute,examples/instances.py,66
+scipy.interpolate.BSpline,scipy.interpolate.BSpline,attribute,examples/results.py,706
+scipy.interpolate.BSpline.design_matrix,scipy.interpolate.BSpline.design_matrix,attribute,examples/results.py,706
+scipy.interpolate.BSpline.design_matrix,scipy.interpolate.BSpline.design_matrix,call,examples/results.py,706
+scipy.interpolate.BarycentricInterpolator,scipy.interpolate.BarycentricInterpolator,attribute,examples/instances.py,59
+scipy.interpolate.BarycentricInterpolator,scipy.interpolate.BarycentricInterpolator,attribute,examples/results.py,839
+scipy.interpolate.BarycentricInterpolator,scipy.interpolate.BarycentricInterpolator,call,examples/instances.py,59
+scipy.interpolate.BarycentricInterpolator,scipy.interpolate.BarycentricInterpolator,call,examples/results.py,839
+scipy.interpolate.BivariateSpline,scipy.interpolate.BivariateSpline,attribute,examples/instances.py,80
+scipy.interpolate.CloughTocher2DInterpolator,scipy.interpolate.CloughTocher2DInterpolator,attribute,examples/instances.py,72
+scipy.interpolate.CubicHermiteSpline,scipy.interpolate.CubicHermiteSpline,attribute,examples/instances.py,60
+scipy.interpolate.CubicHermiteSpline,scipy.interpolate.CubicHermiteSpline,call,examples/instances.py,60
+scipy.interpolate.CubicSpline,scipy.interpolate.CubicSpline,attribute,examples/instances.py,47
+scipy.interpolate.CubicSpline,scipy.interpolate.CubicSpline,attribute,examples/results.py,818
+scipy.interpolate.CubicSpline,scipy.interpolate.CubicSpline,call,examples/results.py,818
+scipy.interpolate.CubicSpline(bc_type='natural'),scipy.interpolate.CubicSpline(bc_type='natural'),option,examples/results.py,818
+scipy.interpolate.FloaterHormannInterpolator,scipy.interpolate.FloaterHormannInterpolator,attribute,examples/instances.py,50
+scipy.interpolate.InterpolatedUnivariateSpline,scipy.interpolate.InterpolatedUnivariateSpline,attribute,examples/instances.py,54
+scipy.interpolate.KroghInterpolator,scipy.interpolate.KroghInterpolator,attribute,examples/instances.py,51
+scipy.interpolate.LSQBivariateSpline,scipy.interpolate.LSQBivariateSpline,attribute,examples/instances.py,84 85
+scipy.interpolate.LSQBivariateSpline,scipy.interpolate.LSQBivariateSpline,call,examples/instances.py,85
+scipy.interpolate.LSQSphereBivariateSpline,scipy.interpolate.LSQSphereBivariateSpline,attribute,examples/instances.py,98 99
+scipy.interpolate.LSQSphereBivariateSpline,scipy.interpolate.LSQSphereBivariateSpline,call,examples/instances.py,99
+scipy.interpolate.LSQUnivariateSpline,scipy.interpolate.LSQUnivariateSpline,attribute,examples/instances.py,61
+scipy.interpolate.LSQUnivariateSpline,scipy.interpolate.LSQUnivariateSpline,call,examples/instances.py,61
+scipy.interpolate.LinearNDInterpolator,scipy.interpolate.LinearNDInterpolator,attribute,examples/instances.py,70
+scipy.interpolate.NdBSpline,scipy.interpolate.NdBSpline,attribute,examples/instances.py,67
+scipy.interpolate.NdBSpline,scipy.interpolate.NdBSpline,call,examples/instances.py,67
+scipy.interpolate.NdPPoly,scipy.interpolate.NdPPoly,attribute,examples/instances.py,64
+scipy.interpolate.NdPPoly,scipy.interpolate.NdPPoly,call,examples/instances.py,64
+scipy.interpolate.NearestNDInterpolator,scipy.interpolate.NearestNDInterpolator,attribute,examples/instances.py,71
+scipy.interpolate.PPoly,scipy.interpolate.PPoly,attribute,examples/instances.py,62
+scipy.interpolate.PchipInterpolator,scipy.interpolate.PchipInterpolator,attribute,examples/instances.py,48
+scipy.interpolate.PchipInterpolator,scipy.interpolate.PchipInterpolator,attribute,examples/results.py,823
+scipy.interpolate.PchipInterpolator,scipy.interpolate.PchipInterpolator,call,examples/results.py,823
+scipy.interpolate.RBFInterpolator,scipy.interpolate.RBFInterpolator,attribute,examples/instances.py,73
+scipy.interpolate.Rbf,scipy.interpolate.Rbf,attribute,examples/instances.py,55
+scipy.interpolate.RectBivariateSpline,scipy.interpolate.RectBivariateSpline,attribute,examples/instances.py,80 81
+scipy.interpolate.RectBivariateSpline,scipy.interpolate.RectBivariateSpline,call,examples/instances.py,80 81
+scipy.interpolate.RectSphereBivariateSpline,scipy.interpolate.RectSphereBivariateSpline,attribute,examples/instances.py,92
+scipy.interpolate.RectSphereBivariateSpline,scipy.interpolate.RectSphereBivariateSpline,call,examples/instances.py,92
+scipy.interpolate.RegularGridInterpolator,scipy.interpolate.RegularGridInterpolator,attribute,examples/instances.py,77
+scipy.interpolate.RegularGridInterpolator,scipy.interpolate.RegularGridInterpolator,attribute,examples/results.py,834
+scipy.interpolate.RegularGridInterpolator,scipy.interpolate.RegularGridInterpolator,call,examples/instances.py,77
+scipy.interpolate.RegularGridInterpolator,scipy.interpolate.RegularGridInterpolator,call,examples/results.py,834
+scipy.interpolate.SmoothBivariateSpline,scipy.interpolate.SmoothBivariateSpline,attribute,examples/instances.py,82
+scipy.interpolate.SmoothBivariateSpline,scipy.interpolate.SmoothBivariateSpline,call,examples/instances.py,82
+scipy.interpolate.SmoothSphereBivariateSpline,scipy.interpolate.SmoothSphereBivariateSpline,attribute,examples/instances.py,94 95
+scipy.interpolate.SmoothSphereBivariateSpline,scipy.interpolate.SmoothSphereBivariateSpline,call,examples/instances.py,95
+scipy.interpolate.UnivariateSpline,scipy.interpolate.UnivariateSpline,attribute,examples/instances.py,53
+scipy.interpolate.UnivariateSpline,scipy.interpolate.UnivariateSpline,attribute,examples/results.py,830
+scipy.interpolate.UnivariateSpline,scipy.interpolate.UnivariateSpline,call,examples/results.py,830
+scipy.interpolate.interp1d,scipy.interpolate.interp1d,attribute,examples/instances.py,56
+scipy.interpolate.interp2d,scipy.interpolate.interp2d,attribute,examples/instances.py,102 104
+scipy.interpolate.interp2d,scipy.interpolate.interp2d,call,examples/instances.py,102
+scipy.interpolate.make_interp_spline,scipy.interpolate.make_interp_spline,attribute,examples/instances.py,65
+scipy.interpolate.make_interp_spline,scipy.interpolate.make_interp_spline,attribute,examples/results.py,828
+scipy.interpolate.make_interp_spline,scipy.interpolate.make_interp_spline,call,examples/instances.py,65
+scipy.interpolate.make_interp_spline,scipy.interpolate.make_interp_spline,call,examples/results.py,828
+scipy.interpolate.make_interp_spline().c,scipy.interpolate.make_interp_spline().c,attribute,examples/instances.py,67
+scipy.interpolate.make_interp_spline().k,scipy.interpolate.make_interp_spline().k,attribute,examples/instances.py,67
+scipy.interpolate.make_interp_spline().t,scipy.interpolate.make_interp_spline().t,attribute,examples/instances.py,67
+scipy.interpolate.make_splprep,scipy.interpolate.make_splprep,attribute,examples/results.py,701
+scipy.interpolate.make_splprep,scipy.interpolate.make_splprep,call,examples/results.py,701
+scipy.interpolate.pade,scipy.interpolate.pade,attribute,examples/results.py,702
+scipy.interpolate.pade,scipy.interpolate.pade,call,examples/results.py,702
+scipy.interpolate.splprep,scipy.interpolate.splprep,attribute,examples/results.py,700
+scipy.interpolate.splprep,scipy.interpolate.splprep,call,examples/results.py,700
+scipy.interpolate.splrep,scipy.interpolate.splrep,attribute,examples/results.py,699
+scipy.interpolate.splrep,scipy.interpolate.splrep,call,examples/results.py,699
+scipy.io,scipy.io,import,examples/file_formats.py,11
+scipy.io,scipy.io,import,examples/instances.py,110
+scipy.io,scipy.io,import,examples/results.py,764
+scipy.io,scipy.io,reference,examples/file_formats.py,21 26 31 39 46 71 73 76 84 86 94 97 115
+scipy.io,scipy.io,reference,examples/instances.py,114 115 119 120
+scipy.io,scipy.io,reference,examples/results.py,902 904 906 908 910
+scipy.io.FortranFile,scipy.io.FortranFile,attribute,examples/file_formats.py,94 97
+scipy.io.FortranFile,scipy.io.FortranFile,attribute,examples/instances.py,114
+scipy.io.FortranFile,scipy.io.FortranFile,call,examples/file_formats.py,94 97
+scipy.io.FortranFile,scipy.io.FortranFile,call,examples/instances.py,114
+scipy.io.FortranFile.read_record,scipy.io.FortranFile().read_record,attribute,examples/file_formats.py,98
+scipy.io.FortranFile.read_record,scipy.io.FortranFile().read_record,call,examples/file_formats.py,98
+scipy.io.FortranFile.write_record,scipy.io.FortranFile().write_record,attribute,examples/file_formats.py,95
+scipy.io.FortranFile.write_record,scipy.io.FortranFile().write_record,call,examples/file_formats.py,95
+scipy.io.arff,scipy.io.arff,import,examples/file_formats.py,13
+scipy.io.arff,scipy.io.arff,import,examples/instances.py,111
+scipy.io.arff,scipy.io.arff,import,examples/results.py,765
+scipy.io.arff,scipy.io.arff,reference,examples/file_formats.py,105
+scipy.io.arff,scipy.io.arff,reference,examples/instances.py,122
+scipy.io.arff,scipy.io.arff,reference,examples/results.py,893
+scipy.io.arff.MetaData,scipy.io.arff.MetaData,attribute,examples/instances.py,122
+scipy.io.arff.loadarff,scipy.io.arff.loadarff,attribute,examples/file_formats.py,105
+scipy.io.arff.loadarff,scipy.io.arff.loadarff,attribute,examples/instances.py,122
+scipy.io.arff.loadarff,scipy.io.arff.loadarff,attribute,examples/results.py,893
+scipy.io.arff.loadarff,scipy.io.arff.loadarff,call,examples/file_formats.py,105
+scipy.io.arff.loadarff,scipy.io.arff.loadarff,call,examples/instances.py,122
+scipy.io.arff.loadarff,scipy.io.arff.loadarff,call,examples/results.py,893
+scipy.io.arff.loadarff()[1],scipy.io.arff.loadarff()[1],index,examples/instances.py,122
+scipy.io.hb_read,scipy.io.hb_read,attribute,examples/file_formats.py,86
+scipy.io.hb_read,scipy.io.hb_read,call,examples/file_formats.py,86
+scipy.io.hb_read,scipy.io.hb_read,instance use,examples/file_formats.py,86
+scipy.io.hb_write,scipy.io.hb_write,attribute,examples/file_formats.py,84
+scipy.io.hb_write,scipy.io.hb_write,call,examples/file_formats.py,84
+scipy.io.loadmat,scipy.io.loadmat,attribute,examples/file_formats.py,31
+scipy.io.loadmat,scipy.io.loadmat,attribute,examples/results.py,904
+scipy.io.loadmat,scipy.io.loadmat,call,examples/file_formats.py,31
+scipy.io.loadmat,scipy.io.loadmat,call,examples/results.py,904
+scipy.io.matlab,scipy.io.matlab,import,examples/file_formats.py,13
+scipy.io.matlab,scipy.io.matlab,import,examples/instances.py,111
+scipy.io.matlab,scipy.io.matlab,reference,examples/file_formats.py,23
+scipy.io.matlab,scipy.io.matlab,reference,examples/instances.py,123 124
+scipy.io.matlab.MatlabFunction,scipy.io.matlab.MatlabFunction,attribute,examples/instances.py,124
+scipy.io.matlab.MatlabObject,scipy.io.matlab.MatlabObject,attribute,examples/instances.py,124
+scipy.io.matlab.MatlabOpaque,scipy.io.matlab.MatlabOpaque,attribute,examples/instances.py,124
+scipy.io.matlab.mat_struct,scipy.io.matlab.mat_struct,attribute,examples/instances.py,123
+scipy.io.matlab.mat_struct,scipy.io.matlab.mat_struct,call,examples/instances.py,123
+scipy.io.matlab.matfile_version,scipy.io.matlab.matfile_version,attribute,examples/file_formats.py,23
+scipy.io.matlab.matfile_version,scipy.io.matlab.matfile_version,call,examples/file_formats.py,23
+scipy.io.mminfo,scipy.io.mminfo,attribute,examples/file_formats.py,73
+scipy.io.mminfo,scipy.io.mminfo,attribute,examples/results.py,910
+scipy.io.mminfo,scipy.io.mminfo,call,examples/file_formats.py,73
+scipy.io.mminfo,scipy.io.mminfo,call,examples/results.py,910
+scipy.io.mminfo()[3],scipy.io.mminfo()[3],index,examples/file_formats.py,74
+scipy.io.mmread,scipy.io.mmread,attribute,examples/file_formats.py,76
+scipy.io.mmread,scipy.io.mmread,call,examples/file_formats.py,76
+scipy.io.mmread,scipy.io.mmread,instance use,examples/file_formats.py,77
+scipy.io.mmwrite,scipy.io.mmwrite,attribute,examples/file_formats.py,71
+scipy.io.mmwrite,scipy.io.mmwrite,attribute,examples/results.py,908
+scipy.io.mmwrite,scipy.io.mmwrite,call,examples/file_formats.py,71
+scipy.io.mmwrite,scipy.io.mmwrite,call,examples/results.py,908
+scipy.io.mmwrite(symmetry='general'),scipy.io.mmwrite(symmetry='general'),option,examples/file_formats.py,71
+scipy.io.netcdf_file,scipy.io.netcdf_file,attribute,examples/file_formats.py,39 46
+scipy.io.netcdf_file,scipy.io.netcdf_file,attribute,examples/instances.py,115 119
+scipy.io.netcdf_file,scipy.io.netcdf_file,call,examples/file_formats.py,39 46
+scipy.io.netcdf_file,scipy.io.netcdf_file,call,examples/instances.py,115
+scipy.io.netcdf_variable,scipy.io.netcdf_variable,attribute,examples/instances.py,120
+scipy.io.readsav,scipy.io.readsav,attribute,examples/file_formats.py,115
+scipy.io.readsav,scipy.io.readsav,call,examples/file_formats.py,115
+scipy.io.readsav,scipy.io.readsav,instance use,examples/file_formats.py,116
+scipy.io.savemat,scipy.io.savemat,attribute,examples/file_formats.py,21
+scipy.io.savemat,scipy.io.savemat,attribute,examples/results.py,902
+scipy.io.savemat,scipy.io.savemat,call,examples/file_formats.py,21
+scipy.io.savemat,scipy.io.savemat,call,examples/results.py,902
+scipy.io.wavfile,scipy.io.wavfile,import,examples/file_formats.py,13
+scipy.io.wavfile,scipy.io.wavfile,import,examples/results.py,765
+scipy.io.wavfile,scipy.io.wavfile,reference,examples/file_formats.py,58 60
+scipy.io.wavfile,scipy.io.wavfile,reference,examples/results.py,898 900
+scipy.io.wavfile.read,scipy.io.wavfile.read,attribute,examples/file_formats.py,60
+scipy.io.wavfile.read,scipy.io.wavfile.read,attribute,examples/results.py,900
+scipy.io.wavfile.read,scipy.io.wavfile.read,call,examples/file_formats.py,60
+scipy.io.wavfile.read,scipy.io.wavfile.read,call,examples/results.py,900
+scipy.io.wavfile.write,scipy.io.wavfile.write,attribute,examples/file_formats.py,58
+scipy.io.wavfile.write,scipy.io.wavfile.write,attribute,examples/results.py,898
+scipy.io.wavfile.write,scipy.io.wavfile.write,call,examples/file_formats.py,58
+scipy.io.wavfile.write,scipy.io.wavfile.write,call,examples/results.py,898
+scipy.io.whosmat,scipy.io.whosmat,attribute,examples/file_formats.py,26
+scipy.io.whosmat,scipy.io.whosmat,attribute,examples/results.py,906
+scipy.io.whosmat,scipy.io.whosmat,call,examples/file_formats.py,26
+scipy.io.whosmat,scipy.io.whosmat,call,examples/results.py,906
+scipy.linalg,scipy.linalg,import,examples/results.py,573
+scipy.linalg,scipy.linalg,reference,examples/results.py,580 581 582 586 588 589 590 591 592 593 594 595 596 600 602 603
+scipy.linalg.blas,scipy.linalg.blas,attribute,examples/results.py,602 603
+scipy.linalg.blas,scipy.linalg.blas,import,examples/linear_algebra.py,11
+scipy.linalg.blas,scipy.linalg.blas,reference,examples/linear_algebra.py,17 21 23 90 107
+scipy.linalg.blas.HAS_ILP64,scipy.linalg.blas.HAS_ILP64,attribute,examples/linear_algebra.py,17 21 23
+scipy.linalg.blas.HAS_LP64,scipy.linalg.blas.HAS_LP64,attribute,examples/linear_algebra.py,17 21
+scipy.linalg.blas.drotg,scipy.linalg.blas.drotg,attribute,examples/results.py,602
+scipy.linalg.blas.drotg,scipy.linalg.blas.drotg,call,examples/results.py,602
+scipy.linalg.blas.get_blas_funcs,scipy.linalg.blas.get_blas_funcs,attribute,examples/linear_algebra.py,90
+scipy.linalg.blas.get_blas_funcs,scipy.linalg.blas.get_blas_funcs,call,examples/linear_algebra.py,90
+scipy.linalg.blas.get_blas_funcs,scipy.linalg.blas.get_blas_funcs,instance use,examples/linear_algebra.py,95
+scipy.linalg.blas.zrotg,scipy.linalg.blas.zrotg,attribute,examples/results.py,603
+scipy.linalg.blas.zrotg,scipy.linalg.blas.zrotg,call,examples/results.py,603
+scipy.linalg.cho_factor,scipy.linalg.cho_factor,attribute,examples/results.py,582
+scipy.linalg.cho_factor,scipy.linalg.cho_factor,call,examples/results.py,582
+scipy.linalg.eig,scipy.linalg.eig,attribute,examples/results.py,588
+scipy.linalg.eig,scipy.linalg.eig,call,examples/results.py,588
+scipy.linalg.eigh,scipy.linalg.eigh,attribute,examples/results.py,589
+scipy.linalg.eigh,scipy.linalg.eigh,call,examples/results.py,589
+scipy.linalg.lapack,scipy.linalg.lapack,attribute,examples/results.py,596 600
+scipy.linalg.lapack,scipy.linalg.lapack,import,examples/linear_algebra.py,11
+scipy.linalg.lapack,scipy.linalg.lapack,reference,examples/linear_algebra.py,17 82 83 89 107
+scipy.linalg.lapack.HAS_ILP64,scipy.linalg.lapack.HAS_ILP64,attribute,examples/linear_algebra.py,17 82
+scipy.linalg.lapack.HAS_LP64,scipy.linalg.lapack.HAS_LP64,attribute,examples/linear_algebra.py,17 83
+scipy.linalg.lapack.dgesv,scipy.linalg.lapack.dgesv,attribute,examples/results.py,596
+scipy.linalg.lapack.dgesv,scipy.linalg.lapack.dgesv,call,examples/results.py,596
+scipy.linalg.lapack.get_lapack_funcs,scipy.linalg.lapack.get_lapack_funcs,attribute,examples/linear_algebra.py,89
+scipy.linalg.lapack.get_lapack_funcs,scipy.linalg.lapack.get_lapack_funcs,call,examples/linear_algebra.py,89
+scipy.linalg.lapack.get_lapack_funcs,scipy.linalg.lapack.get_lapack_funcs,instance use,examples/linear_algebra.py,94 95
+scipy.linalg.lapack.zgesv,scipy.linalg.lapack.zgesv,attribute,examples/results.py,600
+scipy.linalg.lapack.zgesv,scipy.linalg.lapack.zgesv,call,examples/results.py,600
+scipy.linalg.lstsq,scipy.linalg.lstsq,attribute,examples/results.py,586
+scipy.linalg.lstsq,scipy.linalg.lstsq,call,examples/results.py,586
+scipy.linalg.lu,scipy.linalg.lu,attribute,examples/results.py,581
+scipy.linalg.lu,scipy.linalg.lu,call,examples/results.py,581
+scipy.linalg.lu_factor,scipy.linalg.lu_factor,attribute,examples/results.py,580
+scipy.linalg.lu_factor,scipy.linalg.lu_factor,call,examples/results.py,580
+scipy.linalg.ordqz,scipy.linalg.ordqz,attribute,examples/results.py,592
+scipy.linalg.ordqz,scipy.linalg.ordqz,call,examples/results.py,592
+scipy.linalg.polar,scipy.linalg.polar,attribute,examples/results.py,593
+scipy.linalg.polar,scipy.linalg.polar,call,examples/results.py,593
+scipy.linalg.qr,scipy.linalg.qr,attribute,examples/results.py,590
+scipy.linalg.qr,scipy.linalg.qr,call,examples/results.py,590
+scipy.linalg.qz,scipy.linalg.qz,attribute,examples/results.py,591
+scipy.linalg.qz,scipy.linalg.qz,call,examples/results.py,591
+scipy.linalg.schur,scipy.linalg.schur,attribute,examples/results.py,595
+scipy.linalg.schur,scipy.linalg.schur,call,examples/results.py,595
+scipy.linalg.schur(sort='rhp'),scipy.linalg.schur(sort='rhp'),option,examples/results.py,595
+scipy.linalg.svd,scipy.linalg.svd,attribute,examples/results.py,594
+scipy.linalg.svd,scipy.linalg.svd,call,examples/results.py,594
+scipy.ndimage,scipy.ndimage,import,examples/backends.py,101
+scipy.ndimage,scipy.ndimage,import,examples/native.py,20
+scipy.ndimage,scipy.ndimage,import,examples/results.py,664
+scipy.ndimage,scipy.ndimage,reference,examples/backends.py,131
+scipy.ndimage,scipy.ndimage,reference,examples/native.py,131 132 134 135
+scipy.ndimage,scipy.ndimage,reference,examples/results.py,708 712 714
+scipy.ndimage.distance_transform_edt,scipy.ndimage.distance_transform_edt,attribute,examples/results.py,712
+scipy.ndimage.distance_transform_edt,scipy.ndimage.distance_transform_edt,call,examples/results.py,712
+scipy.ndimage.extrema,scipy.ndimage.extrema,attribute,examples/results.py,714
+scipy.ndimage.extrema,scipy.ndimage.extrema,call,examples/results.py,714
+scipy.ndimage.gaussian_filter,scipy.ndimage.gaussian_filter,attribute,examples/backends.py,131
+scipy.ndimage.gaussian_filter,scipy.ndimage.gaussian_filter,call,examples/backends.py,131
+scipy.ndimage.generic_filter,scipy.ndimage.generic_filter,attribute,examples/native.py,131 132
+scipy.ndimage.generic_filter,scipy.ndimage.generic_filter,call,examples/native.py,131 132
+scipy.ndimage.generic_filter1d,scipy.ndimage.generic_filter1d,attribute,examples/native.py,134
+scipy.ndimage.generic_filter1d,scipy.ndimage.generic_filter1d,call,examples/native.py,134
+scipy.ndimage.geometric_transform,scipy.ndimage.geometric_transform,attribute,examples/native.py,135
+scipy.ndimage.geometric_transform,scipy.ndimage.geometric_transform,call,examples/native.py,135
+scipy.ndimage.label,scipy.ndimage.label,attribute,examples/results.py,708
+scipy.ndimage.label,scipy.ndimage.label,call,examples/results.py,708
+scipy.odr,scipy.odr,import,examples/instances.py,129
+scipy.odr,scipy.odr,import,examples/results.py,438
+scipy.odr,scipy.odr,reference,examples/instances.py,138 139 140 141 142 143 144 145
+scipy.odr,scipy.odr,reference,examples/results.py,446 447 449
+scipy.odr.Data,scipy.odr.Data,attribute,examples/instances.py,138 141
+scipy.odr.Data,scipy.odr.Data,attribute,examples/results.py,447
+scipy.odr.Data,scipy.odr.Data,call,examples/instances.py,138
+scipy.odr.Data,scipy.odr.Data,call,examples/results.py,447
+scipy.odr.Model,scipy.odr.Model,attribute,examples/instances.py,139 143
+scipy.odr.Model,scipy.odr.Model,attribute,examples/results.py,446
+scipy.odr.Model,scipy.odr.Model,call,examples/instances.py,139
+scipy.odr.Model,scipy.odr.Model,call,examples/results.py,446
+scipy.odr.ODR,scipy.odr.ODR,attribute,examples/instances.py,140 144
+scipy.odr.ODR,scipy.odr.ODR,attribute,examples/results.py,447
+scipy.odr.ODR,scipy.odr.ODR,call,examples/instances.py,140
+scipy.odr.ODR,scipy.odr.ODR,call,examples/results.py,447
+scipy.odr.ODR.run,scipy.odr.ODR().run,attribute,examples/instances.py,145
+scipy.odr.ODR.run,scipy.odr.ODR().run,attribute,examples/results.py,448
+scipy.odr.ODR.run,scipy.odr.ODR().run,call,examples/instances.py,145
+scipy.odr.ODR.run,scipy.odr.ODR().run,call,examples/results.py,448
+scipy.odr.Output,scipy.odr.Output,attribute,examples/instances.py,145
+scipy.odr.RealData,scipy.odr.RealData,attribute,examples/instances.py,142
+scipy.odr.RealData,scipy.odr.RealData,call,examples/instances.py,142
+scipy.odr.odr,scipy.odr.odr,attribute,examples/results.py,449
+scipy.odr.odr,scipy.odr.odr,call,examples/results.py,449
+scipy.optimize,scipy.optimize,import,examples/instances.py,130
+scipy.optimize,scipy.optimize,import,examples/results.py,227 764
+scipy.optimize,scipy.optimize,reference,examples/instances.py,146 147 148 149 150 154 155 156 157 158 159
+scipy.optimize,scipy.optimize,reference,examples/results.py,269 276 293 317 323 325 329 334 341 345 347 352 358 363 377 379 384 391 395 400 405 407 411 413 417 879 883 888
+scipy.optimize.BFGS,scipy.optimize.BFGS,attribute,examples/instances.py,150 154
+scipy.optimize.BFGS,scipy.optimize.BFGS,call,examples/instances.py,154
+scipy.optimize.Bounds,scipy.optimize.Bounds,attribute,examples/instances.py,149
+scipy.optimize.Bounds,scipy.optimize.Bounds,attribute,examples/results.py,879
+scipy.optimize.Bounds,scipy.optimize.Bounds,call,examples/instances.py,149
+scipy.optimize.Bounds,scipy.optimize.Bounds,call,examples/results.py,879
+scipy.optimize.BroydenFirst,scipy.optimize.BroydenFirst,attribute,examples/instances.py,155 156
+scipy.optimize.BroydenFirst,scipy.optimize.BroydenFirst,call,examples/instances.py,155 156
+scipy.optimize.HessianUpdateStrategy,scipy.optimize.HessianUpdateStrategy,attribute,examples/instances.py,154
+scipy.optimize.InverseJacobian,scipy.optimize.InverseJacobian,attribute,examples/instances.py,156
+scipy.optimize.InverseJacobian,scipy.optimize.InverseJacobian,call,examples/instances.py,156
+scipy.optimize.KrylovJacobian,scipy.optimize.KrylovJacobian,attribute,examples/instances.py,157
+scipy.optimize.KrylovJacobian,scipy.optimize.KrylovJacobian,call,examples/instances.py,157
+scipy.optimize.LbfgsInvHessProduct,scipy.optimize.LbfgsInvHessProduct,attribute,examples/instances.py,159
+scipy.optimize.LbfgsInvHessProduct,scipy.optimize.LbfgsInvHessProduct,call,examples/instances.py,159
+scipy.optimize.LinearConstraint,scipy.optimize.LinearConstraint,attribute,examples/instances.py,148
+scipy.optimize.LinearConstraint,scipy.optimize.LinearConstraint,attribute,examples/results.py,883
+scipy.optimize.LinearConstraint,scipy.optimize.LinearConstraint,call,examples/instances.py,148
+scipy.optimize.LinearConstraint,scipy.optimize.LinearConstraint,call,examples/results.py,883
+scipy.optimize.NonlinearConstraint,scipy.optimize.NonlinearConstraint,attribute,examples/instances.py,147
+scipy.optimize.NonlinearConstraint,scipy.optimize.NonlinearConstraint,attribute,examples/results.py,888
+scipy.optimize.NonlinearConstraint,scipy.optimize.NonlinearConstraint,call,examples/instances.py,147
+scipy.optimize.NonlinearConstraint,scipy.optimize.NonlinearConstraint,call,examples/results.py,888
+scipy.optimize.OptimizeResult,scipy.optimize.OptimizeResult,attribute,examples/instances.py,146
+scipy.optimize.OptimizeResult,scipy.optimize.OptimizeResult,call,examples/instances.py,146
+scipy.optimize.RootResults,scipy.optimize.RootResults,attribute,examples/instances.py,158
+scipy.optimize.SR1,scipy.optimize.SR1,attribute,examples/instances.py,150
+scipy.optimize.basinhopping,scipy.optimize.basinhopping,attribute,examples/results.py,400
+scipy.optimize.basinhopping,scipy.optimize.basinhopping,call,examples/results.py,400
+scipy.optimize.curve_fit,scipy.optimize.curve_fit,attribute,examples/results.py,334
+scipy.optimize.curve_fit,scipy.optimize.curve_fit,call,examples/results.py,334
+scipy.optimize.differential_evolution,scipy.optimize.differential_evolution,attribute,examples/results.py,405
+scipy.optimize.differential_evolution,scipy.optimize.differential_evolution,call,examples/results.py,405
+scipy.optimize.direct,scipy.optimize.direct,attribute,examples/results.py,407
+scipy.optimize.direct,scipy.optimize.direct,call,examples/results.py,407
+scipy.optimize.dual_annealing,scipy.optimize.dual_annealing,attribute,examples/results.py,411
+scipy.optimize.dual_annealing,scipy.optimize.dual_annealing,call,examples/results.py,411
+scipy.optimize.elementwise,scipy.optimize.elementwise,import,examples/results.py,228
+scipy.optimize.elementwise,scipy.optimize.elementwise,reference,examples/results.py,422 427 429 433
+scipy.optimize.elementwise.bracket_minimum,scipy.optimize.elementwise.bracket_minimum,attribute,examples/results.py,427
+scipy.optimize.elementwise.bracket_minimum,scipy.optimize.elementwise.bracket_minimum,call,examples/results.py,427
+scipy.optimize.elementwise.bracket_root,scipy.optimize.elementwise.bracket_root,attribute,examples/results.py,422
+scipy.optimize.elementwise.bracket_root,scipy.optimize.elementwise.bracket_root,call,examples/results.py,422
+scipy.optimize.elementwise.find_minimum,scipy.optimize.elementwise.find_minimum,attribute,examples/results.py,433
+scipy.optimize.elementwise.find_minimum,scipy.optimize.elementwise.find_minimum,call,examples/results.py,433
+scipy.optimize.elementwise.find_root,scipy.optimize.elementwise.find_root,attribute,examples/results.py,429
+scipy.optimize.elementwise.find_root,scipy.optimize.elementwise.find_root,call,examples/results.py,429
+scipy.optimize.fmin_l_bfgs_b,scipy.optimize.fmin_l_bfgs_b,attribute,examples/results.py,417
+scipy.optimize.fmin_l_bfgs_b,scipy.optimize.fmin_l_bfgs_b,call,examples/results.py,417
+scipy.optimize.fsolve,scipy.optimize.fsolve,attribute,examples/results.py,341 345
+scipy.optimize.fsolve,scipy.optimize.fsolve,call,examples/results.py,341 345
+scipy.optimize.isotonic_regression,scipy.optimize.isotonic_regression,attribute,examples/results.py,363
+scipy.optimize.isotonic_regression,scipy.optimize.isotonic_regression,call,examples/results.py,363
+scipy.optimize.least_squares,scipy.optimize.least_squares,attribute,examples/results.py,352
+scipy.optimize.least_squares,scipy.optimize.least_squares,call,examples/results.py,352
+scipy.optimize.leastsq,scipy.optimize.leastsq,attribute,examples/results.py,347
+scipy.optimize.leastsq,scipy.optimize.leastsq,call,examples/results.py,347
+scipy.optimize.linear_sum_assignment,scipy.optimize.linear_sum_assignment,attribute,examples/results.py,395
+scipy.optimize.linear_sum_assignment,scipy.optimize.linear_sum_assignment,call,examples/results.py,395
+scipy.optimize.linprog,scipy.optimize.linprog,attribute,examples/results.py,377
+scipy.optimize.linprog,scipy.optimize.linprog,call,examples/results.py,377
+scipy.optimize.lsq_linear,scipy.optimize.lsq_linear,attribute,examples/results.py,358
+scipy.optimize.lsq_linear,scipy.optimize.lsq_linear,call,examples/results.py,358
+scipy.optimize.milp,scipy.optimize.milp,attribute,examples/results.py,379
+scipy.optimize.milp,scipy.optimize.milp,call,examples/results.py,379
+scipy.optimize.minimize,scipy.optimize.minimize,attribute,examples/results.py,269
+scipy.optimize.minimize,scipy.optimize.minimize,call,examples/results.py,269
+scipy.optimize.minimize_scalar,scipy.optimize.minimize_scalar,attribute,examples/results.py,276
+scipy.optimize.minimize_scalar,scipy.optimize.minimize_scalar,call,examples/results.py,276
+scipy.optimize.newton,scipy.optimize.newton,attribute,examples/results.py,325 329
+scipy.optimize.newton,scipy.optimize.newton,call,examples/results.py,325 329
+scipy.optimize.nnls,scipy.optimize.nnls,attribute,examples/results.py,391
+scipy.optimize.nnls,scipy.optimize.nnls,call,examples/results.py,391
+scipy.optimize.quadratic_assignment,scipy.optimize.quadratic_assignment,attribute,examples/results.py,384
+scipy.optimize.quadratic_assignment,scipy.optimize.quadratic_assignment,call,examples/results.py,384
+scipy.optimize.root,scipy.optimize.root,attribute,examples/results.py,293
+scipy.optimize.root,scipy.optimize.root,call,examples/results.py,293
+scipy.optimize.root_scalar,scipy.optimize.root_scalar,attribute,examples/instances.py,158
+scipy.optimize.root_scalar,scipy.optimize.root_scalar,attribute,examples/results.py,317
+scipy.optimize.root_scalar,scipy.optimize.root_scalar,call,examples/instances.py,158
+scipy.optimize.root_scalar,scipy.optimize.root_scalar,call,examples/results.py,317
+scipy.optimize.shgo,scipy.optimize.shgo,attribute,examples/results.py,413
+scipy.optimize.shgo,scipy.optimize.shgo,call,examples/results.py,413
+scipy.show_config,scipy.show_config,attribute,examples/results.py,911
+scipy.show_config,scipy.show_config,call,examples/results.py,911
+scipy.show_config(mode='dicts'),scipy.show_config(mode='dicts'),option,examples/results.py,911
+scipy.signal,scipy.signal,import,examples/backends.py,101
+scipy.signal,scipy.signal,import,examples/instances.py,129
+scipy.signal,scipy.signal,import,examples/results.py,662
+scipy.signal,scipy.signal,reference,examples/backends.py,129 130
+scipy.signal,scipy.signal,reference,examples/instances.py,160 161 164 165 168 169 171 172 173 174
+scipy.signal,scipy.signal,reference,examples/results.py,670 718 730 734 735 736 740 745 752 757
+scipy.signal.CZT,scipy.signal.CZT,attribute,examples/instances.py,173
+scipy.signal.CZT,scipy.signal.CZT,call,examples/instances.py,173
+scipy.signal.ShortTimeFFT,scipy.signal.ShortTimeFFT,attribute,examples/instances.py,172
+scipy.signal.ShortTimeFFT,scipy.signal.ShortTimeFFT,call,examples/instances.py,172
+scipy.signal.StateSpace,scipy.signal.StateSpace,attribute,examples/instances.py,164 165
+scipy.signal.StateSpace,scipy.signal.StateSpace,call,examples/instances.py,165
+scipy.signal.TransferFunction,scipy.signal.TransferFunction,attribute,examples/instances.py,168 169
+scipy.signal.TransferFunction,scipy.signal.TransferFunction,attribute,examples/results.py,752 757
+scipy.signal.TransferFunction,scipy.signal.TransferFunction,call,examples/instances.py,169
+scipy.signal.TransferFunction,scipy.signal.TransferFunction,call,examples/results.py,752 757
+scipy.signal.ZerosPolesGain,scipy.signal.ZerosPolesGain,attribute,examples/instances.py,171
+scipy.signal.ZerosPolesGain,scipy.signal.ZerosPolesGain,call,examples/instances.py,171
+scipy.signal.ZoomFFT,scipy.signal.ZoomFFT,attribute,examples/instances.py,174
+scipy.signal.ZoomFFT,scipy.signal.ZoomFFT,call,examples/instances.py,174
+scipy.signal.cont2discrete,scipy.signal.cont2discrete,attribute,examples/results.py,745
+scipy.signal.cont2discrete,scipy.signal.cont2discrete,call,examples/results.py,745
+scipy.signal.convolve,scipy.signal.convolve,attribute,examples/backends.py,129
+scipy.signal.convolve,scipy.signal.convolve,call,examples/backends.py,129
+scipy.signal.dlti,scipy.signal.dlti,attribute,examples/instances.py,161
+scipy.signal.dlti,scipy.signal.dlti,call,examples/instances.py,161
+scipy.signal.find_peaks,scipy.signal.find_peaks,attribute,examples/results.py,718
+scipy.signal.find_peaks,scipy.signal.find_peaks,call,examples/results.py,718
+scipy.signal.freqz,scipy.signal.freqz,attribute,examples/results.py,736
+scipy.signal.freqz,scipy.signal.freqz,call,examples/results.py,736
+scipy.signal.iirfilter,scipy.signal.iirfilter,attribute,examples/results.py,740
+scipy.signal.iirfilter,scipy.signal.iirfilter,call,examples/results.py,740
+scipy.signal.iirfilter(btype='lowpass'),scipy.signal.iirfilter(btype='lowpass'),option,examples/results.py,740
+scipy.signal.iirfilter(output='zpk'),scipy.signal.iirfilter(output='zpk'),option,examples/results.py,740
+scipy.signal.lti,scipy.signal.lti,attribute,examples/instances.py,160
+scipy.signal.lti,scipy.signal.lti,call,examples/instances.py,160
+scipy.signal.place_poles,scipy.signal.place_poles,attribute,examples/results.py,730
+scipy.signal.place_poles,scipy.signal.place_poles,call,examples/results.py,730
+scipy.signal.stft,scipy.signal.stft,attribute,examples/results.py,735
+scipy.signal.stft,scipy.signal.stft,call,examples/results.py,735
+scipy.signal.welch,scipy.signal.welch,attribute,examples/results.py,734
+scipy.signal.welch,scipy.signal.welch,call,examples/results.py,734
+scipy.signal.whittaker_henderson,scipy.signal.whittaker_henderson,attribute,examples/results.py,670
+scipy.signal.whittaker_henderson,scipy.signal.whittaker_henderson,call,examples/results.py,670
+scipy.signal.windows,scipy.signal.windows,attribute,examples/backends.py,130
+scipy.signal.windows.hann,scipy.signal.windows.hann,attribute,examples/backends.py,130
+scipy.signal.windows.hann,scipy.signal.windows.hann,call,examples/backends.py,130
+scipy.sparse,scipy.sparse,import,examples/file_formats.py,12
+scipy.sparse,scipy.sparse,import,examples/instances.py,178
+scipy.sparse,scipy.sparse,import,examples/results.py,574
+scipy.sparse,scipy.sparse,reference,examples/file_formats.py,69 77 84 120 122 127 139 145
+scipy.sparse,scipy.sparse,reference,examples/instances.py,183 185 186 187 192
+scipy.sparse,scipy.sparse,reference,examples/results.py,604 605 647 658
+scipy.sparse.coo_array,scipy.sparse.coo_array,attribute,examples/file_formats.py,69 139
+scipy.sparse.coo_array,scipy.sparse.coo_array,attribute,examples/instances.py,185
+scipy.sparse.coo_array,scipy.sparse.coo_array,call,examples/file_formats.py,69 139
+scipy.sparse.coo_array,scipy.sparse.coo_array,call,examples/instances.py,185
+scipy.sparse.csc_array,scipy.sparse.csc_array,attribute,examples/file_formats.py,84
+scipy.sparse.csc_array,scipy.sparse.csc_array,attribute,examples/instances.py,192
+scipy.sparse.csc_array,scipy.sparse.csc_array,attribute,examples/results.py,605
+scipy.sparse.csc_array,scipy.sparse.csc_array,call,examples/file_formats.py,84
+scipy.sparse.csc_array,scipy.sparse.csc_array,call,examples/instances.py,192
+scipy.sparse.csc_array,scipy.sparse.csc_array,call,examples/results.py,605
+scipy.sparse.csgraph,scipy.sparse.csgraph,import,examples/results.py,575
+scipy.sparse.csgraph,scipy.sparse.csgraph,reference,examples/results.py,610 622 627 632 634 638
+scipy.sparse.csgraph.connected_components,scipy.sparse.csgraph.connected_components,attribute,examples/results.py,634
+scipy.sparse.csgraph.connected_components,scipy.sparse.csgraph.connected_components,call,examples/results.py,634
+scipy.sparse.csgraph.dijkstra,scipy.sparse.csgraph.dijkstra,attribute,examples/results.py,632
+scipy.sparse.csgraph.dijkstra,scipy.sparse.csgraph.dijkstra,call,examples/results.py,632
+scipy.sparse.csgraph.laplacian,scipy.sparse.csgraph.laplacian,attribute,examples/results.py,638
+scipy.sparse.csgraph.laplacian,scipy.sparse.csgraph.laplacian,call,examples/results.py,638
+scipy.sparse.csgraph.laplacian(form='lo'),scipy.sparse.csgraph.laplacian(form='lo'),option,examples/results.py,638
+scipy.sparse.csgraph.maximum_flow,scipy.sparse.csgraph.maximum_flow,attribute,examples/results.py,610
+scipy.sparse.csgraph.maximum_flow,scipy.sparse.csgraph.maximum_flow,call,examples/results.py,610
+scipy.sparse.csgraph.yen,scipy.sparse.csgraph.yen,attribute,examples/results.py,627
+scipy.sparse.csgraph.yen,scipy.sparse.csgraph.yen,call,examples/results.py,627
+scipy.sparse.csr_array,scipy.sparse.csr_array,attribute,examples/results.py,604
+scipy.sparse.csr_array,scipy.sparse.csr_array,call,examples/results.py,604
+scipy.sparse.csr_matrix,scipy.sparse.csr_matrix,attribute,examples/instances.py,186
+scipy.sparse.csr_matrix,scipy.sparse.csr_matrix,call,examples/instances.py,186
+scipy.sparse.diags_array,scipy.sparse.diags_array,attribute,examples/results.py,647
+scipy.sparse.diags_array,scipy.sparse.diags_array,call,examples/results.py,647
+scipy.sparse.find,scipy.sparse.find,attribute,examples/results.py,658
+scipy.sparse.find,scipy.sparse.find,call,examples/results.py,658
+scipy.sparse.issparse,scipy.sparse.issparse,attribute,examples/file_formats.py,77
+scipy.sparse.issparse,scipy.sparse.issparse,call,examples/file_formats.py,77
+scipy.sparse.linalg,scipy.sparse.linalg,attribute,examples/instances.py,187
+scipy.sparse.linalg,scipy.sparse.linalg,import,examples/results.py,576
+scipy.sparse.linalg,scipy.sparse.linalg,reference,examples/instances.py,189 190 192 193
+scipy.sparse.linalg,scipy.sparse.linalg,reference,examples/results.py,640 641 642 643 644 645 651 656
+scipy.sparse.linalg.LaplacianNd,scipy.sparse.linalg.LaplacianNd,attribute,examples/instances.py,193
+scipy.sparse.linalg.LaplacianNd,scipy.sparse.linalg.LaplacianNd,call,examples/instances.py,193
+scipy.sparse.linalg.LinearOperator,scipy.sparse.linalg.LinearOperator,attribute,examples/instances.py,189 190
+scipy.sparse.linalg.LinearOperator,scipy.sparse.linalg.LinearOperator,call,examples/instances.py,190
+scipy.sparse.linalg.LinearOperator,scipy.sparse.linalg.LinearOperator,import,examples/protocols.py,8
+scipy.sparse.linalg.LinearOperator,scipy.sparse.linalg.LinearOperator,reference,examples/protocols.py,65
+scipy.sparse.linalg.SuperLU,scipy.sparse.linalg.SuperLU,attribute,examples/instances.py,192
+scipy.sparse.linalg.aslinearoperator,scipy.sparse.linalg.aslinearoperator,call,examples/protocols.py,75
+scipy.sparse.linalg.aslinearoperator,scipy.sparse.linalg.aslinearoperator,import,examples/protocols.py,8
+scipy.sparse.linalg.aslinearoperator,scipy.sparse.linalg.aslinearoperator,instance use,examples/protocols.py,77
+scipy.sparse.linalg.aslinearoperator,scipy.sparse.linalg.aslinearoperator,reference,examples/protocols.py,75
+scipy.sparse.linalg.cg,scipy.sparse.linalg.cg,attribute,examples/results.py,642
+scipy.sparse.linalg.cg,scipy.sparse.linalg.cg,call,examples/results.py,642
+scipy.sparse.linalg.eigsh,scipy.sparse.linalg.eigsh,attribute,examples/results.py,645
+scipy.sparse.linalg.eigsh,scipy.sparse.linalg.eigsh,call,examples/results.py,645
+scipy.sparse.linalg.lsmr,scipy.sparse.linalg.lsmr,attribute,examples/results.py,644
+scipy.sparse.linalg.lsmr,scipy.sparse.linalg.lsmr,call,examples/results.py,644
+scipy.sparse.linalg.lsqr,scipy.sparse.linalg.lsqr,attribute,examples/results.py,643
+scipy.sparse.linalg.lsqr,scipy.sparse.linalg.lsqr,call,examples/results.py,643
+scipy.sparse.linalg.onenormest,scipy.sparse.linalg.onenormest,attribute,examples/results.py,656
+scipy.sparse.linalg.onenormest,scipy.sparse.linalg.onenormest,call,examples/results.py,656
+scipy.sparse.linalg.spilu,scipy.sparse.linalg.spilu,attribute,examples/results.py,641
+scipy.sparse.linalg.spilu,scipy.sparse.linalg.spilu,call,examples/results.py,641
+scipy.sparse.linalg.splu,scipy.sparse.linalg.splu,attribute,examples/instances.py,192
+scipy.sparse.linalg.splu,scipy.sparse.linalg.splu,attribute,examples/results.py,640
+scipy.sparse.linalg.splu,scipy.sparse.linalg.splu,call,examples/instances.py,192
+scipy.sparse.linalg.splu,scipy.sparse.linalg.splu,call,examples/results.py,640
+scipy.sparse.linalg.svds,scipy.sparse.linalg.svds,attribute,examples/results.py,651
+scipy.sparse.linalg.svds,scipy.sparse.linalg.svds,call,examples/results.py,651
+scipy.sparse.load_npz,scipy.sparse.load_npz,attribute,examples/file_formats.py,127 145
+scipy.sparse.load_npz,scipy.sparse.load_npz,call,examples/file_formats.py,127 145
+scipy.sparse.load_npz,scipy.sparse.load_npz,instance use,examples/file_formats.py,130 145
+scipy.sparse.save_npz,scipy.sparse.save_npz,attribute,examples/file_formats.py,122 139
+scipy.sparse.save_npz,scipy.sparse.save_npz,call,examples/file_formats.py,122 139
+scipy.sparse.sparray,scipy.sparse.sparray,attribute,examples/instances.py,185
+scipy.sparse.spmatrix,scipy.sparse.spmatrix,attribute,examples/instances.py,186
+scipy.spatial,scipy.spatial,import,examples/instances.py,178
+scipy.spatial,scipy.spatial,import,examples/results.py,662 764
+scipy.spatial,scipy.spatial,reference,examples/instances.py,196 197 198 199 200 203 205 206 210 211
+scipy.spatial,scipy.spatial,reference,examples/results.py,682 686 690 697 698 853 854 855 856 857 863 871
+scipy.spatial.ConvexHull,scipy.spatial.ConvexHull,attribute,examples/instances.py,200
+scipy.spatial.ConvexHull,scipy.spatial.ConvexHull,attribute,examples/results.py,855
+scipy.spatial.Delaunay,scipy.spatial.Delaunay,attribute,examples/instances.py,198
+scipy.spatial.Delaunay,scipy.spatial.Delaunay,attribute,examples/results.py,853
+scipy.spatial.HalfspaceIntersection,scipy.spatial.HalfspaceIntersection,attribute,examples/instances.py,210 211
+scipy.spatial.HalfspaceIntersection,scipy.spatial.HalfspaceIntersection,attribute,examples/results.py,863
+scipy.spatial.HalfspaceIntersection,scipy.spatial.HalfspaceIntersection,call,examples/instances.py,211
+scipy.spatial.HalfspaceIntersection,scipy.spatial.HalfspaceIntersection,call,examples/results.py,863
+scipy.spatial.KDTree,scipy.spatial.KDTree,attribute,examples/instances.py,196
+scipy.spatial.KDTree,scipy.spatial.KDTree,attribute,examples/results.py,697 857
+scipy.spatial.KDTree,scipy.spatial.KDTree,call,examples/results.py,697
+scipy.spatial.KDTree.query,scipy.spatial.KDTree().query,attribute,examples/results.py,697
+scipy.spatial.KDTree.query,scipy.spatial.KDTree().query,call,examples/results.py,697
+scipy.spatial.Rectangle,scipy.spatial.Rectangle,attribute,examples/instances.py,203
+scipy.spatial.Rectangle,scipy.spatial.Rectangle,call,examples/instances.py,203
+scipy.spatial.SphericalVoronoi,scipy.spatial.SphericalVoronoi,attribute,examples/instances.py,205 206
+scipy.spatial.SphericalVoronoi,scipy.spatial.SphericalVoronoi,attribute,examples/results.py,871
+scipy.spatial.SphericalVoronoi,scipy.spatial.SphericalVoronoi,call,examples/instances.py,206
+scipy.spatial.SphericalVoronoi,scipy.spatial.SphericalVoronoi,call,examples/results.py,871
+scipy.spatial.Voronoi,scipy.spatial.Voronoi,attribute,examples/instances.py,199
+scipy.spatial.Voronoi,scipy.spatial.Voronoi,attribute,examples/results.py,854
+scipy.spatial.cKDTree,scipy.spatial.cKDTree,attribute,examples/instances.py,197
+scipy.spatial.cKDTree,scipy.spatial.cKDTree,attribute,examples/results.py,698 856
+scipy.spatial.cKDTree,scipy.spatial.cKDTree,call,examples/results.py,698
+scipy.spatial.cKDTree.query,scipy.spatial.cKDTree().query,attribute,examples/results.py,698
+scipy.spatial.cKDTree.query,scipy.spatial.cKDTree().query,call,examples/results.py,698
+scipy.spatial.distance,scipy.spatial.distance,attribute,examples/results.py,682 690
+scipy.spatial.distance.directed_hausdorff,scipy.spatial.distance.directed_hausdorff,attribute,examples/results.py,690
+scipy.spatial.distance.directed_hausdorff,scipy.spatial.distance.directed_hausdorff,call,examples/results.py,690
+scipy.spatial.distance.pdist,scipy.spatial.distance.pdist,attribute,examples/results.py,682
+scipy.spatial.distance.pdist,scipy.spatial.distance.pdist,call,examples/results.py,682
+scipy.spatial.procrustes,scipy.spatial.procrustes,attribute,examples/results.py,686
+scipy.spatial.procrustes,scipy.spatial.procrustes,call,examples/results.py,686
+scipy.spatial.transform.RigidTransform,scipy.spatial.transform.RigidTransform,import,examples/instances.py,179
+scipy.spatial.transform.RigidTransform,scipy.spatial.transform.RigidTransform,import,examples/results.py,766
+scipy.spatial.transform.RigidTransform,scipy.spatial.transform.RigidTransform,reference,examples/instances.py,215
+scipy.spatial.transform.RigidTransform,scipy.spatial.transform.RigidTransform,reference,examples/results.py,877
+scipy.spatial.transform.RigidTransform.from_rotation,scipy.spatial.transform.RigidTransform.from_rotation,attribute,examples/instances.py,215
+scipy.spatial.transform.RigidTransform.from_rotation,scipy.spatial.transform.RigidTransform.from_rotation,call,examples/instances.py,215
+scipy.spatial.transform.RigidTransform.identity,scipy.spatial.transform.RigidTransform.identity,attribute,examples/results.py,877
+scipy.spatial.transform.RigidTransform.identity,scipy.spatial.transform.RigidTransform.identity,call,examples/results.py,877
+scipy.spatial.transform.Rotation,scipy.spatial.transform.Rotation,import,examples/instances.py,179
+scipy.spatial.transform.Rotation,scipy.spatial.transform.Rotation,import,examples/results.py,665 766
+scipy.spatial.transform.Rotation,scipy.spatial.transform.Rotation,reference,examples/instances.py,213 214
+scipy.spatial.transform.Rotation,scipy.spatial.transform.Rotation,reference,examples/results.py,695 873
+scipy.spatial.transform.Rotation.align_vectors,scipy.spatial.transform.Rotation.align_vectors,attribute,examples/results.py,695
+scipy.spatial.transform.Rotation.align_vectors,scipy.spatial.transform.Rotation.align_vectors,call,examples/results.py,695
+scipy.spatial.transform.Rotation.from_rotvec,scipy.spatial.transform.Rotation.from_rotvec,attribute,examples/instances.py,213
+scipy.spatial.transform.Rotation.from_rotvec,scipy.spatial.transform.Rotation.from_rotvec,call,examples/instances.py,213
+scipy.spatial.transform.Rotation.identity,scipy.spatial.transform.Rotation.identity,attribute,examples/results.py,873
+scipy.spatial.transform.Rotation.identity,scipy.spatial.transform.Rotation.identity,call,examples/results.py,873
+scipy.spatial.transform.RotationSpline,scipy.spatial.transform.RotationSpline,call,examples/instances.py,217
+scipy.spatial.transform.RotationSpline,scipy.spatial.transform.RotationSpline,import,examples/instances.py,179
+scipy.spatial.transform.RotationSpline,scipy.spatial.transform.RotationSpline,reference,examples/instances.py,217
+scipy.spatial.transform.Slerp,scipy.spatial.transform.Slerp,call,examples/instances.py,216
+scipy.spatial.transform.Slerp,scipy.spatial.transform.Slerp,import,examples/instances.py,179
+scipy.spatial.transform.Slerp,scipy.spatial.transform.Slerp,reference,examples/instances.py,216
+scipy.special,scipy.special,attribute,examples/instances.py,38
+scipy.special,scipy.special,import,examples/backends.py,101
+scipy.special,scipy.special,import,examples/native.py,20
+scipy.special,scipy.special,import,examples/results.py,764
+scipy.special,scipy.special,reference,examples/backends.py,109 115 117 120
+scipy.special,scipy.special,reference,examples/native.py,109
+scipy.special,scipy.special,reference,examples/results.py,845 847 848 849 850
+scipy.special.airy,scipy.special.airy,attribute,examples/native.py,109
+scipy.special.airy,scipy.special.airy,attribute,examples/results.py,848
+scipy.special.airy,scipy.special.airy,call,examples/native.py,109
+scipy.special.airy,scipy.special.airy,call,examples/results.py,848
+scipy.special.errstate,scipy.special.errstate,attribute,examples/instances.py,38
+scipy.special.errstate,scipy.special.errstate,call,examples/instances.py,38
+scipy.special.errstate(all='ignore'),scipy.special.errstate(all='ignore'),option,examples/instances.py,38
+scipy.special.legendre,scipy.special.legendre,attribute,examples/results.py,847
+scipy.special.legendre,scipy.special.legendre,call,examples/results.py,847
+scipy.special.multigammaln,scipy.special.multigammaln,attribute,examples/backends.py,120
+scipy.special.multigammaln,scipy.special.multigammaln,call,examples/backends.py,120
+scipy.special.polygamma,scipy.special.polygamma,attribute,examples/backends.py,115
+scipy.special.polygamma,scipy.special.polygamma,call,examples/backends.py,115
+scipy.special.roots_legendre,scipy.special.roots_legendre,attribute,examples/results.py,845
+scipy.special.roots_legendre,scipy.special.roots_legendre,call,examples/results.py,845
+scipy.special.roots_legendre(mu=True),scipy.special.roots_legendre(mu=True),option,examples/results.py,845
+scipy.special.sph_harm_y,scipy.special.sph_harm_y,attribute,examples/results.py,849 850
+scipy.special.sph_harm_y,scipy.special.sph_harm_y,call,examples/results.py,849 850
+scipy.special.sph_harm_y(diff_n=1),scipy.special.sph_harm_y(diff_n=1),option,examples/results.py,849
+scipy.special.sph_harm_y(diff_n=2),scipy.special.sph_harm_y(diff_n=2),option,examples/results.py,850
+scipy.special.yn,scipy.special.yn,attribute,examples/backends.py,117
+scipy.special.yn,scipy.special.yn,call,examples/backends.py,117
+scipy.stats,scipy.stats,import,examples/backends.py,101
+scipy.stats,scipy.stats,import,examples/conditions.py,7
+scipy.stats,scipy.stats,import,examples/instances.py,221
+scipy.stats,scipy.stats,import,examples/protocols.py,6
+scipy.stats,scipy.stats,import,examples/results.py,9
+scipy.stats,scipy.stats,reference,examples/backends.py,132 133
+scipy.stats,scipy.stats,reference,examples/conditions.py,14 15
+scipy.stats,scipy.stats,reference,examples/instances.py,226 227 229 230 232 233 234 236 237 238 239 240 243 261 265 273 283 285 286 287 288 289 292 294 295 296 297
+scipy.stats,scipy.stats,reference,examples/protocols.py,28 30 31 32 33 34 35 36 38
+scipy.stats,scipy.stats,reference,examples/results.py,62 137 139 141 142 143 145 149 150 154 156 157 161 168 173 174 184 186 190 192 193 197 539 772 773 774 775 778 779 780 781 782 783 784 785 786 799 806 808 812 814
+scipy.stats.Binomial,scipy.stats.Binomial,attribute,examples/instances.py,239
+scipy.stats.Binomial,scipy.stats.Binomial,attribute,examples/results.py,774
+scipy.stats.Binomial,scipy.stats.Binomial,call,examples/instances.py,239
+scipy.stats.BootstrapMethod,scipy.stats.BootstrapMethod,attribute,examples/instances.py,234
+scipy.stats.CensoredData,scipy.stats.CensoredData,attribute,examples/instances.py,232
+scipy.stats.CensoredData,scipy.stats.CensoredData,call,examples/instances.py,232
+scipy.stats.Covariance,scipy.stats.Covariance,attribute,examples/instances.py,233
+scipy.stats.Covariance,scipy.stats.Covariance,attribute,examples/results.py,812
+scipy.stats.Covariance.from_diagonal,scipy.stats.Covariance.from_diagonal,attribute,examples/instances.py,233
+scipy.stats.Covariance.from_diagonal,scipy.stats.Covariance.from_diagonal,attribute,examples/results.py,812
+scipy.stats.Covariance.from_diagonal,scipy.stats.Covariance.from_diagonal,call,examples/instances.py,233
+scipy.stats.Covariance.from_diagonal,scipy.stats.Covariance.from_diagonal,call,examples/results.py,812
+scipy.stats.Logistic,scipy.stats.Logistic,attribute,examples/instances.py,237
+scipy.stats.Logistic,scipy.stats.Logistic,attribute,examples/results.py,775
+scipy.stats.Logistic,scipy.stats.Logistic,call,examples/instances.py,237
+scipy.stats.Mixture,scipy.stats.Mixture,attribute,examples/instances.py,240
+scipy.stats.Mixture,scipy.stats.Mixture,attribute,examples/results.py,784
+scipy.stats.Mixture,scipy.stats.Mixture,call,examples/instances.py,240
+scipy.stats.Mixture,scipy.stats.Mixture,call,examples/results.py,784
+scipy.stats.MonteCarloMethod,scipy.stats.MonteCarloMethod,attribute,examples/instances.py,234
+scipy.stats.Normal,scipy.stats.Normal,attribute,examples/instances.py,236 240
+scipy.stats.Normal,scipy.stats.Normal,attribute,examples/results.py,772 778
+scipy.stats.Normal,scipy.stats.Normal,call,examples/instances.py,236 240
+scipy.stats.Normal,scipy.stats.Normal,call,examples/results.py,778
+scipy.stats.PermutationMethod,scipy.stats.PermutationMethod,attribute,examples/instances.py,234
+scipy.stats.Uniform,scipy.stats.Uniform,attribute,examples/instances.py,238 240
+scipy.stats.Uniform,scipy.stats.Uniform,attribute,examples/results.py,773 780 784
+scipy.stats.Uniform,scipy.stats.Uniform,call,examples/instances.py,238 240
+scipy.stats.Uniform,scipy.stats.Uniform,call,examples/results.py,780 784
+scipy.stats._result_classes,scipy.stats._result_classes,import,examples/instances.py,222
+scipy.stats._result_classes,scipy.stats._result_classes,import,examples/protocols.py,9
+scipy.stats._result_classes,scipy.stats._result_classes,reference,examples/instances.py,285 286 287 288 289 291 294 295 296 297
+scipy.stats._result_classes,scipy.stats._result_classes,reference,examples/protocols.py,30 31 32 33 34 35 36 39 41 42
+scipy.stats._result_classes.BinomTestResult,scipy.stats._result_classes.BinomTestResult,attribute,examples/instances.py,286
+scipy.stats._result_classes.BinomTestResult,scipy.stats._result_classes.BinomTestResult,attribute,examples/protocols.py,33
+scipy.stats._result_classes.DunnettResult,scipy.stats._result_classes.DunnettResult,attribute,examples/instances.py,288
+scipy.stats._result_classes.DunnettResult,scipy.stats._result_classes.DunnettResult,attribute,examples/protocols.py,36
+scipy.stats._result_classes.ECDFResult,scipy.stats._result_classes.ECDFResult,attribute,examples/instances.py,296
+scipy.stats._result_classes.ECDFResult,scipy.stats._result_classes.ECDFResult,attribute,examples/protocols.py,41
+scipy.stats._result_classes.EmpiricalDistributionFunction,scipy.stats._result_classes.EmpiricalDistributionFunction,attribute,examples/instances.py,297
+scipy.stats._result_classes.EmpiricalDistributionFunction,scipy.stats._result_classes.EmpiricalDistributionFunction,attribute,examples/protocols.py,42
+scipy.stats._result_classes.FitResult,scipy.stats._result_classes.FitResult,attribute,examples/instances.py,291
+scipy.stats._result_classes.FitResult,scipy.stats._result_classes.FitResult,attribute,examples/protocols.py,39
+scipy.stats._result_classes.OddsRatioResult,scipy.stats._result_classes.OddsRatioResult,attribute,examples/instances.py,294
+scipy.stats._result_classes.OddsRatioResult,scipy.stats._result_classes.OddsRatioResult,attribute,examples/protocols.py,31
+scipy.stats._result_classes.PearsonRResult,scipy.stats._result_classes.PearsonRResult,attribute,examples/instances.py,289
+scipy.stats._result_classes.PearsonRResult,scipy.stats._result_classes.PearsonRResult,attribute,examples/protocols.py,30
+scipy.stats._result_classes.RelativeRiskResult,scipy.stats._result_classes.RelativeRiskResult,attribute,examples/instances.py,285
+scipy.stats._result_classes.RelativeRiskResult,scipy.stats._result_classes.RelativeRiskResult,attribute,examples/protocols.py,32
+scipy.stats._result_classes.TtestResult,scipy.stats._result_classes.TtestResult,attribute,examples/instances.py,295
+scipy.stats._result_classes.TtestResult,scipy.stats._result_classes.TtestResult,attribute,examples/protocols.py,34
+scipy.stats._result_classes.TukeyHSDResult,scipy.stats._result_classes.TukeyHSDResult,attribute,examples/instances.py,287
+scipy.stats._result_classes.TukeyHSDResult,scipy.stats._result_classes.TukeyHSDResult,attribute,examples/protocols.py,35
+scipy.stats.abs,scipy.stats.abs,attribute,examples/results.py,781
+scipy.stats.abs,scipy.stats.abs,call,examples/results.py,781
+scipy.stats.anderson,scipy.stats.anderson,attribute,examples/conditions.py,14
+scipy.stats.anderson,scipy.stats.anderson,attribute,examples/results.py,141
+scipy.stats.anderson,scipy.stats.anderson,call,examples/results.py,141
+scipy.stats.anderson(method='interpolate'),scipy.stats.anderson(method='interpolate'),option,examples/results.py,141
+scipy.stats.binomtest,scipy.stats.binomtest,attribute,examples/instances.py,286
+scipy.stats.binomtest,scipy.stats.binomtest,attribute,examples/protocols.py,33
+scipy.stats.binomtest,scipy.stats.binomtest,attribute,examples/results.py,149
+scipy.stats.binomtest,scipy.stats.binomtest,call,examples/instances.py,286
+scipy.stats.binomtest,scipy.stats.binomtest,call,examples/protocols.py,33
+scipy.stats.binomtest,scipy.stats.binomtest,call,examples/results.py,149
+scipy.stats.binomtest().proportion_ci,scipy.stats.binomtest().proportion_ci,attribute,examples/results.py,149
+scipy.stats.binomtest().proportion_ci,scipy.stats.binomtest().proportion_ci,call,examples/results.py,149
+scipy.stats.bootstrap,scipy.stats.bootstrap,attribute,examples/results.py,157
+scipy.stats.bootstrap,scipy.stats.bootstrap,call,examples/results.py,157
+scipy.stats.contingency,scipy.stats.contingency,attribute,examples/instances.py,285 294
+scipy.stats.contingency,scipy.stats.contingency,attribute,examples/protocols.py,31 32
+scipy.stats.contingency.odds_ratio,scipy.stats.contingency.odds_ratio,attribute,examples/instances.py,294
+scipy.stats.contingency.odds_ratio,scipy.stats.contingency.odds_ratio,attribute,examples/protocols.py,31
+scipy.stats.contingency.odds_ratio,scipy.stats.contingency.odds_ratio,call,examples/instances.py,294
+scipy.stats.contingency.odds_ratio,scipy.stats.contingency.odds_ratio,call,examples/protocols.py,31
+scipy.stats.contingency.relative_risk,scipy.stats.contingency.relative_risk,attribute,examples/instances.py,285
+scipy.stats.contingency.relative_risk,scipy.stats.contingency.relative_risk,attribute,examples/protocols.py,32
+scipy.stats.contingency.relative_risk,scipy.stats.contingency.relative_risk,call,examples/instances.py,285
+scipy.stats.contingency.relative_risk,scipy.stats.contingency.relative_risk,call,examples/protocols.py,32
+scipy.stats.dunnett,scipy.stats.dunnett,attribute,examples/instances.py,288
+scipy.stats.dunnett,scipy.stats.dunnett,attribute,examples/protocols.py,36
+scipy.stats.dunnett,scipy.stats.dunnett,attribute,examples/results.py,156
+scipy.stats.dunnett,scipy.stats.dunnett,call,examples/instances.py,288
+scipy.stats.dunnett,scipy.stats.dunnett,call,examples/protocols.py,36
+scipy.stats.dunnett,scipy.stats.dunnett,call,examples/results.py,156
+scipy.stats.ecdf,scipy.stats.ecdf,attribute,examples/instances.py,296 297
+scipy.stats.ecdf,scipy.stats.ecdf,attribute,examples/protocols.py,28
+scipy.stats.ecdf,scipy.stats.ecdf,attribute,examples/results.py,154
+scipy.stats.ecdf,scipy.stats.ecdf,call,examples/instances.py,296 297
+scipy.stats.ecdf,scipy.stats.ecdf,call,examples/protocols.py,28
+scipy.stats.ecdf,scipy.stats.ecdf,call,examples/results.py,154
+scipy.stats.ecdf().cdf,scipy.stats.ecdf().cdf,attribute,examples/instances.py,297
+scipy.stats.ecdf().cdf,scipy.stats.ecdf().cdf,attribute,examples/protocols.py,42
+scipy.stats.ecdf().cdf,scipy.stats.ecdf().cdf,attribute,examples/results.py,154
+scipy.stats.ecdf().cdf.confidence_interval,scipy.stats.ecdf().cdf.confidence_interval,attribute,examples/results.py,154
+scipy.stats.ecdf().cdf.confidence_interval,scipy.stats.ecdf().cdf.confidence_interval,call,examples/results.py,154
+scipy.stats.exp,scipy.stats.exp,attribute,examples/results.py,779
+scipy.stats.exp,scipy.stats.exp,call,examples/results.py,779
+scipy.stats.fit,scipy.stats.fit,attribute,examples/instances.py,292
+scipy.stats.fit,scipy.stats.fit,attribute,examples/protocols.py,38
+scipy.stats.fit,scipy.stats.fit,attribute,examples/results.py,186
+scipy.stats.fit,scipy.stats.fit,call,examples/instances.py,292
+scipy.stats.fit,scipy.stats.fit,call,examples/protocols.py,38
+scipy.stats.fit,scipy.stats.fit,call,examples/results.py,186
+scipy.stats.gamma,scipy.stats.gamma,attribute,examples/results.py,786
+scipy.stats.gaussian_kde,scipy.stats.gaussian_kde,attribute,examples/instances.py,243
+scipy.stats.gaussian_kde,scipy.stats.gaussian_kde,attribute,examples/results.py,808
+scipy.stats.gaussian_kde,scipy.stats.gaussian_kde,call,examples/instances.py,243
+scipy.stats.gaussian_kde,scipy.stats.gaussian_kde,call,examples/results.py,808
+scipy.stats.goodness_of_fit,scipy.stats.goodness_of_fit,attribute,examples/results.py,190
+scipy.stats.goodness_of_fit,scipy.stats.goodness_of_fit,call,examples/results.py,190
+scipy.stats.log,scipy.stats.log,attribute,examples/results.py,780
+scipy.stats.log,scipy.stats.log,call,examples/results.py,780
+scipy.stats.make_distribution,scipy.stats.make_distribution,attribute,examples/results.py,785 786 799
+scipy.stats.make_distribution,scipy.stats.make_distribution,call,examples/results.py,785 786 799
+scipy.stats.mannwhitneyu,scipy.stats.mannwhitneyu,attribute,examples/conditions.py,15
+scipy.stats.mannwhitneyu,scipy.stats.mannwhitneyu,attribute,examples/results.py,142
+scipy.stats.mannwhitneyu,scipy.stats.mannwhitneyu,call,examples/results.py,142
+scipy.stats.mannwhitneyu(method='asymptotic'),scipy.stats.mannwhitneyu(method='asymptotic'),option,examples/results.py,142
+scipy.stats.monte_carlo_test,scipy.stats.monte_carlo_test,attribute,examples/results.py,168
+scipy.stats.monte_carlo_test,scipy.stats.monte_carlo_test,call,examples/results.py,168
+scipy.stats.mstats,scipy.stats.mstats,attribute,examples/results.py,197
+scipy.stats.mstats,scipy.stats.mstats,reference,examples/results.py,223
+scipy.stats.multiscale_graphcorr,scipy.stats.multiscale_graphcorr,attribute,examples/results.py,184
+scipy.stats.multiscale_graphcorr,scipy.stats.multiscale_graphcorr,call,examples/results.py,184
+scipy.stats.norm,scipy.stats.norm,attribute,examples/instances.py,261 265 273 283 292
+scipy.stats.norm,scipy.stats.norm,attribute,examples/protocols.py,38
+scipy.stats.norm,scipy.stats.norm,attribute,examples/results.py,62 186 190 193 785 806
+scipy.stats.norm,scipy.stats.norm,call,examples/instances.py,261 265 273 283
+scipy.stats.norm,scipy.stats.norm,call,examples/results.py,62 193 806
+scipy.stats.norm(),scipy.stats.norm(),reference,examples/results.py,87 89 105
+scipy.stats.norm().cdf,scipy.stats.norm().cdf,attribute,examples/results.py,87 89 105
+scipy.stats.order_statistic,scipy.stats.order_statistic,attribute,examples/results.py,783
+scipy.stats.order_statistic,scipy.stats.order_statistic,call,examples/results.py,783
+scipy.stats.pearsonr,scipy.stats.pearsonr,attribute,examples/instances.py,289
+scipy.stats.pearsonr,scipy.stats.pearsonr,attribute,examples/protocols.py,30
+scipy.stats.pearsonr,scipy.stats.pearsonr,call,examples/instances.py,289
+scipy.stats.pearsonr,scipy.stats.pearsonr,call,examples/protocols.py,30
+scipy.stats.permutation_test,scipy.stats.permutation_test,attribute,examples/results.py,161
+scipy.stats.permutation_test,scipy.stats.permutation_test,call,examples/results.py,161
+scipy.stats.power,scipy.stats.power,attribute,examples/results.py,173
+scipy.stats.power,scipy.stats.power,call,examples/results.py,173
+scipy.stats.qmc,scipy.stats.qmc,attribute,examples/results.py,539 814
+scipy.stats.qmc,scipy.stats.qmc,import,examples/instances.py,223
+scipy.stats.qmc,scipy.stats.qmc,reference,examples/instances.py,244 245 247 248
+scipy.stats.qmc.Halton,scipy.stats.qmc.Halton,attribute,examples/instances.py,244 245
+scipy.stats.qmc.Halton,scipy.stats.qmc.Halton,attribute,examples/results.py,539
+scipy.stats.qmc.Halton,scipy.stats.qmc.Halton,call,examples/instances.py,244
+scipy.stats.qmc.Halton,scipy.stats.qmc.Halton,call,examples/results.py,539
+scipy.stats.qmc.LatinHypercube,scipy.stats.qmc.LatinHypercube,attribute,examples/instances.py,245
+scipy.stats.qmc.MultinomialQMC,scipy.stats.qmc.MultinomialQMC,attribute,examples/instances.py,247
+scipy.stats.qmc.MultinomialQMC,scipy.stats.qmc.MultinomialQMC,call,examples/instances.py,247
+scipy.stats.qmc.MultivariateNormalQMC,scipy.stats.qmc.MultivariateNormalQMC,attribute,examples/instances.py,248
+scipy.stats.qmc.MultivariateNormalQMC,scipy.stats.qmc.MultivariateNormalQMC,call,examples/instances.py,248
+scipy.stats.qmc.PoissonDisk,scipy.stats.qmc.PoissonDisk,attribute,examples/instances.py,245
+scipy.stats.qmc.QMCEngine,scipy.stats.qmc.QMCEngine,attribute,examples/instances.py,244
+scipy.stats.qmc.Sobol,scipy.stats.qmc.Sobol,attribute,examples/instances.py,245
+scipy.stats.qmc.Sobol,scipy.stats.qmc.Sobol,attribute,examples/results.py,814
+scipy.stats.qmc.Sobol,scipy.stats.qmc.Sobol,call,examples/results.py,814
+scipy.stats.rv_continuous,scipy.stats.rv_continuous,attribute,examples/instances.py,226
+scipy.stats.rv_continuous,scipy.stats.rv_continuous,call,examples/instances.py,226
+scipy.stats.rv_discrete,scipy.stats.rv_discrete,attribute,examples/instances.py,227
+scipy.stats.rv_discrete,scipy.stats.rv_discrete,call,examples/instances.py,227
+scipy.stats.rv_histogram,scipy.stats.rv_histogram,attribute,examples/instances.py,229 230
+scipy.stats.rv_histogram,scipy.stats.rv_histogram,call,examples/instances.py,230
+scipy.stats.sampling,scipy.stats.sampling,import,examples/instances.py,224
+scipy.stats.sampling,scipy.stats.sampling,import,examples/results.py,767
+scipy.stats.sampling,scipy.stats.sampling,reference,examples/instances.py,260 261 264 265 268 269 272 273 276 277 279 282 283
+scipy.stats.sampling,scipy.stats.sampling,reference,examples/results.py,806
+scipy.stats.sampling.DiscreteAliasUrn,scipy.stats.sampling.DiscreteAliasUrn,attribute,examples/instances.py,279
+scipy.stats.sampling.DiscreteGuideTable,scipy.stats.sampling.DiscreteGuideTable,attribute,examples/instances.py,279
+scipy.stats.sampling.FastGeneratorInversion,scipy.stats.sampling.FastGeneratorInversion,attribute,examples/instances.py,282 283
+scipy.stats.sampling.FastGeneratorInversion,scipy.stats.sampling.FastGeneratorInversion,attribute,examples/results.py,806
+scipy.stats.sampling.FastGeneratorInversion,scipy.stats.sampling.FastGeneratorInversion,call,examples/instances.py,283
+scipy.stats.sampling.FastGeneratorInversion,scipy.stats.sampling.FastGeneratorInversion,call,examples/results.py,806
+scipy.stats.sampling.NumericalInverseHermite,scipy.stats.sampling.NumericalInverseHermite,attribute,examples/instances.py,260 261
+scipy.stats.sampling.NumericalInverseHermite,scipy.stats.sampling.NumericalInverseHermite,call,examples/instances.py,261
+scipy.stats.sampling.NumericalInversePolynomial,scipy.stats.sampling.NumericalInversePolynomial,attribute,examples/instances.py,264 265
+scipy.stats.sampling.NumericalInversePolynomial,scipy.stats.sampling.NumericalInversePolynomial,call,examples/instances.py,265
+scipy.stats.sampling.RatioUniforms,scipy.stats.sampling.RatioUniforms,attribute,examples/instances.py,276 277
+scipy.stats.sampling.RatioUniforms,scipy.stats.sampling.RatioUniforms,call,examples/instances.py,277
+scipy.stats.sampling.SimpleRatioUniforms,scipy.stats.sampling.SimpleRatioUniforms,attribute,examples/instances.py,272 273
+scipy.stats.sampling.SimpleRatioUniforms,scipy.stats.sampling.SimpleRatioUniforms,call,examples/instances.py,273
+scipy.stats.sampling.TransformedDensityRejection,scipy.stats.sampling.TransformedDensityRejection,attribute,examples/instances.py,268 269
+scipy.stats.sampling.TransformedDensityRejection,scipy.stats.sampling.TransformedDensityRejection,call,examples/instances.py,269
+scipy.stats.sobol_indices,scipy.stats.sobol_indices,attribute,examples/results.py,192
+scipy.stats.sobol_indices,scipy.stats.sobol_indices,call,examples/results.py,192
+scipy.stats.sobol_indices().bootstrap,scipy.stats.sobol_indices().bootstrap,attribute,examples/results.py,196
+scipy.stats.sobol_indices().bootstrap,scipy.stats.sobol_indices().bootstrap,call,examples/results.py,196
+scipy.stats.truncate,scipy.stats.truncate,attribute,examples/results.py,782
+scipy.stats.truncate,scipy.stats.truncate,call,examples/results.py,782
+scipy.stats.ttest_1samp,scipy.stats.ttest_1samp,attribute,examples/backends.py,133
+scipy.stats.ttest_1samp,scipy.stats.ttest_1samp,attribute,examples/results.py,174
+scipy.stats.ttest_1samp,scipy.stats.ttest_1samp,call,examples/backends.py,133
+scipy.stats.ttest_1samp,scipy.stats.ttest_1samp,call,examples/results.py,174
+scipy.stats.ttest_1samp().pvalue,scipy.stats.ttest_1samp().pvalue,attribute,examples/results.py,174
+scipy.stats.ttest_1samp().statistic,scipy.stats.ttest_1samp().statistic,attribute,examples/backends.py,133
+scipy.stats.ttest_ind,scipy.stats.ttest_ind,attribute,examples/instances.py,295
+scipy.stats.ttest_ind,scipy.stats.ttest_ind,attribute,examples/protocols.py,34
+scipy.stats.ttest_ind,scipy.stats.ttest_ind,attribute,examples/results.py,150
+scipy.stats.ttest_ind,scipy.stats.ttest_ind,call,examples/instances.py,295
+scipy.stats.ttest_ind,scipy.stats.ttest_ind,call,examples/protocols.py,34
+scipy.stats.ttest_ind,scipy.stats.ttest_ind,call,examples/results.py,150
+scipy.stats.tukey_hsd,scipy.stats.tukey_hsd,attribute,examples/instances.py,287
+scipy.stats.tukey_hsd,scipy.stats.tukey_hsd,attribute,examples/protocols.py,35
+scipy.stats.tukey_hsd,scipy.stats.tukey_hsd,call,examples/instances.py,287
+scipy.stats.tukey_hsd,scipy.stats.tukey_hsd,call,examples/protocols.py,35
+scipy.stats.uniform,scipy.stats.uniform,attribute,examples/results.py,193
+scipy.stats.uniform,scipy.stats.uniform,call,examples/results.py,193
+scipy.stats.wilcoxon,scipy.stats.wilcoxon,attribute,examples/results.py,143
+scipy.stats.wilcoxon,scipy.stats.wilcoxon,call,examples/results.py,143
+scipy.stats.wilcoxon(method='asymptotic'),scipy.stats.wilcoxon(method='asymptotic'),option,examples/results.py,143
+scipy.stats.zscore,scipy.stats.zscore,attribute,examples/backends.py,132
+scipy.stats.zscore,scipy.stats.zscore,call,examples/backends.py,132

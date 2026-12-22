@@ -1,0 +1,79 @@
+# Discrete Fourier transforms (scipy.fft)
+
+[All topics](../README.md) · [`scipy`](main_namespace.md#scipy) · [SciPy reference](https://docs.scipy.org/doc/scipy-1.18.0/reference/fft.html) · [Audit guide](../guide.md)
+
+Fix transform sign, lengths and normalization before comparing with a direct sum. Exercise real and complex storage, workers and backend selection.
+
+[Import paths](#section-import-paths) · [Fast Fourier Transforms (FFTs)](#section-fast-fourier-transforms-ffts) · [Discrete Sin and Cosine Transforms (DST and DCT)](#section-discrete-sin-and-cosine-transforms-dst-and-dct) · [Fast Hankel Transforms](#section-fast-hankel-transforms) · [Helper functions](#section-helper-functions) · [Backend control](#section-backend-control)
+
+<a id="section-import-paths"></a>
+
+## Import paths
+
+- [ ] <a id="fft"></a>[`scipy.fft`](https://docs.scipy.org/doc/scipy-1.18.0/reference/fft.html#module-scipy.fft)
+
+<a id="section-fast-fourier-transforms-ffts"></a>
+
+## Fast Fourier Transforms (FFTs)
+
+- [ ] <a id="fft-fft"></a>[`scipy.fft.fft`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.fft.html#scipy.fft.fft) Compare with a direct Fourier sum for each normalization, axis and requested length. [Backend examples](../interfaces/backend-cases.md#fft-fft-array-api-strict-cpu-standard) · [Array API](../interfaces/dispatch.md#fft-fft-array-api) · [Options](../interfaces/modes/fft.md#fft-fft-norm-backward)
+- [ ] <a id="fft-ifft"></a>[`scipy.fft.ifft`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.ifft.html#scipy.fft.ifft) Compare with a direct Fourier sum for each normalization, axis and requested length. [Array API](../interfaces/dispatch.md#fft-ifft-array-api) · [Options](../interfaces/modes/fft.md#fft-ifft-norm-backward)
+- [ ] <a id="fft-fft2"></a>[`scipy.fft.fft2`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.fft2.html#scipy.fft.fft2) Factor the transform into axis passes and check padding, truncation and inverse scaling. [Array API](../interfaces/dispatch.md#fft-fft2-array-api) · [Options](../interfaces/modes/fft.md#fft-fft2-norm-backward)
+- [ ] <a id="fft-ifft2"></a>[`scipy.fft.ifft2`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.ifft2.html#scipy.fft.ifft2) Factor the transform into axis passes and check padding, truncation and inverse scaling. [Array API](../interfaces/dispatch.md#fft-ifft2-array-api) · [Options](../interfaces/modes/fft.md#fft-ifft2-norm-backward)
+- [ ] <a id="fft-fftn"></a>[`scipy.fft.fftn`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.fftn.html#scipy.fft.fftn) Factor the transform into axis passes and check padding, truncation and inverse scaling. [Array API](../interfaces/dispatch.md#fft-fftn-array-api) · [Options](../interfaces/modes/fft.md#fft-fftn-norm-backward)
+- [ ] <a id="fft-ifftn"></a>[`scipy.fft.ifftn`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.ifftn.html#scipy.fft.ifftn) Factor the transform into axis passes and check padding, truncation and inverse scaling. [Array API](../interfaces/dispatch.md#fft-ifftn-array-api) · [Options](../interfaces/modes/fft.md#fft-ifftn-norm-backward)
+- [ ] <a id="fft-rfft"></a>[`scipy.fft.rfft`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.rfft.html#scipy.fft.rfft) Compare with the nonredundant part of the complex transform. Check odd lengths and the Nyquist bin. [Array API](../interfaces/dispatch.md#fft-rfft-array-api) · [Options](../interfaces/modes/fft.md#fft-rfft-norm-backward)
+- [ ] <a id="fft-irfft"></a>[`scipy.fft.irfft`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.irfft.html#scipy.fft.irfft) Reconstruct the conjugate spectrum for explicit odd and even output sizes. [Array API](../interfaces/dispatch.md#fft-irfft-array-api) · [Options](../interfaces/modes/fft.md#fft-irfft-norm-backward)
+- [ ] <a id="fft-rfft2"></a>[`scipy.fft.rfft2`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.rfft2.html#scipy.fft.rfft2) Compare with the nonredundant part of the complex transform. Check odd lengths and the Nyquist bin. [Array API](../interfaces/dispatch.md#fft-rfft2-array-api) · [Options](../interfaces/modes/fft.md#fft-rfft2-norm-backward)
+- [ ] <a id="fft-irfft2"></a>[`scipy.fft.irfft2`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.irfft2.html#scipy.fft.irfft2) Reconstruct the conjugate spectrum for explicit odd and even output sizes. [Array API](../interfaces/dispatch.md#fft-irfft2-array-api) · [Options](../interfaces/modes/fft.md#fft-irfft2-norm-backward)
+- [ ] <a id="fft-rfftn"></a>[`scipy.fft.rfftn`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.rfftn.html#scipy.fft.rfftn) Compare with the nonredundant part of the complex transform. Check odd lengths and the Nyquist bin. [Array API](../interfaces/dispatch.md#fft-rfftn-array-api) · [Options](../interfaces/modes/fft.md#fft-rfftn-norm-backward)
+- [ ] <a id="fft-irfftn"></a>[`scipy.fft.irfftn`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.irfftn.html#scipy.fft.irfftn) Reconstruct the conjugate spectrum for explicit odd and even output sizes. [Array API](../interfaces/dispatch.md#fft-irfftn-array-api) · [Options](../interfaces/modes/fft.md#fft-irfftn-norm-backward)
+- [ ] <a id="fft-hfft"></a>[`scipy.fft.hfft`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.hfft.html#scipy.fft.hfft) Supply Hermitian input on the transformed axes and check the real spectrum. [Array API](../interfaces/dispatch.md#fft-hfft-array-api) · [Options](../interfaces/modes/fft.md#fft-hfft-norm-backward)
+- [ ] <a id="fft-ihfft"></a>[`scipy.fft.ihfft`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.ihfft.html#scipy.fft.ihfft) Verify Hermitian symmetry and the inverse transform with the original axis lengths. [Array API](../interfaces/dispatch.md#fft-ihfft-array-api) · [Options](../interfaces/modes/fft.md#fft-ihfft-norm-backward)
+- [ ] <a id="fft-hfft2"></a>[`scipy.fft.hfft2`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.hfft2.html#scipy.fft.hfft2) Supply Hermitian input on the transformed axes and check the real spectrum. [Array API](../interfaces/dispatch.md#fft-hfft2-array-api) · [Options](../interfaces/modes/fft.md#fft-hfft2-norm-backward)
+- [ ] <a id="fft-ihfft2"></a>[`scipy.fft.ihfft2`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.ihfft2.html#scipy.fft.ihfft2) Verify Hermitian symmetry and the inverse transform with the original axis lengths. [Array API](../interfaces/dispatch.md#fft-ihfft2-array-api) · [Options](../interfaces/modes/fft.md#fft-ihfft2-norm-backward)
+- [ ] <a id="fft-hfftn"></a>[`scipy.fft.hfftn`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.hfftn.html#scipy.fft.hfftn) Supply Hermitian input on the transformed axes and check the real spectrum. [Array API](../interfaces/dispatch.md#fft-hfftn-array-api) · [Options](../interfaces/modes/fft.md#fft-hfftn-norm-backward)
+- [ ] <a id="fft-ihfftn"></a>[`scipy.fft.ihfftn`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.ihfftn.html#scipy.fft.ihfftn) Verify Hermitian symmetry and the inverse transform with the original axis lengths. [Array API](../interfaces/dispatch.md#fft-ihfftn-array-api) · [Options](../interfaces/modes/fft.md#fft-ihfftn-norm-backward)
+
+<a id="section-discrete-sin-and-cosine-transforms-dst-and-dct"></a>
+
+## Discrete Sin and Cosine Transforms (DST and DCT)
+
+- [ ] <a id="fft-dct"></a>[`scipy.fft.dct`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.dct.html#scipy.fft.dct) Compare the cosine basis and endpoint scaling for each type, including orthogonalization. [Array API](../interfaces/dispatch.md#fft-dct-array-api) · [Options](../interfaces/modes/fft.md#fft-dct-norm-backward)
+- [ ] <a id="fft-idct"></a>[`scipy.fft.idct`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.idct.html#scipy.fft.idct) Compare the cosine basis and endpoint scaling for each type, including orthogonalization. [Array API](../interfaces/dispatch.md#fft-idct-array-api) · [Options](../interfaces/modes/fft.md#fft-idct-norm-backward)
+- [ ] <a id="fft-dctn"></a>[`scipy.fft.dctn`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.dctn.html#scipy.fft.dctn) Compare the cosine basis and endpoint scaling for each type, including orthogonalization. [Array API](../interfaces/dispatch.md#fft-dctn-array-api) · [Options](../interfaces/modes/fft.md#fft-dctn-norm-backward)
+- [ ] <a id="fft-idctn"></a>[`scipy.fft.idctn`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.idctn.html#scipy.fft.idctn) Compare the cosine basis and endpoint scaling for each type, including orthogonalization. [Array API](../interfaces/dispatch.md#fft-idctn-array-api) · [Options](../interfaces/modes/fft.md#fft-idctn-norm-backward)
+- [ ] <a id="fft-dst"></a>[`scipy.fft.dst`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.dst.html#scipy.fft.dst) Compare the sine basis, boundary extension and inverse scaling across types. [Array API](../interfaces/dispatch.md#fft-dst-array-api) · [Options](../interfaces/modes/fft.md#fft-dst-norm-backward)
+- [ ] <a id="fft-idst"></a>[`scipy.fft.idst`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.idst.html#scipy.fft.idst) Compare the sine basis, boundary extension and inverse scaling across types. [Array API](../interfaces/dispatch.md#fft-idst-array-api) · [Options](../interfaces/modes/fft.md#fft-idst-norm-backward)
+- [ ] <a id="fft-dstn"></a>[`scipy.fft.dstn`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.dstn.html#scipy.fft.dstn) Compare the sine basis, boundary extension and inverse scaling across types. [Array API](../interfaces/dispatch.md#fft-dstn-array-api) · [Options](../interfaces/modes/fft.md#fft-dstn-norm-backward)
+- [ ] <a id="fft-idstn"></a>[`scipy.fft.idstn`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.idstn.html#scipy.fft.idstn) Compare the sine basis, boundary extension and inverse scaling across types. [Array API](../interfaces/dispatch.md#fft-idstn-array-api) · [Options](../interfaces/modes/fft.md#fft-idstn-norm-backward)
+
+<a id="section-fast-hankel-transforms"></a>
+
+## Fast Hankel Transforms
+
+- [ ] <a id="fft-fht"></a>[`scipy.fft.fht`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.fht.html#scipy.fft.fht) Check logarithmic grid pairing, bias and reversal using a known Hankel pair. [Array API](../interfaces/dispatch.md#fft-fht-array-api)
+- [ ] <a id="fft-ifht"></a>[`scipy.fft.ifht`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.ifht.html#scipy.fft.ifht) Check logarithmic grid pairing, bias and reversal using a known Hankel pair. [Array API](../interfaces/dispatch.md#fft-ifht-array-api)
+
+<a id="section-helper-functions"></a>
+
+## Helper functions
+
+- [ ] <a id="fft-fftshift"></a>[`scipy.fft.fftshift`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.fftshift.html#scipy.fft.fftshift) Track the zero bin and verify inverse permutations for odd lengths and selected axes. [Array API](../interfaces/dispatch.md#fft-fftshift-array-api)
+- [ ] <a id="fft-ifftshift"></a>[`scipy.fft.ifftshift`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.ifftshift.html#scipy.fft.ifftshift) Track the zero bin and verify inverse permutations for odd lengths and selected axes. [Array API](../interfaces/dispatch.md#fft-ifftshift-array-api)
+- [ ] <a id="fft-fftfreq"></a>[`scipy.fft.fftfreq`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.fftfreq.html#scipy.fft.fftfreq) Derive bin centers from sample spacing. Check the sign and inclusion of the Nyquist frequency. [Array API](../interfaces/dispatch.md#fft-fftfreq-array-api)
+- [ ] <a id="fft-rfftfreq"></a>[`scipy.fft.rfftfreq`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.rfftfreq.html#scipy.fft.rfftfreq) Derive bin centers from sample spacing. Check the sign and inclusion of the Nyquist frequency. [Array API](../interfaces/dispatch.md#fft-rfftfreq-array-api)
+- [ ] <a id="fft-fhtoffset"></a>[`scipy.fft.fhtoffset`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.fhtoffset.html#scipy.fft.fhtoffset) Check the low-ringing condition as the initial offset crosses a grid step. [Array API](../interfaces/dispatch.md#fft-fhtoffset-array-api)
+- [ ] <a id="fft-next-fast-len"></a>[`scipy.fft.next_fast_len`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.next_fast_len.html#scipy.fft.next_fast_len) Verify the bound relative to the requested size, including targets already supported by the backend. [Array API](../interfaces/dispatch.md#fft-next-fast-len-array-api)
+- [ ] <a id="fft-prev-fast-len"></a>[`scipy.fft.prev_fast_len`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.prev_fast_len.html#scipy.fft.prev_fast_len) Verify the bound relative to the requested size, including targets already supported by the backend. [Array API](../interfaces/dispatch.md#fft-prev-fast-len-array-api)
+- [ ] <a id="fft-set-workers"></a>[`scipy.fft.set_workers`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.set_workers.html#scipy.fft.set_workers) Trace the effective worker count inside nested contexts and after an exception. [Array API](../interfaces/dispatch.md#fft-set-workers-array-api)
+- [ ] <a id="fft-get-workers"></a>[`scipy.fft.get_workers`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.get_workers.html#scipy.fft.get_workers) Trace the effective worker count inside nested contexts and after an exception. [Array API](../interfaces/dispatch.md#fft-get-workers-array-api)
+
+<a id="section-backend-control"></a>
+
+## Backend control
+
+- [ ] <a id="fft-set-backend"></a>[`scipy.fft.set_backend`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.set_backend.html#scipy.fft.set_backend) Exercise coercion, exclusive dispatch, fallback and restoration of a nested backend. [Array API](../interfaces/dispatch.md#fft-set-backend-array-api) · [Options](../interfaces/modes/fft.md#fft-set-backend-backend-scipy) · [Protocols](../interfaces/protocols.md#fft-set-backend-backend-ua-domain)
+- [ ] <a id="fft-skip-backend"></a>[`scipy.fft.skip_backend`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.skip_backend.html#scipy.fft.skip_backend) Confirm that the skipped backend is bypassed only within the intended context. [Array API](../interfaces/dispatch.md#fft-skip-backend-array-api) · [Options](../interfaces/modes/fft.md#fft-skip-backend-backend-scipy) · [Protocols](../interfaces/protocols.md#fft-skip-backend-backend-ua-domain)
+- [ ] <a id="fft-set-global-backend"></a>[`scipy.fft.set_global_backend`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.set_global_backend.html#scipy.fft.set_global_backend) Follow dispatch priority and fallback when a backend returns `NotImplemented`. [Array API](../interfaces/dispatch.md#fft-set-global-backend-array-api) · [Options](../interfaces/modes/fft.md#fft-set-global-backend-backend-scipy) · [Protocols](../interfaces/protocols.md#fft-set-global-backend-backend-ua-domain)
+- [ ] <a id="fft-register-backend"></a>[`scipy.fft.register_backend`](https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.fft.register_backend.html#scipy.fft.register_backend) Follow dispatch priority and fallback when a backend returns `NotImplemented`. [Array API](../interfaces/dispatch.md#fft-register-backend-array-api) · [Options](../interfaces/modes/fft.md#fft-register-backend-backend-scipy) · [Protocols](../interfaces/protocols.md#fft-register-backend-backend-ua-domain)

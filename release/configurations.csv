@@ -1,0 +1,4 @@
+profile,configuration,facts_sha256
+array-api,SCIPY_ARRAY_API=1,06af3ab088f5b7d3cb3985469719b7549ad494a124e579d3b4078ad6d415f7d3
+ilp64,"ILP64 only, no Fortran, Pythran disabled",239fd47fd02702f4636dc799aa0bb53da94895c918666b1eb06ab8dc023255f2
+mixed,"ILP64 and LP64, Cython LP64",86a9bbd99db1e83650137a38b0b1610dfa24bd7b2d42933d32929e02b0656610

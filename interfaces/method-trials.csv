@@ -1,0 +1,5 @@
+contract,symbol,parameter,value,field,outcome,source,reference
+scipy.stats.anderson(method='interpolate'),scipy.stats.anderson,method,interpolate,pvalue,present,scipy/stats/_morestats.py#L2609,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.anderson.html#scipy.stats.anderson
+scipy.stats.anderson(method='interpolated'),scipy.stats.anderson,method,interpolated,pvalue,ValueError,scipy/stats/_morestats.py#L2390,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.anderson.html#scipy.stats.anderson
+scipy.stats.mannwhitneyu(method='approx'),scipy.stats.mannwhitneyu,method,approx,zstatistic,ValueError,scipy/stats/_mannwhitneyu.py#L309,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.mannwhitneyu.html#scipy.stats.mannwhitneyu
+scipy.stats.mannwhitneyu(method='asymptotic'),scipy.stats.mannwhitneyu,method,asymptotic,zstatistic,present,scipy/stats/_mannwhitneyu.py#L207,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.mannwhitneyu.html#scipy.stats.mannwhitneyu

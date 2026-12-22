@@ -1,0 +1,11 @@
+option,type,default,choices,purpose,source,scope
+_without-fortran,boolean,false,true false,Build without the Fortran compiler or ODR,meson.options#L32,exposed
+blas,string,'openblas',,BLAS provider,meson.options#L1,documented
+blas-symbol-suffix,string,'auto',,BLAS and LAPACK symbol names,meson.options#L16,documented
+cython-blas-abi,combo,'auto',auto lp64 ilp64,Cython and low-level linear algebra ABI,meson.options#L10,documented
+lapack,string,'openblas',,LAPACK provider,meson.options#L3,documented
+mkl-threading,string,'auto',,MKL threading library,meson.options#L18,documented
+use-g77-abi,boolean,false,true false,Fortran compatibility wrappers,meson.options#L20,documented
+use-ilp64,boolean,false,true false,BLAS and LAPACK integer width,meson.options#L8,documented
+use-pythran,boolean,true,true false,Pythran compilation or fallback,meson.options#L24,documented
+use-system-libraries,array,['none'],none all auto boost.math qhull,System dependencies for subprojects,meson.options#L28,documented

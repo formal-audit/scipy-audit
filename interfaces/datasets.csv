@@ -1,0 +1,4 @@
+contract,symbol,filename,sha256,url,source
+scipy.datasets.ascent [ascent.dat],scipy.datasets.ascent,ascent.dat,03ce124c1afc880f87b55f6b061110e2e1e939679184f5614e38dacc6c1957e2,https://raw.githubusercontent.com/scipy/dataset-ascent/main/ascent.dat,scipy/datasets/_registry.py#L9
+scipy.datasets.electrocardiogram [ecg.dat],scipy.datasets.electrocardiogram,ecg.dat,f20ad3365fb9b7f845d0e5c48b6fe67081377ee466c3a220b7f69f35c8958baf,https://raw.githubusercontent.com/scipy/dataset-ecg/main/ecg.dat,scipy/datasets/_registry.py#L10
+scipy.datasets.face [face.dat],scipy.datasets.face,face.dat,9d8b0b4d081313e2b485748c770472e5a95ed1738146883d84c7030493e82886,https://raw.githubusercontent.com/scipy/dataset-face/main/face.dat,scipy/datasets/_registry.py#L11

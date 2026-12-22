@@ -1,0 +1,158 @@
+module,topic,scope,origin,page,reference,source
+scipy,The main SciPy namespace,public,api module reference,reference/main_namespace.md,https://docs.scipy.org/doc/scipy-1.18.0/index.html#module-scipy,scipy/__init__.py#L1
+scipy.cluster,Clustering package (scipy.cluster),public,api dir export module module-list reference,reference/cluster.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/cluster.html#module-scipy.cluster,scipy/cluster/__init__.py#L1
+scipy.cluster.vq,K-means clustering and vector quantization (scipy.cluster.vq),public,api dir export module module-list reference,reference/cluster.vq.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/cluster.vq.html#module-scipy.cluster.vq,scipy/cluster/vq/__init__.py#L1
+scipy.cluster.hierarchy,Hierarchical clustering (scipy.cluster.hierarchy),public,api dir export module module-list reference,reference/cluster.hierarchy.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/cluster.hierarchy.html#module-scipy.cluster.hierarchy,scipy/cluster/hierarchy/__init__.py#L1
+scipy.constants,Constants (scipy.constants),public,api dir export module module-list reference,reference/constants.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/constants.html#module-scipy.constants,scipy/constants/__init__.py#L1
+scipy.datasets,Datasets (scipy.datasets),public,api dir export module module-list reference,reference/datasets.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/datasets.html#module-scipy.datasets,scipy/datasets/__init__.py#L1
+scipy.differentiate,Finite Difference Differentiation (scipy.differentiate),public,api dir export module module-list reference,reference/differentiate.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/differentiate.html#module-scipy.differentiate,scipy/differentiate/__init__.py#L1
+scipy.fft,Discrete Fourier transforms (scipy.fft),public,api dir export module module-list reference,reference/fft.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/fft.html#module-scipy.fft,scipy/fft/__init__.py#L1
+scipy.fftpack,Legacy discrete Fourier transforms (scipy.fftpack),public,api dir export module module-list reference,reference/fftpack.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/fftpack.html#module-scipy.fftpack,scipy/fftpack/__init__.py#L1
+scipy.integrate,Integration and ODEs (scipy.integrate),public,api dir export module module-list reference,reference/integrate.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/integrate.html#module-scipy.integrate,scipy/integrate/__init__.py#L1
+scipy.interpolate,Interpolation (scipy.interpolate),public,api dir export module module-list reference,reference/interpolate.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/interpolate.html#module-scipy.interpolate,scipy/interpolate/__init__.py#L1
+scipy.io,Input and output (scipy.io),public,api dir export module module-list reference,reference/io.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/io.html#module-scipy.io,scipy/io/__init__.py#L1
+scipy.io.arff,Input and output (scipy.io),public,api dir export module module-list reference,reference/io.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/io.html#module-scipy.io.arff,scipy/io/arff/__init__.py#L1
+scipy.io.matlab,MATLAB® file utilities (scipy.io.matlab),public,api dir export module module-list reference,reference/io.matlab.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/io.matlab.html#module-scipy.io.matlab,scipy/io/matlab/__init__.py#L1
+scipy.io.wavfile,Input and output (scipy.io),public,api dir export module module-list reference,reference/io.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/io.html#module-scipy.io.wavfile,scipy/io/wavfile.py#L1
+scipy.linalg,Linear algebra (scipy.linalg),public,api dir export module module-list reference,reference/linalg.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/linalg.html#module-scipy.linalg,scipy/linalg/__init__.py#L1
+scipy.linalg.blas,Low-level BLAS functions (scipy.linalg.blas),public,api dir export module module-list reference,reference/linalg.blas.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/linalg.blas.html#module-scipy.linalg.blas,scipy/linalg/blas.py#L1
+scipy.linalg.cython_blas,BLAS Functions for Cython,public,api dir export module module-list reference,reference/linalg.cython_blas.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/linalg.cython_blas.html#module-scipy.linalg.cython_blas,scipy/linalg/_generate_pyx.py#L4
+scipy.linalg.lapack,Low-level LAPACK functions (scipy.linalg.lapack),public,api dir export module module-list reference,reference/linalg.lapack.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/linalg.lapack.html#module-scipy.linalg.lapack,scipy/linalg/lapack.py#L1
+scipy.linalg.cython_lapack,LAPACK functions for Cython,public,api dir export module module-list reference,reference/linalg.cython_lapack.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/linalg.cython_lapack.html#module-scipy.linalg.cython_lapack,scipy/linalg/_generate_pyx.py#L5
+scipy.linalg.interpolative,Interpolative matrix decomposition (scipy.linalg.interpolative),public,api dir module module-list reference,reference/linalg.interpolative.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/linalg.interpolative.html#module-scipy.linalg.interpolative,scipy/linalg/interpolative.py#L1
+scipy.ndimage,Multidimensional image processing (scipy.ndimage),public,api dir export module module-list reference,reference/ndimage.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/ndimage.html#module-scipy.ndimage,scipy/ndimage/__init__.py#L1
+scipy.odr,Orthogonal distance regression (scipy.odr),public,api module module-list reference,reference/odr.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/odr.html#module-scipy.odr,scipy/odr/__init__.py#L1
+scipy.optimize,Optimization and root finding (scipy.optimize),public,api dir export module module-list reference,reference/optimize.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.html#module-scipy.optimize,scipy/optimize/__init__.py#L1
+scipy.optimize.cython_optimize,Cython optimize root finding API,public,api dir module reference,reference/optimize.cython_optimize.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.cython_optimize.html#module-scipy.optimize.cython_optimize,scipy/optimize/cython_optimize/__init__.py#L1
+scipy.optimize.elementwise,Elementwise Scalar Optimization (scipy.optimize.elementwise),public,api dir module module-list reference,reference/optimize.elementwise.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.elementwise.html#module-scipy.optimize.elementwise,scipy/optimize/elementwise.py#L1
+scipy.signal,Signal processing (scipy.signal),public,api dir export module module-list reference,reference/signal.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/signal.html#module-scipy.signal,scipy/signal/__init__.py#L1
+scipy.signal.windows,Window functions (scipy.signal.windows),public,api dir export module module-list reference,reference/signal.windows.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/signal.windows.html#module-scipy.signal.windows,scipy/signal/windows/__init__.py#L1
+scipy.sparse,Sparse arrays (scipy.sparse),public,api dir export module module-list reference,reference/sparse.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/sparse.html#module-scipy.sparse,scipy/sparse/__init__.py#L1
+scipy.sparse.linalg,Sparse linear algebra (scipy.sparse.linalg),public,api dir export module module-list reference,reference/sparse.linalg.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/sparse.linalg.html#module-scipy.sparse.linalg,scipy/sparse/linalg/__init__.py#L1
+scipy.sparse.csgraph,Compressed sparse graph routines (scipy.sparse.csgraph),public,api dir export module module-list reference,reference/sparse.csgraph.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/sparse.csgraph.html#module-scipy.sparse.csgraph,scipy/sparse/csgraph/__init__.py#L1
+scipy.spatial,Spatial algorithms and data structures (scipy.spatial),public,api dir export module module-list reference,reference/spatial.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/spatial.html#module-scipy.spatial,scipy/spatial/__init__.py#L1
+scipy.spatial.distance,Distance computations (scipy.spatial.distance),public,api dir export module module-list reference,reference/spatial.distance.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/spatial.distance.html#module-scipy.spatial.distance,scipy/spatial/distance.py#L1
+scipy.spatial.transform,Spatial Transformations (scipy.spatial.transform),public,api dir export module module-list reference,reference/spatial.transform.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/spatial.transform.html#module-scipy.spatial.transform,scipy/spatial/transform/__init__.py#L1
+scipy.special,Special functions (scipy.special),public,api dir export module module-list reference,reference/special.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/special.html#module-scipy.special,scipy/special/__init__.py#L1
+scipy.stats,Statistical functions (scipy.stats),public,api dir export module module-list reference,reference/stats.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/stats.html#module-scipy.stats,scipy/stats/__init__.py#L1
+scipy.stats.contingency,Contingency table functions (scipy.stats.contingency),public,api dir export module module-list reference,reference/stats.contingency.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/stats.contingency.html#module-scipy.stats.contingency,scipy/stats/contingency.py#L1
+scipy.stats.mstats,Statistical functions for masked arrays (scipy.stats.mstats),public,api dir export module module-list reference,reference/stats.mstats.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/stats.mstats.html#module-scipy.stats.mstats,scipy/stats/mstats.py#L1
+scipy.stats.qmc,Quasi-Monte Carlo submodule (scipy.stats.qmc),public,api dir export module module-list reference,reference/stats.qmc.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/stats.qmc.html#module-scipy.stats.qmc,scipy/stats/qmc.py#L1
+scipy.stats.sampling,Random Number Generators (scipy.stats.sampling),public,api dir module module-list reference,reference/stats.sampling.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/stats.sampling.html#module-scipy.stats.sampling,scipy/stats/sampling.py#L1
+scipy.stats.distributions,Distribution re-exports (scipy.stats.distributions),public,dir export module module-list,reference/stats.distributions.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/index.html#api-definition,scipy/stats/distributions.py#L1
+scipy.fftpack.convolve,Legacy discrete Fourier transforms (scipy.fftpack),documented,dir module reference,reference/fftpack.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/fftpack.html#module-scipy.fftpack.convolve,scipy/fftpack/convolve.pyx#L1
+scipy.special.cython_special,Cython API for special functions,documented,dir module reference,reference/special.cython_special.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/special.cython_special.html#cython-api-for-special-functions,scipy/special/cython_special.pyx#L1
+scipy.stats._result_classes,Result classes,documented,module reference,reference/stats.result_classes.md,https://docs.scipy.org/doc/scipy-1.18.0/reference/stats._result_classes.html#module-scipy.stats._result_classes,scipy/stats/_result_classes.py#L1
+scipy.constants.codata,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/constants/__init__.py#L339
+scipy.constants.constants,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/constants/__init__.py#L339
+scipy.fftpack.basic,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/fftpack/basic.py#L1
+scipy.fftpack.helper,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/fftpack/helper.py#L1
+scipy.fftpack.pseudo_diffs,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/fftpack/pseudo_diffs.py#L1
+scipy.fftpack.realtransforms,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/fftpack/realtransforms.py#L1
+scipy.integrate.dop,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/integrate/dop.py#L1
+scipy.integrate.lsoda,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/integrate/lsoda.py#L1
+scipy.integrate.odepack,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/integrate/odepack.py#L1
+scipy.integrate.quadpack,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/integrate/quadpack.py#L1
+scipy.integrate.vode,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/integrate/vode.py#L1
+scipy.interpolate.dfitpack,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/interpolate/dfitpack.py#L1
+scipy.interpolate.fitpack,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/interpolate/fitpack.py#L1
+scipy.interpolate.fitpack2,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/interpolate/fitpack2.py#L1
+scipy.interpolate.interpnd,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/interpolate/interpnd.py#L1
+scipy.interpolate.interpolate,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/interpolate/interpolate.py#L1
+scipy.interpolate.ndgriddata,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/interpolate/ndgriddata.py#L1
+scipy.interpolate.polyint,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/interpolate/polyint.py#L1
+scipy.interpolate.rbf,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/interpolate/rbf.py#L1
+scipy.io.arff.arffread,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/io/arff/arffread.py#L1
+scipy.io.harwell_boeing,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/io/harwell_boeing.py#L1
+scipy.io.idl,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/io/idl.py#L1
+scipy.io.matlab.byteordercodes,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/io/matlab/byteordercodes.py#L1
+scipy.io.matlab.mio,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/io/matlab/mio.py#L1
+scipy.io.matlab.mio4,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/io/matlab/mio4.py#L1
+scipy.io.matlab.mio5,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/io/matlab/mio5.py#L1
+scipy.io.matlab.mio5_params,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/io/matlab/mio5_params.py#L1
+scipy.io.matlab.mio5_utils,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/io/matlab/mio5_utils.py#L1
+scipy.io.matlab.mio_utils,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/io/matlab/mio_utils.py#L1
+scipy.io.matlab.miobase,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/io/matlab/miobase.py#L1
+scipy.io.matlab.streams,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/io/matlab/streams.py#L1
+scipy.io.mmio,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/io/mmio.py#L1
+scipy.io.netcdf,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/io/netcdf.py#L1
+scipy.linalg.basic,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/linalg/basic.py#L1
+scipy.linalg.decomp,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/linalg/decomp.py#L1
+scipy.linalg.decomp_cholesky,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/linalg/decomp_cholesky.py#L1
+scipy.linalg.decomp_lu,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/linalg/decomp_lu.py#L1
+scipy.linalg.decomp_qr,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/linalg/decomp_qr.py#L1
+scipy.linalg.decomp_schur,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/linalg/decomp_schur.py#L1
+scipy.linalg.decomp_svd,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/linalg/decomp_svd.py#L1
+scipy.linalg.matfuncs,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/linalg/matfuncs.py#L1
+scipy.linalg.misc,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/linalg/misc.py#L1
+scipy.linalg.special_matrices,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/linalg/special_matrices.py#L1
+scipy.misc,Compatibility,compatibility,attribute import,modules/compatibility.md,,scipy/misc/__init__.py#L1
+scipy.misc.common,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/misc/common.py#L1
+scipy.misc.doccer,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/misc/doccer.py#L1
+scipy.ndimage.filters,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/ndimage/filters.py#L1
+scipy.ndimage.fourier,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/ndimage/fourier.py#L1
+scipy.ndimage.interpolation,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/ndimage/interpolation.py#L1
+scipy.ndimage.measurements,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/ndimage/measurements.py#L1
+scipy.ndimage.morphology,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/ndimage/morphology.py#L1
+scipy.odr.models,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/odr/models.py#L1
+scipy.odr.odrpack,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/odr/odrpack.py#L1
+scipy.optimize.cobyla,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/optimize/cobyla.py#L1
+scipy.optimize.lbfgsb,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/optimize/lbfgsb.py#L1
+scipy.optimize.linesearch,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/optimize/linesearch.py#L1
+scipy.optimize.minpack,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/optimize/minpack.py#L1
+scipy.optimize.minpack2,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/optimize/minpack2.py#L1
+scipy.optimize.moduleTNC,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/optimize/moduleTNC.py#L1
+scipy.optimize.nonlin,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/optimize/nonlin.py#L1
+scipy.optimize.optimize,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/optimize/optimize.py#L1
+scipy.optimize.slsqp,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/optimize/slsqp.py#L1
+scipy.optimize.tnc,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/optimize/tnc.py#L1
+scipy.optimize.zeros,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/optimize/zeros.py#L1
+scipy.signal.bsplines,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/signal/bsplines.py#L1
+scipy.signal.filter_design,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/signal/filter_design.py#L1
+scipy.signal.fir_filter_design,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/signal/fir_filter_design.py#L1
+scipy.signal.lti_conversion,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/signal/lti_conversion.py#L1
+scipy.signal.ltisys,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/signal/ltisys.py#L1
+scipy.signal.signaltools,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/signal/signaltools.py#L1
+scipy.signal.spectral,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/signal/spectral.py#L1
+scipy.signal.spline,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/signal/spline.py#L1
+scipy.signal.waveforms,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/signal/waveforms.py#L1
+scipy.signal.wavelets,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/signal/wavelets.py#L1
+scipy.signal.windows.windows,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/signal/windows/windows.py#L1
+scipy.sparse.base,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/sparse/base.py#L1
+scipy.sparse.bsr,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/sparse/bsr.py#L1
+scipy.sparse.compressed,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/sparse/compressed.py#L1
+scipy.sparse.construct,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/sparse/construct.py#L1
+scipy.sparse.coo,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/sparse/coo.py#L1
+scipy.sparse.csc,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/sparse/csc.py#L1
+scipy.sparse.csr,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/sparse/csr.py#L1
+scipy.sparse.data,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/sparse/data.py#L1
+scipy.sparse.dia,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/sparse/dia.py#L1
+scipy.sparse.dok,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/sparse/dok.py#L1
+scipy.sparse.extract,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/sparse/extract.py#L1
+scipy.sparse.lil,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/sparse/lil.py#L1
+scipy.sparse.linalg.dsolve,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/sparse/linalg/dsolve.py#L1
+scipy.sparse.linalg.eigen,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/sparse/linalg/eigen.py#L1
+scipy.sparse.linalg.interface,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/sparse/linalg/interface.py#L1
+scipy.sparse.linalg.isolve,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/sparse/linalg/isolve.py#L1
+scipy.sparse.linalg.matfuncs,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/sparse/linalg/matfuncs.py#L1
+scipy.sparse.sparsetools,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/sparse/sparsetools.py#L1
+scipy.sparse.spfuncs,Compatibility,compatibility,attribute import,modules/compatibility.md,,scipy/sparse/spfuncs.py#L1
+scipy.sparse.sputils,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/sparse/sputils.py#L1
+scipy.spatial.ckdtree,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/spatial/ckdtree.py#L1
+scipy.spatial.kdtree,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/spatial/kdtree.py#L1
+scipy.spatial.qhull,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/spatial/qhull.py#L1
+scipy.spatial.transform.rotation,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/spatial/transform/rotation.py#L1
+scipy.special.add_newdocs,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/special/add_newdocs.py#L1
+scipy.special.basic,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/special/basic.py#L1
+scipy.special.orthogonal,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/special/orthogonal.py#L1
+scipy.special.sf_error,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/special/sf_error.py#L1
+scipy.special.specfun,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/special/specfun.py#L1
+scipy.special.spfun_stats,Compatibility,compatibility,dir import,modules/compatibility.md,,scipy/special/spfun_stats.py#L1
+scipy.stats.biasedurn,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/stats/biasedurn.py#L1
+scipy.stats.kde,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/stats/kde.py#L1
+scipy.stats.morestats,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/stats/morestats.py#L1
+scipy.stats.mstats_basic,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/stats/mstats_basic.py#L1
+scipy.stats.mstats_extras,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/stats/mstats_extras.py#L1
+scipy.stats.mvn,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/stats/mvn.py#L1
+scipy.stats.stats,Compatibility,compatibility,dir export import,modules/compatibility.md,,scipy/stats/stats.py#L1
+scipy.version,Visible names,exposed,attribute import,modules/exposed.md,,tools/gitversion.py#L12

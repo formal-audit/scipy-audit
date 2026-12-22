@@ -1,0 +1,530 @@
+symbol,container,option,type,reference
+scipy.cluster.hierarchy.dendrogram,count_sort,False,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.cluster.hierarchy.dendrogram.html#scipy.cluster.hierarchy.dendrogram
+scipy.cluster.hierarchy.dendrogram,distance_sort,False,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.cluster.hierarchy.dendrogram.html#scipy.cluster.hierarchy.dendrogram
+scipy.cluster.hierarchy.dendrogram,truncate_mode,None,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.cluster.hierarchy.dendrogram.html#scipy.cluster.hierarchy.dendrogram
+scipy.integrate.solve_ivp,events,direction,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.solve_ivp.html#scipy.integrate.solve_ivp
+scipy.integrate.solve_ivp,events,terminal,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.solve_ivp.html#scipy.integrate.solve_ivp
+scipy.integrate.solve_ivp,options,atol,"float or array_like, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.solve_ivp.html#scipy.integrate.solve_ivp
+scipy.integrate.solve_ivp,options,first_step,"float or None, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.solve_ivp.html#scipy.integrate.solve_ivp
+scipy.integrate.solve_ivp,options,jac,"array_like, sparse_matrix, callable or None, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.solve_ivp.html#scipy.integrate.solve_ivp
+scipy.integrate.solve_ivp,options,jac_sparsity,"array_like, sparse matrix or None, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.solve_ivp.html#scipy.integrate.solve_ivp
+scipy.integrate.solve_ivp,options,lband,"int or None, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.solve_ivp.html#scipy.integrate.solve_ivp
+scipy.integrate.solve_ivp,options,max_step,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.solve_ivp.html#scipy.integrate.solve_ivp
+scipy.integrate.solve_ivp,options,min_step,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.solve_ivp.html#scipy.integrate.solve_ivp
+scipy.integrate.solve_ivp,options,rtol,"float or array_like, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.solve_ivp.html#scipy.integrate.solve_ivp
+scipy.integrate.solve_ivp,options,uband,"int or None, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.integrate.solve_ivp.html#scipy.integrate.solve_ivp
+scipy.interpolate.griddata,method,linear,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.interpolate.griddata.html#scipy.interpolate.griddata
+scipy.interpolate.griddata,method,nearest,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.interpolate.griddata.html#scipy.interpolate.griddata
+scipy.io.loadmat,kwargs,byte_order,"str or None, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.io.loadmat.html#scipy.io.loadmat
+scipy.io.loadmat,kwargs,chars_as_strings,"bool, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.io.loadmat.html#scipy.io.loadmat
+scipy.io.loadmat,kwargs,mat_dtype,"bool, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.io.loadmat.html#scipy.io.loadmat
+scipy.io.loadmat,kwargs,matlab_compatible,"bool, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.io.loadmat.html#scipy.io.loadmat
+scipy.io.loadmat,kwargs,simplify_cells,"False, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.io.loadmat.html#scipy.io.loadmat
+scipy.io.loadmat,kwargs,squeeze_me,"bool, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.io.loadmat.html#scipy.io.loadmat
+scipy.io.loadmat,kwargs,struct_as_record,"bool, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.io.loadmat.html#scipy.io.loadmat
+scipy.io.loadmat,kwargs,uint16_codec,"str, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.io.loadmat.html#scipy.io.loadmat
+scipy.io.loadmat,kwargs,variable_names,None or sequence,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.io.loadmat.html#scipy.io.loadmat
+scipy.io.loadmat,kwargs,verify_compressed_data_integrity,"bool, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.io.loadmat.html#scipy.io.loadmat
+scipy.io.matlab.loadmat,kwargs,byte_order,"str or None, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.io.matlab.loadmat.html#scipy.io.matlab.loadmat
+scipy.io.matlab.loadmat,kwargs,chars_as_strings,"bool, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.io.matlab.loadmat.html#scipy.io.matlab.loadmat
+scipy.io.matlab.loadmat,kwargs,mat_dtype,"bool, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.io.matlab.loadmat.html#scipy.io.matlab.loadmat
+scipy.io.matlab.loadmat,kwargs,matlab_compatible,"bool, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.io.matlab.loadmat.html#scipy.io.matlab.loadmat
+scipy.io.matlab.loadmat,kwargs,simplify_cells,"False, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.io.matlab.loadmat.html#scipy.io.matlab.loadmat
+scipy.io.matlab.loadmat,kwargs,squeeze_me,"bool, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.io.matlab.loadmat.html#scipy.io.matlab.loadmat
+scipy.io.matlab.loadmat,kwargs,struct_as_record,"bool, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.io.matlab.loadmat.html#scipy.io.matlab.loadmat
+scipy.io.matlab.loadmat,kwargs,uint16_codec,"str, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.io.matlab.loadmat.html#scipy.io.matlab.loadmat
+scipy.io.matlab.loadmat,kwargs,variable_names,None or sequence,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.io.matlab.loadmat.html#scipy.io.matlab.loadmat
+scipy.io.matlab.loadmat,kwargs,verify_compressed_data_integrity,"bool, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.io.matlab.loadmat.html#scipy.io.matlab.loadmat
+scipy.optimize.basinhopping,minimizer_kwargs,args,tuple,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.basinhopping.html#scipy.optimize.basinhopping
+scipy.optimize.basinhopping,minimizer_kwargs,method,str,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.basinhopping.html#scipy.optimize.basinhopping
+scipy.optimize.linprog,callback,con,1-D array,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.linprog.html#scipy.optimize.linprog
+scipy.optimize.linprog,callback,fun,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.linprog.html#scipy.optimize.linprog
+scipy.optimize.linprog,callback,message,str,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.linprog.html#scipy.optimize.linprog
+scipy.optimize.linprog,callback,nit,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.linprog.html#scipy.optimize.linprog
+scipy.optimize.linprog,callback,phase,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.linprog.html#scipy.optimize.linprog
+scipy.optimize.linprog,callback,slack,1-D array,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.linprog.html#scipy.optimize.linprog
+scipy.optimize.linprog,callback,status,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.linprog.html#scipy.optimize.linprog
+scipy.optimize.linprog,callback,success,bool,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.linprog.html#scipy.optimize.linprog
+scipy.optimize.linprog,callback,x,1-D array,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.linprog.html#scipy.optimize.linprog
+scipy.optimize.linprog,options,autoscale,bool,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.linprog.html#scipy.optimize.linprog
+scipy.optimize.linprog,options,disp,bool,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.linprog.html#scipy.optimize.linprog
+scipy.optimize.linprog,options,maxiter,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.linprog.html#scipy.optimize.linprog
+scipy.optimize.linprog,options,presolve,bool,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.linprog.html#scipy.optimize.linprog
+scipy.optimize.linprog,options,rr,bool,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.linprog.html#scipy.optimize.linprog
+scipy.optimize.linprog,options,rr_method,str,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.linprog.html#scipy.optimize.linprog
+scipy.optimize.linprog,options,tol,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.linprog.html#scipy.optimize.linprog
+scipy.optimize.linprog(method='highs'),options,disp,bool (default: False),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-highs.html
+scipy.optimize.linprog(method='highs'),options,dual_feasibility_tolerance,double (default: 1e-07),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-highs.html
+scipy.optimize.linprog(method='highs'),options,ipm_optimality_tolerance,double (default: 1e-08),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-highs.html
+scipy.optimize.linprog(method='highs'),options,maxiter,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-highs.html
+scipy.optimize.linprog(method='highs'),options,mip_rel_gap,"double, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-highs.html
+scipy.optimize.linprog(method='highs'),options,presolve,bool (default: True),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-highs.html
+scipy.optimize.linprog(method='highs'),options,primal_feasibility_tolerance,double (default: 1e-07),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-highs.html
+scipy.optimize.linprog(method='highs'),options,simplex_dual_edge_weight_strategy,str (default: None),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-highs.html
+scipy.optimize.linprog(method='highs'),options,time_limit,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-highs.html
+scipy.optimize.linprog(method='highs'),options,unknown_options,dict,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-highs.html
+scipy.optimize.linprog(method='highs-ds'),options,disp,bool (default: False),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-highs-ds.html
+scipy.optimize.linprog(method='highs-ds'),options,dual_feasibility_tolerance,double (default: 1e-07),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-highs-ds.html
+scipy.optimize.linprog(method='highs-ds'),options,maxiter,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-highs-ds.html
+scipy.optimize.linprog(method='highs-ds'),options,presolve,bool (default: True),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-highs-ds.html
+scipy.optimize.linprog(method='highs-ds'),options,primal_feasibility_tolerance,double (default: 1e-07),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-highs-ds.html
+scipy.optimize.linprog(method='highs-ds'),options,simplex_dual_edge_weight_strategy,str (default: None),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-highs-ds.html
+scipy.optimize.linprog(method='highs-ds'),options,time_limit,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-highs-ds.html
+scipy.optimize.linprog(method='highs-ds'),options,unknown_options,dict,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-highs-ds.html
+scipy.optimize.linprog(method='highs-ipm'),options,disp,bool (default: False),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-highs-ipm.html
+scipy.optimize.linprog(method='highs-ipm'),options,dual_feasibility_tolerance,double (default: 1e-07),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-highs-ipm.html
+scipy.optimize.linprog(method='highs-ipm'),options,ipm_optimality_tolerance,double (default: 1e-08),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-highs-ipm.html
+scipy.optimize.linprog(method='highs-ipm'),options,maxiter,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-highs-ipm.html
+scipy.optimize.linprog(method='highs-ipm'),options,presolve,bool (default: True),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-highs-ipm.html
+scipy.optimize.linprog(method='highs-ipm'),options,primal_feasibility_tolerance,double (default: 1e-07),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-highs-ipm.html
+scipy.optimize.linprog(method='highs-ipm'),options,time_limit,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-highs-ipm.html
+scipy.optimize.linprog(method='highs-ipm'),options,unknown_options,dict,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-highs-ipm.html
+scipy.optimize.linprog(method='interior-point'),options,alpha0,float (default: 0.99995),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-interior-point.html
+scipy.optimize.linprog(method='interior-point'),options,autoscale,bool (default: False),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-interior-point.html
+scipy.optimize.linprog(method='interior-point'),options,beta,float (default: 0.1),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-interior-point.html
+scipy.optimize.linprog(method='interior-point'),options,cholesky,bool (default: True),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-interior-point.html
+scipy.optimize.linprog(method='interior-point'),options,disp,bool (default: False),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-interior-point.html
+scipy.optimize.linprog(method='interior-point'),options,ip,bool (default: False),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-interior-point.html
+scipy.optimize.linprog(method='interior-point'),options,lstsq,bool (default: False),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-interior-point.html
+scipy.optimize.linprog(method='interior-point'),options,maxiter,int (default: 1000),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-interior-point.html
+scipy.optimize.linprog(method='interior-point'),options,pc,bool (default: True),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-interior-point.html
+scipy.optimize.linprog(method='interior-point'),options,permc_spec,str (default: 'MMD_AT_PLUS_A'),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-interior-point.html
+scipy.optimize.linprog(method='interior-point'),options,presolve,bool (default: True),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-interior-point.html
+scipy.optimize.linprog(method='interior-point'),options,rr,bool (default: True),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-interior-point.html
+scipy.optimize.linprog(method='interior-point'),options,sparse,bool (default: False),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-interior-point.html
+scipy.optimize.linprog(method='interior-point'),options,sym_pos,bool (default: True),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-interior-point.html
+scipy.optimize.linprog(method='interior-point'),options,tol,float (default: 1e-8),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-interior-point.html
+scipy.optimize.linprog(method='interior-point'),options,unknown_options,dict,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-interior-point.html
+scipy.optimize.linprog(method='revised simplex'),options,autoscale,bool (default: False),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-revised_simplex.html
+scipy.optimize.linprog(method='revised simplex'),options,disp,bool (default: False),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-revised_simplex.html
+scipy.optimize.linprog(method='revised simplex'),options,mast,bool (default: False),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-revised_simplex.html
+scipy.optimize.linprog(method='revised simplex'),options,maxiter,int (default: 5000),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-revised_simplex.html
+scipy.optimize.linprog(method='revised simplex'),options,maxupdate,int (default: 10),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-revised_simplex.html
+scipy.optimize.linprog(method='revised simplex'),options,pivot,"""mrc"" or ""bland"" (default: ""mrc"")",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-revised_simplex.html
+scipy.optimize.linprog(method='revised simplex'),options,presolve,bool (default: True),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-revised_simplex.html
+scipy.optimize.linprog(method='revised simplex'),options,rr,bool (default: True),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-revised_simplex.html
+scipy.optimize.linprog(method='revised simplex'),options,tol,float (default: 1e-12),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-revised_simplex.html
+scipy.optimize.linprog(method='revised simplex'),options,unknown_options,dict,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-revised_simplex.html
+scipy.optimize.linprog(method='simplex'),options,autoscale,bool (default: False),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-simplex.html
+scipy.optimize.linprog(method='simplex'),options,bland,bool,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-simplex.html
+scipy.optimize.linprog(method='simplex'),options,disp,bool (default: False),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-simplex.html
+scipy.optimize.linprog(method='simplex'),options,maxiter,int (default: 5000),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-simplex.html
+scipy.optimize.linprog(method='simplex'),options,presolve,bool (default: True),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-simplex.html
+scipy.optimize.linprog(method='simplex'),options,rr,bool (default: True),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-simplex.html
+scipy.optimize.linprog(method='simplex'),options,tol,float (default: 1e-12),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-simplex.html
+scipy.optimize.linprog(method='simplex'),options,unknown_options,dict,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.linprog-simplex.html
+scipy.optimize.linprog_verbose_callback,res,con,1-D array,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.linprog_verbose_callback.html#scipy.optimize.linprog_verbose_callback
+scipy.optimize.linprog_verbose_callback,res,fun,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.linprog_verbose_callback.html#scipy.optimize.linprog_verbose_callback
+scipy.optimize.linprog_verbose_callback,res,message,str,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.linprog_verbose_callback.html#scipy.optimize.linprog_verbose_callback
+scipy.optimize.linprog_verbose_callback,res,nit,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.linprog_verbose_callback.html#scipy.optimize.linprog_verbose_callback
+scipy.optimize.linprog_verbose_callback,res,phase,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.linprog_verbose_callback.html#scipy.optimize.linprog_verbose_callback
+scipy.optimize.linprog_verbose_callback,res,slack,1-D array,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.linprog_verbose_callback.html#scipy.optimize.linprog_verbose_callback
+scipy.optimize.linprog_verbose_callback,res,status,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.linprog_verbose_callback.html#scipy.optimize.linprog_verbose_callback
+scipy.optimize.linprog_verbose_callback,res,success,bool,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.linprog_verbose_callback.html#scipy.optimize.linprog_verbose_callback
+scipy.optimize.linprog_verbose_callback,res,x,1-D array,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.linprog_verbose_callback.html#scipy.optimize.linprog_verbose_callback
+scipy.optimize.milp,options,disp,bool (default: False),https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.milp.html#scipy.optimize.milp
+scipy.optimize.milp,options,mip_rel_gap,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.milp.html#scipy.optimize.milp
+scipy.optimize.milp,options,node_limit,"int, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.milp.html#scipy.optimize.milp
+scipy.optimize.milp,options,presolve,bool (default: True),https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.milp.html#scipy.optimize.milp
+scipy.optimize.milp,options,time_limit,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.milp.html#scipy.optimize.milp
+scipy.optimize.minimize,constraints,args,"sequence, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.minimize.html#scipy.optimize.minimize
+scipy.optimize.minimize,constraints,fun,callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.minimize.html#scipy.optimize.minimize
+scipy.optimize.minimize,constraints,jac,"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.minimize.html#scipy.optimize.minimize
+scipy.optimize.minimize,constraints,type,str,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.minimize.html#scipy.optimize.minimize
+scipy.optimize.minimize,options,disp,bool,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.minimize.html#scipy.optimize.minimize
+scipy.optimize.minimize,options,maxiter,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.minimize.html#scipy.optimize.minimize
+scipy.optimize.minimize(method='BFGS'),options,c1,"float, default: 1e-4",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-bfgs.html
+scipy.optimize.minimize(method='BFGS'),options,c2,"float, default: 0.9",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-bfgs.html
+scipy.optimize.minimize(method='BFGS'),options,disp,bool,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-bfgs.html
+scipy.optimize.minimize(method='BFGS'),options,eps,float or ndarray,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-bfgs.html
+scipy.optimize.minimize(method='BFGS'),options,finite_diff_rel_step,"None or array_like, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-bfgs.html
+scipy.optimize.minimize(method='BFGS'),options,gtol,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-bfgs.html
+scipy.optimize.minimize(method='BFGS'),options,hess_inv0,"None or ndarray, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-bfgs.html
+scipy.optimize.minimize(method='BFGS'),options,maxiter,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-bfgs.html
+scipy.optimize.minimize(method='BFGS'),options,norm,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-bfgs.html
+scipy.optimize.minimize(method='BFGS'),options,return_all,"bool, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-bfgs.html
+scipy.optimize.minimize(method='BFGS'),options,workers,"int, map-like callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-bfgs.html
+scipy.optimize.minimize(method='BFGS'),options,xrtol,"float, default: 0",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-bfgs.html
+scipy.optimize.minimize(method='CG'),options,c1,"float, default: 1e-4",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-cg.html
+scipy.optimize.minimize(method='CG'),options,c2,"float, default: 0.4",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-cg.html
+scipy.optimize.minimize(method='CG'),options,disp,bool,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-cg.html
+scipy.optimize.minimize(method='CG'),options,eps,float or ndarray,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-cg.html
+scipy.optimize.minimize(method='CG'),options,finite_diff_rel_step,"None or array_like, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-cg.html
+scipy.optimize.minimize(method='CG'),options,gtol,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-cg.html
+scipy.optimize.minimize(method='CG'),options,maxiter,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-cg.html
+scipy.optimize.minimize(method='CG'),options,norm,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-cg.html
+scipy.optimize.minimize(method='CG'),options,return_all,"bool, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-cg.html
+scipy.optimize.minimize(method='CG'),options,workers,"int, map-like callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-cg.html
+scipy.optimize.minimize(method='COBYLA'),options,catol,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-cobyla.html
+scipy.optimize.minimize(method='COBYLA'),options,disp,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-cobyla.html
+scipy.optimize.minimize(method='COBYLA'),options,f_target,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-cobyla.html
+scipy.optimize.minimize(method='COBYLA'),options,maxiter,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-cobyla.html
+scipy.optimize.minimize(method='COBYLA'),options,rhobeg,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-cobyla.html
+scipy.optimize.minimize(method='COBYLA'),options,tol,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-cobyla.html
+scipy.optimize.minimize(method='COBYQA'),options,disp,bool,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-cobyqa.html
+scipy.optimize.minimize(method='COBYQA'),options,f_target,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-cobyqa.html
+scipy.optimize.minimize(method='COBYQA'),options,feasibility_tol,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-cobyqa.html
+scipy.optimize.minimize(method='COBYQA'),options,final_tr_radius,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-cobyqa.html
+scipy.optimize.minimize(method='COBYQA'),options,initial_tr_radius,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-cobyqa.html
+scipy.optimize.minimize(method='COBYQA'),options,maxfev,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-cobyqa.html
+scipy.optimize.minimize(method='COBYQA'),options,maxiter,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-cobyqa.html
+scipy.optimize.minimize(method='COBYQA'),options,scale,bool,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-cobyqa.html
+scipy.optimize.minimize(method='L-BFGS-B'),options,eps,float or ndarray,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-lbfgsb.html
+scipy.optimize.minimize(method='L-BFGS-B'),options,finite_diff_rel_step,"None or array_like, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-lbfgsb.html
+scipy.optimize.minimize(method='L-BFGS-B'),options,ftol,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-lbfgsb.html
+scipy.optimize.minimize(method='L-BFGS-B'),options,gtol,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-lbfgsb.html
+scipy.optimize.minimize(method='L-BFGS-B'),options,maxcor,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-lbfgsb.html
+scipy.optimize.minimize(method='L-BFGS-B'),options,maxfun,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-lbfgsb.html
+scipy.optimize.minimize(method='L-BFGS-B'),options,maxiter,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-lbfgsb.html
+scipy.optimize.minimize(method='L-BFGS-B'),options,maxls,"int, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-lbfgsb.html
+scipy.optimize.minimize(method='L-BFGS-B'),options,workers,"int, map-like callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-lbfgsb.html
+scipy.optimize.minimize(method='Nelder-Mead'),options,adaptive,"bool, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-neldermead.html
+scipy.optimize.minimize(method='Nelder-Mead'),options,bounds,"sequence or Bounds, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-neldermead.html
+scipy.optimize.minimize(method='Nelder-Mead'),options,disp,bool,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-neldermead.html
+scipy.optimize.minimize(method='Nelder-Mead'),options,fatol,"number, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-neldermead.html
+scipy.optimize.minimize(method='Nelder-Mead'),options,initial_simplex,"array_like of shape (N + 1, N)",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-neldermead.html
+scipy.optimize.minimize(method='Nelder-Mead'),options,maxfev,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-neldermead.html
+scipy.optimize.minimize(method='Nelder-Mead'),options,maxiter,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-neldermead.html
+scipy.optimize.minimize(method='Nelder-Mead'),options,return_all,"bool, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-neldermead.html
+scipy.optimize.minimize(method='Nelder-Mead'),options,xatol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-neldermead.html
+scipy.optimize.minimize(method='Newton-CG'),options,c1,"float, default: 1e-4",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-newtoncg.html
+scipy.optimize.minimize(method='Newton-CG'),options,c2,"float, default: 0.9",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-newtoncg.html
+scipy.optimize.minimize(method='Newton-CG'),options,disp,bool,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-newtoncg.html
+scipy.optimize.minimize(method='Newton-CG'),options,eps,float or ndarray,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-newtoncg.html
+scipy.optimize.minimize(method='Newton-CG'),options,maxiter,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-newtoncg.html
+scipy.optimize.minimize(method='Newton-CG'),options,return_all,"bool, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-newtoncg.html
+scipy.optimize.minimize(method='Newton-CG'),options,workers,"int, map-like callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-newtoncg.html
+scipy.optimize.minimize(method='Newton-CG'),options,xtol,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-newtoncg.html
+scipy.optimize.minimize(method='Powell'),options,direc,ndarray,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-powell.html
+scipy.optimize.minimize(method='Powell'),options,disp,bool,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-powell.html
+scipy.optimize.minimize(method='Powell'),options,ftol,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-powell.html
+scipy.optimize.minimize(method='Powell'),options,maxfev,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-powell.html
+scipy.optimize.minimize(method='Powell'),options,maxiter,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-powell.html
+scipy.optimize.minimize(method='Powell'),options,return_all,"bool, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-powell.html
+scipy.optimize.minimize(method='Powell'),options,xtol,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-powell.html
+scipy.optimize.minimize(method='SLSQP'),options,disp,bool,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-slsqp.html
+scipy.optimize.minimize(method='SLSQP'),options,eps,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-slsqp.html
+scipy.optimize.minimize(method='SLSQP'),options,finite_diff_rel_step,"None or array_like, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-slsqp.html
+scipy.optimize.minimize(method='SLSQP'),options,ftol,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-slsqp.html
+scipy.optimize.minimize(method='SLSQP'),options,maxiter,"int, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-slsqp.html
+scipy.optimize.minimize(method='SLSQP'),options,workers,"int, map-like callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-slsqp.html
+scipy.optimize.minimize(method='TNC'),options,accuracy,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-tnc.html
+scipy.optimize.minimize(method='TNC'),options,disp,bool,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-tnc.html
+scipy.optimize.minimize(method='TNC'),options,eps,float or ndarray,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-tnc.html
+scipy.optimize.minimize(method='TNC'),options,eta,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-tnc.html
+scipy.optimize.minimize(method='TNC'),options,finite_diff_rel_step,"None or array_like, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-tnc.html
+scipy.optimize.minimize(method='TNC'),options,ftol,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-tnc.html
+scipy.optimize.minimize(method='TNC'),options,gtol,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-tnc.html
+scipy.optimize.minimize(method='TNC'),options,maxCGit,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-tnc.html
+scipy.optimize.minimize(method='TNC'),options,maxfun,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-tnc.html
+scipy.optimize.minimize(method='TNC'),options,minfev,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-tnc.html
+scipy.optimize.minimize(method='TNC'),options,offset,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-tnc.html
+scipy.optimize.minimize(method='TNC'),options,rescale,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-tnc.html
+scipy.optimize.minimize(method='TNC'),options,scale,list of floats,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-tnc.html
+scipy.optimize.minimize(method='TNC'),options,stepmx,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-tnc.html
+scipy.optimize.minimize(method='TNC'),options,workers,"int, map-like callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-tnc.html
+scipy.optimize.minimize(method='TNC'),options,xtol,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-tnc.html
+scipy.optimize.minimize(method='dogleg'),options,eta,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-dogleg.html
+scipy.optimize.minimize(method='dogleg'),options,gtol,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-dogleg.html
+scipy.optimize.minimize(method='dogleg'),options,initial_trust_radius,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-dogleg.html
+scipy.optimize.minimize(method='dogleg'),options,max_trust_radius,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-dogleg.html
+scipy.optimize.minimize(method='trust-constr'),options,barrier_tol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-trustconstr.html
+scipy.optimize.minimize(method='trust-constr'),options,disp,"bool, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-trustconstr.html
+scipy.optimize.minimize(method='trust-constr'),options,factorization_method,"str or None, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-trustconstr.html
+scipy.optimize.minimize(method='trust-constr'),options,finite_diff_rel_step,"None or array_like, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-trustconstr.html
+scipy.optimize.minimize(method='trust-constr'),options,gtol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-trustconstr.html
+scipy.optimize.minimize(method='trust-constr'),options,initial_barrier_parameter,,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-trustconstr.html
+scipy.optimize.minimize(method='trust-constr'),options,initial_barrier_tolerance,,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-trustconstr.html
+scipy.optimize.minimize(method='trust-constr'),options,initial_constr_penalty,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-trustconstr.html
+scipy.optimize.minimize(method='trust-constr'),options,initial_tr_radius,,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-trustconstr.html
+scipy.optimize.minimize(method='trust-constr'),options,maxiter,"int, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-trustconstr.html
+scipy.optimize.minimize(method='trust-constr'),options,sparse_jacobian,"{bool, None}, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-trustconstr.html
+scipy.optimize.minimize(method='trust-constr'),options,verbose,"{0, 1, 2, 3}, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-trustconstr.html
+scipy.optimize.minimize(method='trust-constr'),options,workers,"int, map-like callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-trustconstr.html
+scipy.optimize.minimize(method='trust-constr'),options,xtol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-trustconstr.html
+scipy.optimize.minimize(method='trust-exact'),options,eta,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-trustexact.html
+scipy.optimize.minimize(method='trust-exact'),options,gtol,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-trustexact.html
+scipy.optimize.minimize(method='trust-exact'),options,initial_trust_radius,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-trustexact.html
+scipy.optimize.minimize(method='trust-exact'),options,max_trust_radius,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-trustexact.html
+scipy.optimize.minimize(method='trust-exact'),options,subproblem_maxiter,"int, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-trustexact.html
+scipy.optimize.minimize(method='trust-krylov'),options,inexact,"bool, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-trustkrylov.html
+scipy.optimize.minimize(method='trust-ncg'),options,eta,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-trustncg.html
+scipy.optimize.minimize(method='trust-ncg'),options,gtol,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-trustncg.html
+scipy.optimize.minimize(method='trust-ncg'),options,initial_trust_radius,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-trustncg.html
+scipy.optimize.minimize(method='trust-ncg'),options,max_trust_radius,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize-trustncg.html
+scipy.optimize.minimize_scalar,options,disp,bool,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.minimize_scalar.html#scipy.optimize.minimize_scalar
+scipy.optimize.minimize_scalar,options,maxiter,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.minimize_scalar.html#scipy.optimize.minimize_scalar
+scipy.optimize.minimize_scalar(method='bounded'),options,disp,,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize_scalar-bounded.html
+scipy.optimize.minimize_scalar(method='bounded'),options,maxiter,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize_scalar-bounded.html
+scipy.optimize.minimize_scalar(method='bounded'),options,xatol,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize_scalar-bounded.html
+scipy.optimize.minimize_scalar(method='brent'),options,disp,"int, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize_scalar-brent.html
+scipy.optimize.minimize_scalar(method='brent'),options,maxiter,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize_scalar-brent.html
+scipy.optimize.minimize_scalar(method='brent'),options,xtol,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize_scalar-brent.html
+scipy.optimize.minimize_scalar(method='golden'),options,disp,,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize_scalar-golden.html
+scipy.optimize.minimize_scalar(method='golden'),options,maxiter,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize_scalar-golden.html
+scipy.optimize.minimize_scalar(method='golden'),options,xtol,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.minimize_scalar-golden.html
+scipy.optimize.quadratic_assignment,options,maximize,bool (default: False),https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.quadratic_assignment.html#scipy.optimize.quadratic_assignment
+scipy.optimize.quadratic_assignment,options,partial_match,"2-D array of integers, optional (default: None)",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.quadratic_assignment.html#scipy.optimize.quadratic_assignment
+scipy.optimize.quadratic_assignment,options,rng,"numpy.random.Generator, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.quadratic_assignment.html#scipy.optimize.quadratic_assignment
+scipy.optimize.quadratic_assignment(method='2opt'),options,maximize,bool (default: False),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.qap-2opt.html
+scipy.optimize.quadratic_assignment(method='2opt'),options,partial_guess,"2-D array of integers, optional (default: None)",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.qap-2opt.html
+scipy.optimize.quadratic_assignment(method='2opt'),options,partial_match,"2-D array of integers, optional (default: None)",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.qap-2opt.html
+scipy.optimize.quadratic_assignment(method='2opt'),options,rng,"{None, int, numpy.random.Generator}, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.qap-2opt.html
+scipy.optimize.quadratic_assignment(method='faq'),options,P0,"2-D array, ""barycenter"", or ""randomized"" (default: ""barycenter"")",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.qap-faq.html
+scipy.optimize.quadratic_assignment(method='faq'),options,maximize,bool (default: False),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.qap-faq.html
+scipy.optimize.quadratic_assignment(method='faq'),options,maxiter,"int, positive (default: 30)",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.qap-faq.html
+scipy.optimize.quadratic_assignment(method='faq'),options,partial_match,"2-D array of integers, optional (default: None)",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.qap-faq.html
+scipy.optimize.quadratic_assignment(method='faq'),options,rng,"{None, int, numpy.random.Generator}, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.qap-faq.html
+scipy.optimize.quadratic_assignment(method='faq'),options,shuffle_input,bool (default: False),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.qap-faq.html
+scipy.optimize.quadratic_assignment(method='faq'),options,tol,float (default: 0.03),https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.qap-faq.html
+scipy.optimize.root(method='anderson'),jac_options,M,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-anderson.html
+scipy.optimize.root(method='anderson'),jac_options,alpha,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-anderson.html
+scipy.optimize.root(method='anderson'),jac_options,w0,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-anderson.html
+scipy.optimize.root(method='anderson'),options,disp,"bool, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-anderson.html
+scipy.optimize.root(method='anderson'),options,fatol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-anderson.html
+scipy.optimize.root(method='anderson'),options,ftol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-anderson.html
+scipy.optimize.root(method='anderson'),options,jac_options,"dict, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-anderson.html
+scipy.optimize.root(method='anderson'),options,line_search,"{None, 'armijo' (default), 'wolfe'}, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-anderson.html
+scipy.optimize.root(method='anderson'),options,maxiter,"int, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-anderson.html
+scipy.optimize.root(method='anderson'),options,nit,"int, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-anderson.html
+scipy.optimize.root(method='anderson'),options,tol_norm,"function(vector) -> scalar, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-anderson.html
+scipy.optimize.root(method='anderson'),options,xatol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-anderson.html
+scipy.optimize.root(method='anderson'),options,xtol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-anderson.html
+scipy.optimize.root(method='broyden1'),jac_options,alpha,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-broyden1.html
+scipy.optimize.root(method='broyden1'),jac_options,max_rank,"int, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-broyden1.html
+scipy.optimize.root(method='broyden1'),jac_options,reduction_method,"str or tuple, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-broyden1.html
+scipy.optimize.root(method='broyden1'),options,disp,"bool, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-broyden1.html
+scipy.optimize.root(method='broyden1'),options,fatol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-broyden1.html
+scipy.optimize.root(method='broyden1'),options,ftol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-broyden1.html
+scipy.optimize.root(method='broyden1'),options,jac_options,"dict, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-broyden1.html
+scipy.optimize.root(method='broyden1'),options,line_search,"{None, 'armijo' (default), 'wolfe'}, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-broyden1.html
+scipy.optimize.root(method='broyden1'),options,maxiter,"int, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-broyden1.html
+scipy.optimize.root(method='broyden1'),options,nit,"int, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-broyden1.html
+scipy.optimize.root(method='broyden1'),options,tol_norm,"function(vector) -> scalar, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-broyden1.html
+scipy.optimize.root(method='broyden1'),options,xatol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-broyden1.html
+scipy.optimize.root(method='broyden1'),options,xtol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-broyden1.html
+scipy.optimize.root(method='broyden2'),jac_options,alpha,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-broyden2.html
+scipy.optimize.root(method='broyden2'),jac_options,max_rank,"int, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-broyden2.html
+scipy.optimize.root(method='broyden2'),jac_options,reduction_method,"str or tuple, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-broyden2.html
+scipy.optimize.root(method='broyden2'),options,disp,"bool, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-broyden2.html
+scipy.optimize.root(method='broyden2'),options,fatol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-broyden2.html
+scipy.optimize.root(method='broyden2'),options,ftol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-broyden2.html
+scipy.optimize.root(method='broyden2'),options,jac_options,"dict, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-broyden2.html
+scipy.optimize.root(method='broyden2'),options,line_search,"{None, 'armijo' (default), 'wolfe'}, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-broyden2.html
+scipy.optimize.root(method='broyden2'),options,maxiter,"int, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-broyden2.html
+scipy.optimize.root(method='broyden2'),options,nit,"int, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-broyden2.html
+scipy.optimize.root(method='broyden2'),options,tol_norm,"function(vector) -> scalar, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-broyden2.html
+scipy.optimize.root(method='broyden2'),options,xatol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-broyden2.html
+scipy.optimize.root(method='broyden2'),options,xtol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-broyden2.html
+scipy.optimize.root(method='df-sane'),options,M,"int, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-dfsane.html
+scipy.optimize.root(method='df-sane'),options,disp,"bool, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-dfsane.html
+scipy.optimize.root(method='df-sane'),options,eta_strategy,"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-dfsane.html
+scipy.optimize.root(method='df-sane'),options,fatol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-dfsane.html
+scipy.optimize.root(method='df-sane'),options,fnorm,"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-dfsane.html
+scipy.optimize.root(method='df-sane'),options,ftol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-dfsane.html
+scipy.optimize.root(method='df-sane'),options,line_search,"{'cruz', 'cheng'}",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-dfsane.html
+scipy.optimize.root(method='df-sane'),options,maxfev,"int, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-dfsane.html
+scipy.optimize.root(method='df-sane'),options,sigma_0,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-dfsane.html
+scipy.optimize.root(method='df-sane'),options,sigma_eps,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-dfsane.html
+scipy.optimize.root(method='diagbroyden'),jac_options,alpha,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-diagbroyden.html
+scipy.optimize.root(method='diagbroyden'),options,disp,"bool, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-diagbroyden.html
+scipy.optimize.root(method='diagbroyden'),options,fatol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-diagbroyden.html
+scipy.optimize.root(method='diagbroyden'),options,ftol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-diagbroyden.html
+scipy.optimize.root(method='diagbroyden'),options,jac_options,"dict, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-diagbroyden.html
+scipy.optimize.root(method='diagbroyden'),options,line_search,"{None, 'armijo' (default), 'wolfe'}, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-diagbroyden.html
+scipy.optimize.root(method='diagbroyden'),options,maxiter,"int, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-diagbroyden.html
+scipy.optimize.root(method='diagbroyden'),options,nit,"int, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-diagbroyden.html
+scipy.optimize.root(method='diagbroyden'),options,tol_norm,"function(vector) -> scalar, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-diagbroyden.html
+scipy.optimize.root(method='diagbroyden'),options,xatol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-diagbroyden.html
+scipy.optimize.root(method='diagbroyden'),options,xtol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-diagbroyden.html
+scipy.optimize.root(method='excitingmixing'),jac_options,alpha,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-excitingmixing.html
+scipy.optimize.root(method='excitingmixing'),jac_options,alphamax,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-excitingmixing.html
+scipy.optimize.root(method='excitingmixing'),options,disp,"bool, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-excitingmixing.html
+scipy.optimize.root(method='excitingmixing'),options,fatol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-excitingmixing.html
+scipy.optimize.root(method='excitingmixing'),options,ftol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-excitingmixing.html
+scipy.optimize.root(method='excitingmixing'),options,jac_options,"dict, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-excitingmixing.html
+scipy.optimize.root(method='excitingmixing'),options,line_search,"{None, 'armijo' (default), 'wolfe'}, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-excitingmixing.html
+scipy.optimize.root(method='excitingmixing'),options,maxiter,"int, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-excitingmixing.html
+scipy.optimize.root(method='excitingmixing'),options,nit,"int, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-excitingmixing.html
+scipy.optimize.root(method='excitingmixing'),options,tol_norm,"function(vector) -> scalar, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-excitingmixing.html
+scipy.optimize.root(method='excitingmixing'),options,xatol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-excitingmixing.html
+scipy.optimize.root(method='excitingmixing'),options,xtol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-excitingmixing.html
+scipy.optimize.root(method='hybr'),options,band,tuple,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-hybr.html
+scipy.optimize.root(method='hybr'),options,col_deriv,bool,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-hybr.html
+scipy.optimize.root(method='hybr'),options,diag,sequence,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-hybr.html
+scipy.optimize.root(method='hybr'),options,eps,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-hybr.html
+scipy.optimize.root(method='hybr'),options,factor,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-hybr.html
+scipy.optimize.root(method='hybr'),options,maxfev,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-hybr.html
+scipy.optimize.root(method='hybr'),options,xtol,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-hybr.html
+scipy.optimize.root(method='krylov'),jac_options,inner_M,LinearOperator or InverseJacobian,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-krylov.html
+scipy.optimize.root(method='krylov'),jac_options,inner_atol,,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-krylov.html
+scipy.optimize.root(method='krylov'),jac_options,inner_callback,,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-krylov.html
+scipy.optimize.root(method='krylov'),jac_options,inner_rtol,,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-krylov.html
+scipy.optimize.root(method='krylov'),jac_options,method,"str or callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-krylov.html
+scipy.optimize.root(method='krylov'),jac_options,outer_k,"int, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-krylov.html
+scipy.optimize.root(method='krylov'),jac_options,rdiff,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-krylov.html
+scipy.optimize.root(method='krylov'),options,disp,"bool, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-krylov.html
+scipy.optimize.root(method='krylov'),options,fatol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-krylov.html
+scipy.optimize.root(method='krylov'),options,ftol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-krylov.html
+scipy.optimize.root(method='krylov'),options,jac_options,"dict, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-krylov.html
+scipy.optimize.root(method='krylov'),options,line_search,"{None, 'armijo' (default), 'wolfe'}, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-krylov.html
+scipy.optimize.root(method='krylov'),options,maxiter,"int, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-krylov.html
+scipy.optimize.root(method='krylov'),options,nit,"int, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-krylov.html
+scipy.optimize.root(method='krylov'),options,tol_norm,"function(vector) -> scalar, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-krylov.html
+scipy.optimize.root(method='krylov'),options,xatol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-krylov.html
+scipy.optimize.root(method='krylov'),options,xtol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-krylov.html
+scipy.optimize.root(method='linearmixing'),jac_options,alpha,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-linearmixing.html
+scipy.optimize.root(method='linearmixing'),options,disp,"bool, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-linearmixing.html
+scipy.optimize.root(method='linearmixing'),options,fatol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-linearmixing.html
+scipy.optimize.root(method='linearmixing'),options,ftol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-linearmixing.html
+scipy.optimize.root(method='linearmixing'),options,jac_options,"dict, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-linearmixing.html
+scipy.optimize.root(method='linearmixing'),options,line_search,"{None, 'armijo' (default), 'wolfe'}, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-linearmixing.html
+scipy.optimize.root(method='linearmixing'),options,maxiter,"int, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-linearmixing.html
+scipy.optimize.root(method='linearmixing'),options,nit,"int, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-linearmixing.html
+scipy.optimize.root(method='linearmixing'),options,tol_norm,"function(vector) -> scalar, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-linearmixing.html
+scipy.optimize.root(method='linearmixing'),options,xatol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-linearmixing.html
+scipy.optimize.root(method='linearmixing'),options,xtol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-linearmixing.html
+scipy.optimize.root(method='lm'),options,col_deriv,bool,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-lm.html
+scipy.optimize.root(method='lm'),options,diag,sequence,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-lm.html
+scipy.optimize.root(method='lm'),options,eps,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-lm.html
+scipy.optimize.root(method='lm'),options,factor,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-lm.html
+scipy.optimize.root(method='lm'),options,ftol,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-lm.html
+scipy.optimize.root(method='lm'),options,gtol,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-lm.html
+scipy.optimize.root(method='lm'),options,maxiter,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-lm.html
+scipy.optimize.root(method='lm'),options,xtol,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root-lm.html
+scipy.optimize.root_scalar(method='bisect'),options,args,"tuple, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-bisect.html
+scipy.optimize.root_scalar(method='bisect'),options,bracket,,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-bisect.html
+scipy.optimize.root_scalar(method='bisect'),options,maxiter,"int, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-bisect.html
+scipy.optimize.root_scalar(method='bisect'),options,options,,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-bisect.html
+scipy.optimize.root_scalar(method='bisect'),options,rtol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-bisect.html
+scipy.optimize.root_scalar(method='bisect'),options,xtol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-bisect.html
+scipy.optimize.root_scalar(method='brenth'),options,args,"tuple, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-brenth.html
+scipy.optimize.root_scalar(method='brenth'),options,bracket,,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-brenth.html
+scipy.optimize.root_scalar(method='brenth'),options,maxiter,"int, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-brenth.html
+scipy.optimize.root_scalar(method='brenth'),options,options,,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-brenth.html
+scipy.optimize.root_scalar(method='brenth'),options,rtol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-brenth.html
+scipy.optimize.root_scalar(method='brenth'),options,xtol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-brenth.html
+scipy.optimize.root_scalar(method='brentq'),options,args,"tuple, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-brentq.html
+scipy.optimize.root_scalar(method='brentq'),options,bracket,,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-brentq.html
+scipy.optimize.root_scalar(method='brentq'),options,maxiter,"int, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-brentq.html
+scipy.optimize.root_scalar(method='brentq'),options,options,,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-brentq.html
+scipy.optimize.root_scalar(method='brentq'),options,rtol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-brentq.html
+scipy.optimize.root_scalar(method='brentq'),options,xtol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-brentq.html
+scipy.optimize.root_scalar(method='halley'),options,args,"tuple, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-halley.html
+scipy.optimize.root_scalar(method='halley'),options,fprime,"bool or callable, required",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-halley.html
+scipy.optimize.root_scalar(method='halley'),options,fprime2,"bool or callable, required",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-halley.html
+scipy.optimize.root_scalar(method='halley'),options,maxiter,"int, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-halley.html
+scipy.optimize.root_scalar(method='halley'),options,options,,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-halley.html
+scipy.optimize.root_scalar(method='halley'),options,rtol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-halley.html
+scipy.optimize.root_scalar(method='halley'),options,x0,"float, required",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-halley.html
+scipy.optimize.root_scalar(method='halley'),options,xtol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-halley.html
+scipy.optimize.root_scalar(method='newton'),options,args,"tuple, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-newton.html
+scipy.optimize.root_scalar(method='newton'),options,fprime,"bool or callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-newton.html
+scipy.optimize.root_scalar(method='newton'),options,maxiter,"int, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-newton.html
+scipy.optimize.root_scalar(method='newton'),options,options,,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-newton.html
+scipy.optimize.root_scalar(method='newton'),options,rtol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-newton.html
+scipy.optimize.root_scalar(method='newton'),options,x0,"float, required",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-newton.html
+scipy.optimize.root_scalar(method='newton'),options,xtol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-newton.html
+scipy.optimize.root_scalar(method='ridder'),options,args,"tuple, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-ridder.html
+scipy.optimize.root_scalar(method='ridder'),options,bracket,,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-ridder.html
+scipy.optimize.root_scalar(method='ridder'),options,maxiter,"int, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-ridder.html
+scipy.optimize.root_scalar(method='ridder'),options,options,,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-ridder.html
+scipy.optimize.root_scalar(method='ridder'),options,rtol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-ridder.html
+scipy.optimize.root_scalar(method='ridder'),options,xtol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-ridder.html
+scipy.optimize.root_scalar(method='secant'),options,args,"tuple, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-secant.html
+scipy.optimize.root_scalar(method='secant'),options,maxiter,"int, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-secant.html
+scipy.optimize.root_scalar(method='secant'),options,options,,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-secant.html
+scipy.optimize.root_scalar(method='secant'),options,rtol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-secant.html
+scipy.optimize.root_scalar(method='secant'),options,x0,"float, required",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-secant.html
+scipy.optimize.root_scalar(method='secant'),options,x1,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-secant.html
+scipy.optimize.root_scalar(method='secant'),options,xtol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-secant.html
+scipy.optimize.root_scalar(method='toms748'),options,args,"tuple, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-toms748.html
+scipy.optimize.root_scalar(method='toms748'),options,bracket,,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-toms748.html
+scipy.optimize.root_scalar(method='toms748'),options,maxiter,"int, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-toms748.html
+scipy.optimize.root_scalar(method='toms748'),options,options,,https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-toms748.html
+scipy.optimize.root_scalar(method='toms748'),options,rtol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-toms748.html
+scipy.optimize.root_scalar(method='toms748'),options,xtol,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/optimize.root_scalar-toms748.html
+scipy.optimize.shgo,minimizer_kwargs,args,tuple,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.shgo.html#scipy.optimize.shgo
+scipy.optimize.shgo,minimizer_kwargs,method,str,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.shgo.html#scipy.optimize.shgo
+scipy.optimize.shgo,minimizer_kwargs,options,"dict, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.shgo.html#scipy.optimize.shgo
+scipy.optimize.shgo,options,disp,bool (L),https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.shgo.html#scipy.optimize.shgo
+scipy.optimize.shgo,options,f_min,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.shgo.html#scipy.optimize.shgo
+scipy.optimize.shgo,options,f_tol,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.shgo.html#scipy.optimize.shgo
+scipy.optimize.shgo,options,hess,"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.shgo.html#scipy.optimize.shgo
+scipy.optimize.shgo,options,hessp,"callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.shgo.html#scipy.optimize.shgo
+scipy.optimize.shgo,options,infty_constraints,bool,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.shgo.html#scipy.optimize.shgo
+scipy.optimize.shgo,options,jac,"bool or callable, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.shgo.html#scipy.optimize.shgo
+scipy.optimize.shgo,options,local_iter,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.shgo.html#scipy.optimize.shgo
+scipy.optimize.shgo,options,maxev,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.shgo.html#scipy.optimize.shgo
+scipy.optimize.shgo,options,maxfev,int (L),https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.shgo.html#scipy.optimize.shgo
+scipy.optimize.shgo,options,maxiter,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.shgo.html#scipy.optimize.shgo
+scipy.optimize.shgo,options,maxtime,float,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.shgo.html#scipy.optimize.shgo
+scipy.optimize.shgo,options,minhgrd,int,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.shgo.html#scipy.optimize.shgo
+scipy.optimize.shgo,options,minimize_every_iter,bool,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.shgo.html#scipy.optimize.shgo
+scipy.optimize.shgo,options,symmetry,list or bool,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.optimize.shgo.html#scipy.optimize.shgo
+scipy.signal.bessel,norm,delay,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.bessel.html#scipy.signal.bessel
+scipy.signal.bessel,norm,mag,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.bessel.html#scipy.signal.bessel
+scipy.signal.bessel,norm,phase,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.bessel.html#scipy.signal.bessel
+scipy.signal.besselap,norm,delay,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.besselap.html#scipy.signal.besselap
+scipy.signal.besselap,norm,mag,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.besselap.html#scipy.signal.besselap
+scipy.signal.besselap,norm,phase,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.besselap.html#scipy.signal.besselap
+scipy.signal.choose_conv_method,mode,full,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.choose_conv_method.html#scipy.signal.choose_conv_method
+scipy.signal.choose_conv_method,mode,same,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.choose_conv_method.html#scipy.signal.choose_conv_method
+scipy.signal.choose_conv_method,mode,valid,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.choose_conv_method.html#scipy.signal.choose_conv_method
+scipy.signal.convolve,method,auto,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.convolve.html#scipy.signal.convolve
+scipy.signal.convolve,method,direct,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.convolve.html#scipy.signal.convolve
+scipy.signal.convolve,method,fft,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.convolve.html#scipy.signal.convolve
+scipy.signal.convolve,mode,full,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.convolve.html#scipy.signal.convolve
+scipy.signal.convolve,mode,same,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.convolve.html#scipy.signal.convolve
+scipy.signal.convolve,mode,valid,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.convolve.html#scipy.signal.convolve
+scipy.signal.convolve2d,boundary,fill,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.convolve2d.html#scipy.signal.convolve2d
+scipy.signal.convolve2d,boundary,symm,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.convolve2d.html#scipy.signal.convolve2d
+scipy.signal.convolve2d,boundary,wrap,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.convolve2d.html#scipy.signal.convolve2d
+scipy.signal.convolve2d,mode,full,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.convolve2d.html#scipy.signal.convolve2d
+scipy.signal.convolve2d,mode,same,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.convolve2d.html#scipy.signal.convolve2d
+scipy.signal.convolve2d,mode,valid,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.convolve2d.html#scipy.signal.convolve2d
+scipy.signal.correlate,method,auto,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.correlate.html#scipy.signal.correlate
+scipy.signal.correlate,method,direct,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.correlate.html#scipy.signal.correlate
+scipy.signal.correlate,method,fft,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.correlate.html#scipy.signal.correlate
+scipy.signal.correlate,mode,full,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.correlate.html#scipy.signal.correlate
+scipy.signal.correlate,mode,same,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.correlate.html#scipy.signal.correlate
+scipy.signal.correlate,mode,valid,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.correlate.html#scipy.signal.correlate
+scipy.signal.correlate2d,boundary,fill,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.correlate2d.html#scipy.signal.correlate2d
+scipy.signal.correlate2d,boundary,symm,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.correlate2d.html#scipy.signal.correlate2d
+scipy.signal.correlate2d,boundary,wrap,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.correlate2d.html#scipy.signal.correlate2d
+scipy.signal.correlate2d,mode,full,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.correlate2d.html#scipy.signal.correlate2d
+scipy.signal.correlate2d,mode,same,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.correlate2d.html#scipy.signal.correlate2d
+scipy.signal.correlate2d,mode,valid,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.correlate2d.html#scipy.signal.correlate2d
+scipy.signal.fftconvolve,mode,full,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.fftconvolve.html#scipy.signal.fftconvolve
+scipy.signal.fftconvolve,mode,same,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.fftconvolve.html#scipy.signal.fftconvolve
+scipy.signal.fftconvolve,mode,valid,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.fftconvolve.html#scipy.signal.fftconvolve
+scipy.signal.oaconvolve,mode,full,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.oaconvolve.html#scipy.signal.oaconvolve
+scipy.signal.oaconvolve,mode,same,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.oaconvolve.html#scipy.signal.oaconvolve
+scipy.signal.oaconvolve,mode,valid,,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.signal.oaconvolve.html#scipy.signal.oaconvolve
+scipy.sparse.linalg.use_solver,kwargs,assumeSortedIndices,"bool, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.use_solver.html#scipy.sparse.linalg.use_solver
+scipy.sparse.linalg.use_solver,kwargs,useUmfpack,"bool, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.sparse.linalg.use_solver.html#scipy.sparse.linalg.use_solver
+scipy.spatial.voronoi_plot_2d,kw,line_alpha,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.spatial.voronoi_plot_2d.html#scipy.spatial.voronoi_plot_2d
+scipy.spatial.voronoi_plot_2d,kw,line_colors,"str, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.spatial.voronoi_plot_2d.html#scipy.spatial.voronoi_plot_2d
+scipy.spatial.voronoi_plot_2d,kw,line_width,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.spatial.voronoi_plot_2d.html#scipy.spatial.voronoi_plot_2d
+scipy.spatial.voronoi_plot_2d,kw,point_size,"float, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.spatial.voronoi_plot_2d.html#scipy.spatial.voronoi_plot_2d
+scipy.spatial.voronoi_plot_2d,kw,show_points,"bool, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.spatial.voronoi_plot_2d.html#scipy.spatial.voronoi_plot_2d
+scipy.spatial.voronoi_plot_2d,kw,show_vertices,"bool, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.spatial.voronoi_plot_2d.html#scipy.spatial.voronoi_plot_2d
+scipy.special.seterr,kwargs,all,"{'ignore', 'warn' 'raise'}, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.special.seterr.html#scipy.special.seterr
+scipy.special.seterr,kwargs,arg,"{'ignore', 'warn', 'raise'}, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.special.seterr.html#scipy.special.seterr
+scipy.special.seterr,kwargs,domain,"{'ignore', 'warn', 'raise'}, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.special.seterr.html#scipy.special.seterr
+scipy.special.seterr,kwargs,loss,"{'ignore', 'warn', 'raise'}, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.special.seterr.html#scipy.special.seterr
+scipy.special.seterr,kwargs,no_result,"{'ignore', 'warn', 'raise'}, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.special.seterr.html#scipy.special.seterr
+scipy.special.seterr,kwargs,other,"{'ignore', 'warn', 'raise'}, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.special.seterr.html#scipy.special.seterr
+scipy.special.seterr,kwargs,overflow,"{'ignore', 'warn', 'raise'}, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.special.seterr.html#scipy.special.seterr
+scipy.special.seterr,kwargs,singular,"{'ignore', 'warn', 'raise'}, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.special.seterr.html#scipy.special.seterr
+scipy.special.seterr,kwargs,slow,"{'ignore', 'warn', 'raise'}, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.special.seterr.html#scipy.special.seterr
+scipy.special.seterr,kwargs,underflow,"{'ignore', 'warn', 'raise'}, optional",https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.special.seterr.html#scipy.special.seterr
+scipy.stats.boxcox,optimizer,fun,callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.boxcox.html#scipy.stats.boxcox
+scipy.stats.boxcox_normmax,optimizer,fun,callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.boxcox_normmax.html#scipy.stats.boxcox_normmax
+scipy.stats.fit,optimizer,bounds,sequence of tuples,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.fit.html#scipy.stats.fit
+scipy.stats.fit,optimizer,fun,callable,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.fit.html#scipy.stats.fit
+scipy.stats.fit,optimizer,integrality,array_like of bools,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.fit.html#scipy.stats.fit
+scipy.stats.fit,optimizer,x0,array_like,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.fit.html#scipy.stats.fit
+scipy.stats.make_distribution,dist,__make_distribution_version__,str,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.make_distribution.html#scipy.stats.make_distribution
+scipy.stats.make_distribution,dist,parameters,dict or tuple,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.make_distribution.html#scipy.stats.make_distribution
+scipy.stats.make_distribution,dist,support,dict or tuple,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.make_distribution.html#scipy.stats.make_distribution

@@ -1,0 +1,359 @@
+symbol,variant,ufunc,scope,nin,nout,core_signature,identity,providers,source
+scipy.special._gufuncs._lqmn,,_lqmn,internal,1,2,"()->(mp1,np1),(mp1,np1)",None,scipy.special._gufuncs._lqmn,scipy/special/_gufuncs.cpp#L280
+scipy.special._gufuncs._lqn,,_lqn,internal,1,2,"()->(np1),(np1)",None,scipy.special._gufuncs._lqn,scipy/special/_gufuncs.cpp#L274
+scipy.special._gufuncs._poisson_binom_cdf,,_poisson_binom_cdf,internal,2,1,"(),(i)->()",None,scipy.special._gufuncs._poisson_binom_cdf,scipy/special/_gufuncs.cpp#L332
+scipy.special._gufuncs._poisson_binom_pmf,,_poisson_binom_pmf,internal,2,1,"(),(i)->()",None,scipy.special._gufuncs._poisson_binom_pmf,scipy/special/_gufuncs.cpp#L319
+scipy.special._gufuncs._rctj,,_rctj,internal,1,2,"()->(np1),(np1)",None,scipy.special._gufuncs._rctj,scipy/special/_gufuncs.cpp#L301
+scipy.special._gufuncs._rcty,,_rcty,internal,1,2,"()->(np1),(np1)",None,scipy.special._gufuncs._rcty,scipy/special/_gufuncs.cpp#L306
+scipy.special._special_ufuncs._bivariate_normal_cdf,,_bivariate_normal_cdf,internal,3,1,,None,scipy.special._special_ufuncs._bivariate_normal_cdf scipy.special._ufuncs._bivariate_normal_cdf,scipy/special/_special_ufuncs.cpp#L232
+scipy.special._special_ufuncs._cospi,,_cospi,internal,1,1,,None,scipy.special._special_ufuncs._cospi scipy.special._ufuncs._cospi,scipy/special/_special_ufuncs.cpp#L238
+scipy.special._special_ufuncs._gen_harmonic,,_gen_harmonic,internal,2,1,,None,scipy.special._special_ufuncs._gen_harmonic scipy.special._ufuncs._gen_harmonic,scipy/special/_special_ufuncs.cpp#L245
+scipy.special._special_ufuncs._iv_ratio,,_iv_ratio,internal,2,1,,None,scipy.special._special_ufuncs._iv_ratio scipy.special._ufuncs._iv_ratio,scipy/special/_special_ufuncs.cpp#L588
+scipy.special._special_ufuncs._iv_ratio_c,,_iv_ratio_c,internal,2,1,,None,scipy.special._special_ufuncs._iv_ratio_c scipy.special._ufuncs._iv_ratio_c,scipy/special/_special_ufuncs.cpp#L593
+scipy.special._special_ufuncs._lambertw,,_lambertw,internal,3,1,,None,scipy.special._special_ufuncs._lambertw scipy.special._ufuncs._lambertw,scipy/special/_special_ufuncs.cpp#L257
+scipy.special._special_ufuncs._log1mexp,,_log1mexp,internal,1,1,,None,scipy.special._special_ufuncs._log1mexp scipy.special._ufuncs._log1mexp,scipy/special/_special_ufuncs.cpp#L685
+scipy.special._special_ufuncs._log1pmx,,_log1pmx,internal,1,1,,None,scipy.special._special_ufuncs._log1pmx scipy.special._ufuncs._log1pmx,scipy/special/_special_ufuncs.cpp#L690
+scipy.special._special_ufuncs._normalized_gen_harmonic,,_normalized_gen_harmonic,internal,4,1,,None,scipy.special._special_ufuncs._normalized_gen_harmonic scipy.special._ufuncs._normalized_gen_harmonic,scipy/special/_special_ufuncs.cpp#L252
+scipy.special._special_ufuncs._riemann_zeta,,_riemann_zeta,internal,1,1,,None,scipy.special._special_ufuncs._riemann_zeta scipy.special._ufuncs._riemann_zeta,scipy/special/_special_ufuncs.cpp#L1000
+scipy.special._special_ufuncs._scaled_exp1,,_scaled_exp1,internal,1,1,,None,scipy.special._special_ufuncs._scaled_exp1 scipy.special._ufuncs._scaled_exp1,scipy/special/_special_ufuncs.cpp#L262
+scipy.special._special_ufuncs._sinpi,,_sinpi,internal,1,1,,None,scipy.special._special_ufuncs._sinpi scipy.special._ufuncs._sinpi,scipy/special/_special_ufuncs.cpp#L268
+scipy.special._special_ufuncs._spherical_in,,_spherical_in,internal,2,1,,None,scipy.special._special_ufuncs._spherical_in scipy.special._ufuncs._spherical_in,scipy/special/_special_ufuncs.cpp#L1034
+scipy.special._special_ufuncs._spherical_in_d,,_spherical_in_d,internal,2,1,,None,scipy.special._special_ufuncs._spherical_in_d scipy.special._ufuncs._spherical_in_d,scipy/special/_special_ufuncs.cpp#L1040
+scipy.special._special_ufuncs._spherical_jn,,_spherical_jn,internal,2,1,,None,scipy.special._special_ufuncs._spherical_jn scipy.special._ufuncs._spherical_jn,scipy/special/_special_ufuncs.cpp#L1010
+scipy.special._special_ufuncs._spherical_jn_d,,_spherical_jn_d,internal,2,1,,None,scipy.special._special_ufuncs._spherical_jn_d scipy.special._ufuncs._spherical_jn_d,scipy/special/_special_ufuncs.cpp#L1016
+scipy.special._special_ufuncs._spherical_kn,,_spherical_kn,internal,2,1,,None,scipy.special._special_ufuncs._spherical_kn scipy.special._ufuncs._spherical_kn,scipy/special/_special_ufuncs.cpp#L1046
+scipy.special._special_ufuncs._spherical_kn_d,,_spherical_kn_d,internal,2,1,,None,scipy.special._special_ufuncs._spherical_kn_d scipy.special._ufuncs._spherical_kn_d,scipy/special/_special_ufuncs.cpp#L1052
+scipy.special._special_ufuncs._spherical_yn,,_spherical_yn,internal,2,1,,None,scipy.special._special_ufuncs._spherical_yn scipy.special._ufuncs._spherical_yn,scipy/special/_special_ufuncs.cpp#L1022
+scipy.special._special_ufuncs._spherical_yn_d,,_spherical_yn_d,internal,2,1,,None,scipy.special._special_ufuncs._spherical_yn_d scipy.special._ufuncs._spherical_yn_d,scipy/special/_special_ufuncs.cpp#L1028
+scipy.special._special_ufuncs._zeta,,_zeta,internal,2,1,,None,scipy.special._special_ufuncs._zeta scipy.special._ufuncs._zeta,scipy/special/_special_ufuncs.cpp#L274
+scipy.special._ufuncs._beta_pdf,,_beta_pdf,internal,3,1,,0,scipy.special._ufuncs._beta_pdf,scipy/special/functions.json#L761
+scipy.special._ufuncs._beta_ppf,,_beta_ppf,internal,3,1,,0,scipy.special._ufuncs._beta_ppf,scipy/special/functions.json#L767
+scipy.special._ufuncs._binom_cdf,,_binom_cdf,internal,3,1,,0,scipy.special._ufuncs._binom_cdf,scipy/special/functions.json#L923
+scipy.special._ufuncs._binom_isf,,_binom_isf,internal,3,1,,0,scipy.special._ufuncs._binom_isf,scipy/special/functions.json#L935
+scipy.special._ufuncs._binom_pmf,,_binom_pmf,internal,3,1,,0,scipy.special._ufuncs._binom_pmf,scipy/special/functions.json#L917
+scipy.special._ufuncs._binom_ppf,,_binom_ppf,internal,3,1,,0,scipy.special._ufuncs._binom_ppf,scipy/special/functions.json#L90
+scipy.special._ufuncs._binom_sf,,_binom_sf,internal,3,1,,0,scipy.special._ufuncs._binom_sf,scipy/special/functions.json#L929
+scipy.special._ufuncs._cauchy_isf,,_cauchy_isf,internal,3,1,,0,scipy.special._ufuncs._cauchy_isf,scipy/special/functions.json#L791
+scipy.special._ufuncs._cauchy_ppf,,_cauchy_ppf,internal,3,1,,0,scipy.special._ufuncs._cauchy_ppf,scipy/special/functions.json#L785
+scipy.special._ufuncs._cosine_cdf,,_cosine_cdf,internal,1,1,,0,scipy.special._ufuncs._cosine_cdf,scipy/special/functions.json#L2
+scipy.special._ufuncs._cosine_invcdf,,_cosine_invcdf,internal,1,1,,0,scipy.special._ufuncs._cosine_invcdf,scipy/special/functions.json#L7
+scipy.special._ufuncs._ellip_harm,,_ellip_harm,internal,7,1,,0,scipy.special._ufuncs._ellip_harm,scipy/special/functions.json#L12
+scipy.special._ufuncs._factorial,,_factorial,internal,1,1,,0,scipy.special._ufuncs._factorial,scipy/special/functions.json#L189
+scipy.special._ufuncs._hypergeom_cdf,,_hypergeom_cdf,internal,4,1,,0,scipy.special._ufuncs._hypergeom_cdf,scipy/special/functions.json#L1001
+scipy.special._ufuncs._hypergeom_mean,,_hypergeom_mean,internal,3,1,,0,scipy.special._ufuncs._hypergeom_mean,scipy/special/functions.json#L1013
+scipy.special._ufuncs._hypergeom_pmf,,_hypergeom_pmf,internal,4,1,,0,scipy.special._ufuncs._hypergeom_pmf,scipy/special/functions.json#L995
+scipy.special._ufuncs._hypergeom_sf,,_hypergeom_sf,internal,4,1,,0,scipy.special._ufuncs._hypergeom_sf,scipy/special/functions.json#L1007
+scipy.special._ufuncs._hypergeom_skewness,,_hypergeom_skewness,internal,3,1,,0,scipy.special._ufuncs._hypergeom_skewness,scipy/special/functions.json#L1025
+scipy.special._ufuncs._hypergeom_variance,,_hypergeom_variance,internal,3,1,,0,scipy.special._ufuncs._hypergeom_variance,scipy/special/functions.json#L1019
+scipy.special._ufuncs._igam_fac,,_igam_fac,internal,2,1,,0,scipy.special._ufuncs._igam_fac,scipy/special/functions.json#L20
+scipy.special._ufuncs._invgauss_isf,,_invgauss_isf,internal,3,1,,0,scipy.special._ufuncs._invgauss_isf,scipy/special/functions.json#L779
+scipy.special._ufuncs._invgauss_ppf,,_invgauss_ppf,internal,3,1,,0,scipy.special._ufuncs._invgauss_ppf,scipy/special/functions.json#L773
+scipy.special._ufuncs._kolmogc,,_kolmogc,internal,1,1,,0,scipy.special._ufuncs._kolmogc,scipy/special/functions.json#L443
+scipy.special._ufuncs._kolmogci,,_kolmogci,internal,1,1,,0,scipy.special._ufuncs._kolmogci,scipy/special/functions.json#L448
+scipy.special._ufuncs._kolmogp,,_kolmogp,internal,1,1,,0,scipy.special._ufuncs._kolmogp,scipy/special/functions.json#L458
+scipy.special._ufuncs._lanczos_sum_expg_scaled,,_lanczos_sum_expg_scaled,internal,1,1,,0,scipy.special._ufuncs._lanczos_sum_expg_scaled,scipy/special/functions.json#L25
+scipy.special._ufuncs._landau_cdf,,_landau_cdf,internal,3,1,,0,scipy.special._ufuncs._landau_cdf,scipy/special/functions.json#L474
+scipy.special._ufuncs._landau_isf,,_landau_isf,internal,3,1,,0,scipy.special._ufuncs._landau_isf,scipy/special/functions.json#L492
+scipy.special._ufuncs._landau_pdf,,_landau_pdf,internal,3,1,,0,scipy.special._ufuncs._landau_pdf,scipy/special/functions.json#L468
+scipy.special._ufuncs._landau_ppf,,_landau_ppf,internal,3,1,,0,scipy.special._ufuncs._landau_ppf,scipy/special/functions.json#L486
+scipy.special._ufuncs._landau_sf,,_landau_sf,internal,3,1,,0,scipy.special._ufuncs._landau_sf,scipy/special/functions.json#L480
+scipy.special._ufuncs._lgam1p,,_lgam1p,internal,1,1,,0,scipy.special._ufuncs._lgam1p,scipy/special/functions.json#L30
+scipy.special._ufuncs._nbinom_cdf,,_nbinom_cdf,internal,3,1,,0,scipy.special._ufuncs._nbinom_cdf,scipy/special/functions.json#L947
+scipy.special._ufuncs._nbinom_isf,,_nbinom_isf,internal,3,1,,0,scipy.special._ufuncs._nbinom_isf,scipy/special/functions.json#L965
+scipy.special._ufuncs._nbinom_kurtosis_excess,,_nbinom_kurtosis_excess,internal,2,1,,0,scipy.special._ufuncs._nbinom_kurtosis_excess,scipy/special/functions.json#L989
+scipy.special._ufuncs._nbinom_mean,,_nbinom_mean,internal,2,1,,0,scipy.special._ufuncs._nbinom_mean,scipy/special/functions.json#L971
+scipy.special._ufuncs._nbinom_pmf,,_nbinom_pmf,internal,3,1,,0,scipy.special._ufuncs._nbinom_pmf,scipy/special/functions.json#L941
+scipy.special._ufuncs._nbinom_ppf,,_nbinom_ppf,internal,3,1,,0,scipy.special._ufuncs._nbinom_ppf,scipy/special/functions.json#L953
+scipy.special._ufuncs._nbinom_sf,,_nbinom_sf,internal,3,1,,0,scipy.special._ufuncs._nbinom_sf,scipy/special/functions.json#L959
+scipy.special._ufuncs._nbinom_skewness,,_nbinom_skewness,internal,2,1,,0,scipy.special._ufuncs._nbinom_skewness,scipy/special/functions.json#L983
+scipy.special._ufuncs._nbinom_variance,,_nbinom_variance,internal,2,1,,0,scipy.special._ufuncs._nbinom_variance,scipy/special/functions.json#L977
+scipy.special._ufuncs._ncf_isf,,_ncf_isf,internal,4,1,,0,scipy.special._ufuncs._ncf_isf,scipy/special/functions.json#L827
+scipy.special._ufuncs._ncf_kurtosis_excess,,_ncf_kurtosis_excess,internal,3,1,,0,scipy.special._ufuncs._ncf_kurtosis_excess,scipy/special/functions.json#L851
+scipy.special._ufuncs._ncf_mean,,_ncf_mean,internal,3,1,,0,scipy.special._ufuncs._ncf_mean,scipy/special/functions.json#L833
+scipy.special._ufuncs._ncf_pdf,,_ncf_pdf,internal,4,1,,0,scipy.special._ufuncs._ncf_pdf,scipy/special/functions.json#L815
+scipy.special._ufuncs._ncf_sf,,_ncf_sf,internal,4,1,,0,scipy.special._ufuncs._ncf_sf,scipy/special/functions.json#L821
+scipy.special._ufuncs._ncf_skewness,,_ncf_skewness,internal,3,1,,0,scipy.special._ufuncs._ncf_skewness,scipy/special/functions.json#L845
+scipy.special._ufuncs._ncf_variance,,_ncf_variance,internal,3,1,,0,scipy.special._ufuncs._ncf_variance,scipy/special/functions.json#L839
+scipy.special._ufuncs._nct_isf,,_nct_isf,internal,3,1,,0,scipy.special._ufuncs._nct_isf,scipy/special/functions.json#L869
+scipy.special._ufuncs._nct_kurtosis_excess,,_nct_kurtosis_excess,internal,2,1,,0,scipy.special._ufuncs._nct_kurtosis_excess,scipy/special/functions.json#L893
+scipy.special._ufuncs._nct_mean,,_nct_mean,internal,2,1,,0,scipy.special._ufuncs._nct_mean,scipy/special/functions.json#L875
+scipy.special._ufuncs._nct_pdf,,_nct_pdf,internal,3,1,,0,scipy.special._ufuncs._nct_pdf,scipy/special/functions.json#L857
+scipy.special._ufuncs._nct_sf,,_nct_sf,internal,3,1,,0,scipy.special._ufuncs._nct_sf,scipy/special/functions.json#L863
+scipy.special._ufuncs._nct_skewness,,_nct_skewness,internal,2,1,,0,scipy.special._ufuncs._nct_skewness,scipy/special/functions.json#L887
+scipy.special._ufuncs._nct_variance,,_nct_variance,internal,2,1,,0,scipy.special._ufuncs._nct_variance,scipy/special/functions.json#L881
+scipy.special._ufuncs._ncx2_isf,,_ncx2_isf,internal,3,1,,0,scipy.special._ufuncs._ncx2_isf,scipy/special/functions.json#L809
+scipy.special._ufuncs._ncx2_pdf,,_ncx2_pdf,internal,3,1,,0,scipy.special._ufuncs._ncx2_pdf,scipy/special/functions.json#L797
+scipy.special._ufuncs._ncx2_sf,,_ncx2_sf,internal,3,1,,0,scipy.special._ufuncs._ncx2_sf,scipy/special/functions.json#L803
+scipy.special._ufuncs._sf_error_test_function,,_sf_error_test_function,internal,1,1,,0,scipy.special._ufuncs._sf_error_test_function,scipy/special/functions.json#L35
+scipy.special._ufuncs._skewnorm_cdf,,_skewnorm_cdf,internal,4,1,,0,scipy.special._ufuncs._skewnorm_cdf,scipy/special/functions.json#L899
+scipy.special._ufuncs._skewnorm_isf,,_skewnorm_isf,internal,4,1,,0,scipy.special._ufuncs._skewnorm_isf,scipy/special/functions.json#L911
+scipy.special._ufuncs._skewnorm_ppf,,_skewnorm_ppf,internal,4,1,,0,scipy.special._ufuncs._skewnorm_ppf,scipy/special/functions.json#L905
+scipy.special._ufuncs._smirnovc,,_smirnovc,internal,2,1,,0,scipy.special._ufuncs._smirnovc,scipy/special/functions.json#L675
+scipy.special._ufuncs._smirnovci,,_smirnovci,internal,2,1,,0,scipy.special._ufuncs._smirnovci,scipy/special/functions.json#L683
+scipy.special._ufuncs._smirnovp,,_smirnovp,internal,2,1,,0,scipy.special._ufuncs._smirnovp,scipy/special/functions.json#L699
+scipy.special._ufuncs._stirling2_inexact,,_stirling2_inexact,internal,2,1,,0,scipy.special._ufuncs._stirling2_inexact,scipy/special/functions.json#L732
+scipy.special._ufuncs._struve_asymp_large_z,,_struve_asymp_large_z,internal,3,2,,0,scipy.special._ufuncs._struve_asymp_large_z,scipy/special/functions.json#L40
+scipy.special._ufuncs._struve_bessel_series,,_struve_bessel_series,internal,3,2,,0,scipy.special._ufuncs._struve_bessel_series,scipy/special/functions.json#L45
+scipy.special._ufuncs._struve_power_series,,_struve_power_series,internal,3,2,,0,scipy.special._ufuncs._struve_power_series,scipy/special/functions.json#L50
+scipy.special.agm,,agm,public,2,1,,0,scipy.special._ufuncs.agm,scipy/special/functions.json#L55
+scipy.special.airy,,airy,public,1,4,,None,scipy.special._special_ufuncs.airy scipy.special._ufuncs.airy,scipy/special/_special_ufuncs.cpp#L280
+scipy.special.airye,,airye,public,1,4,,None,scipy.special._special_ufuncs.airye scipy.special._ufuncs.airye,scipy/special/_special_ufuncs.cpp#L286
+scipy.special.assoc_legendre_p,"norm=False, diff_n=0",assoc_legendre_p,public,4,1,"(),(),(),()->(1)",None,scipy.special._special_ufuncs.assoc_legendre_p,scipy/special/_special_ufuncs.cpp#L840
+scipy.special.assoc_legendre_p,"norm=False, diff_n=1",assoc_legendre_p,public,4,1,"(),(),(),()->(2)",None,scipy.special._special_ufuncs.assoc_legendre_p,scipy/special/_special_ufuncs.cpp#L840
+scipy.special.assoc_legendre_p,"norm=False, diff_n=2",assoc_legendre_p,public,4,1,"(),(),(),()->(3)",None,scipy.special._special_ufuncs.assoc_legendre_p,scipy/special/_special_ufuncs.cpp#L840
+scipy.special.assoc_legendre_p,"norm=True, diff_n=0",assoc_legendre_p,public,4,1,"(),(),(),()->(1)",None,scipy.special._special_ufuncs.assoc_legendre_p,scipy/special/_special_ufuncs.cpp#L840
+scipy.special.assoc_legendre_p,"norm=True, diff_n=1",assoc_legendre_p,public,4,1,"(),(),(),()->(2)",None,scipy.special._special_ufuncs.assoc_legendre_p,scipy/special/_special_ufuncs.cpp#L840
+scipy.special.assoc_legendre_p,"norm=True, diff_n=2",assoc_legendre_p,public,4,1,"(),(),(),()->(3)",None,scipy.special._special_ufuncs.assoc_legendre_p,scipy/special/_special_ufuncs.cpp#L840
+scipy.special.assoc_legendre_p_all,"norm=False, diff_n=0",assoc_legendre_p_all,public,2,1,"(),()->(np1,mpmp1,1)",None,scipy.special._gufuncs.assoc_legendre_p_all,scipy/special/_gufuncs.cpp#L252
+scipy.special.assoc_legendre_p_all,"norm=False, diff_n=1",assoc_legendre_p_all,public,2,1,"(),()->(np1,mpmp1,2)",None,scipy.special._gufuncs.assoc_legendre_p_all,scipy/special/_gufuncs.cpp#L252
+scipy.special.assoc_legendre_p_all,"norm=False, diff_n=2",assoc_legendre_p_all,public,2,1,"(),()->(np1,mpmp1,3)",None,scipy.special._gufuncs.assoc_legendre_p_all,scipy/special/_gufuncs.cpp#L252
+scipy.special.assoc_legendre_p_all,"norm=True, diff_n=0",assoc_legendre_p_all,public,2,1,"(),()->(np1,mpmp1,1)",None,scipy.special._gufuncs.assoc_legendre_p_all,scipy/special/_gufuncs.cpp#L252
+scipy.special.assoc_legendre_p_all,"norm=True, diff_n=1",assoc_legendre_p_all,public,2,1,"(),()->(np1,mpmp1,2)",None,scipy.special._gufuncs.assoc_legendre_p_all,scipy/special/_gufuncs.cpp#L252
+scipy.special.assoc_legendre_p_all,"norm=True, diff_n=2",assoc_legendre_p_all,public,2,1,"(),()->(np1,mpmp1,3)",None,scipy.special._gufuncs.assoc_legendre_p_all,scipy/special/_gufuncs.cpp#L252
+scipy.special.bdtr,,bdtr,public,3,1,,0,scipy.special._ufuncs.bdtr,scipy/special/functions.json#L60
+scipy.special.bdtrc,,bdtrc,public,3,1,,0,scipy.special._ufuncs.bdtrc,scipy/special/functions.json#L68
+scipy.special.bdtri,,bdtri,public,3,1,,0,scipy.special._ufuncs.bdtri,scipy/special/functions.json#L76
+scipy.special.bdtrik,,bdtrik,public,3,1,,0,scipy.special._ufuncs.bdtrik,scipy/special/functions.json#L84
+scipy.special.bdtrin,,bdtrin,public,3,1,,0,scipy.special._ufuncs.bdtrin,scipy/special/functions.json#L96
+scipy.special.bei,,bei,public,1,1,,None,scipy.special._special_ufuncs.bei scipy.special._ufuncs.bei,scipy/special/_special_ufuncs.cpp#L290
+scipy.special.beip,,beip,public,1,1,,None,scipy.special._special_ufuncs.beip scipy.special._ufuncs.beip,scipy/special/_special_ufuncs.cpp#L294
+scipy.special.ber,,ber,public,1,1,,None,scipy.special._special_ufuncs.ber scipy.special._ufuncs.ber,scipy/special/_special_ufuncs.cpp#L298
+scipy.special.berp,,berp,public,1,1,,None,scipy.special._special_ufuncs.berp scipy.special._ufuncs.berp,scipy/special/_special_ufuncs.cpp#L302
+scipy.special.besselpoly,,besselpoly,public,3,1,,None,scipy.special._special_ufuncs.besselpoly scipy.special._ufuncs.besselpoly,scipy/special/_special_ufuncs.cpp#L307
+scipy.special.beta,,beta,public,2,1,,None,scipy.special._special_ufuncs.beta scipy.special._ufuncs.beta,scipy/special/_special_ufuncs.cpp#L311
+scipy.special.betainc,,betainc,public,3,1,,0,scipy.special._ufuncs.betainc,scipy/special/functions.json#L102
+scipy.special.betaincc,,betaincc,public,3,1,,0,scipy.special._ufuncs.betaincc,scipy/special/functions.json#L108
+scipy.special.betainccinv,,betainccinv,public,3,1,,0,scipy.special._ufuncs.betainccinv,scipy/special/functions.json#L120
+scipy.special.betaincinv,,betaincinv,public,3,1,,0,scipy.special._ufuncs.betaincinv,scipy/special/functions.json#L114
+scipy.special.betaln,,betaln,public,2,1,,None,scipy.special._special_ufuncs.betaln scipy.special._ufuncs.betaln,scipy/special/_special_ufuncs.cpp#L315
+scipy.special.binom,,binom,public,2,1,,None,scipy.special._special_ufuncs.binom scipy.special._ufuncs.binom,scipy/special/_special_ufuncs.cpp#L319
+scipy.special.boxcox,,boxcox,public,2,1,,0,scipy.special._ufuncs.boxcox,scipy/special/functions.json#L126
+scipy.special.boxcox1p,,boxcox1p,public,2,1,,0,scipy.special._ufuncs.boxcox1p,scipy/special/functions.json#L131
+scipy.special.btdtria,,btdtria,public,3,1,,0,scipy.special._ufuncs.btdtria,scipy/special/functions.json#L136
+scipy.special.btdtrib,,btdtrib,public,3,1,,0,scipy.special._ufuncs.btdtrib,scipy/special/functions.json#L142
+scipy.special.cbrt,,cbrt,public,1,1,,None,scipy.special._special_ufuncs.cbrt scipy.special._ufuncs.cbrt,scipy/special/_special_ufuncs.cpp#L323
+scipy.special.chdtr,,chdtr,public,2,1,,0,scipy.special._ufuncs.chdtr,scipy/special/functions.json#L148
+scipy.special.chdtrc,,chdtrc,public,2,1,,0,scipy.special._ufuncs.chdtrc,scipy/special/functions.json#L153
+scipy.special.chdtri,,chdtri,public,2,1,,0,scipy.special._ufuncs.chdtri,scipy/special/functions.json#L158
+scipy.special.chdtriv,,chdtriv,public,2,1,,0,scipy.special._ufuncs.chdtriv,scipy/special/functions.json#L163
+scipy.special.chndtr,,chndtr,public,3,1,,0,scipy.special._ufuncs.chndtr,scipy/special/functions.json#L169
+scipy.special.chndtridf,,chndtridf,public,3,1,,0,scipy.special._ufuncs.chndtridf,scipy/special/functions.json#L174
+scipy.special.chndtrinc,,chndtrinc,public,3,1,,0,scipy.special._ufuncs.chndtrinc,scipy/special/functions.json#L179
+scipy.special.chndtrix,,chndtrix,public,3,1,,0,scipy.special._ufuncs.chndtrix,scipy/special/functions.json#L184
+scipy.special.cosdg,,cosdg,public,1,1,,None,scipy.special._special_ufuncs.cosdg scipy.special._ufuncs.cosdg,scipy/special/_special_ufuncs.cpp#L327
+scipy.special.cosm1,,cosm1,public,1,1,,None,scipy.special._special_ufuncs.cosm1 scipy.special._ufuncs.cosm1,scipy/special/_special_ufuncs.cpp#L331
+scipy.special.cotdg,,cotdg,public,1,1,,None,scipy.special._special_ufuncs.cotdg scipy.special._ufuncs.cotdg,scipy/special/_special_ufuncs.cpp#L335
+scipy.special.dawsn,,dawsn,public,1,1,,None,scipy.special._special_ufuncs.dawsn scipy.special._ufuncs.dawsn,scipy/special/_special_ufuncs.cpp#L437
+scipy.special.digamma,,psi,public,1,1,,None,scipy.special._special_ufuncs.psi scipy.special._ufuncs.psi,scipy/special/_special_ufuncs.cpp#L983
+scipy.special.ellipe,,ellipe,public,1,1,,None,scipy.special._special_ufuncs.ellipe scipy.special._ufuncs.ellipe,scipy/special/_special_ufuncs.cpp#L344
+scipy.special.ellipeinc,,ellipeinc,public,2,1,,None,scipy.special._special_ufuncs.ellipeinc scipy.special._ufuncs.ellipeinc,scipy/special/_special_ufuncs.cpp#L349
+scipy.special.ellipj,,ellipj,public,2,4,,None,scipy.special._special_ufuncs.ellipj scipy.special._ufuncs.ellipj,scipy/special/_special_ufuncs.cpp#L340
+scipy.special.ellipk,,ellipk,public,1,1,,None,scipy.special._special_ufuncs.ellipk scipy.special._ufuncs.ellipk,scipy/special/_special_ufuncs.cpp#L353
+scipy.special.ellipkinc,,ellipkinc,public,2,1,,None,scipy.special._special_ufuncs.ellipkinc scipy.special._ufuncs.ellipkinc,scipy/special/_special_ufuncs.cpp#L358
+scipy.special.ellipkm1,,ellipkm1,public,1,1,,None,scipy.special._special_ufuncs.ellipkm1 scipy.special._ufuncs.ellipkm1,scipy/special/_special_ufuncs.cpp#L363
+scipy.special.elliprc,,elliprc,public,2,1,,0,scipy.special._ufuncs.elliprc,scipy/special/functions.json#L194
+scipy.special.elliprd,,elliprd,public,3,1,,0,scipy.special._ufuncs.elliprd,scipy/special/functions.json#L200
+scipy.special.elliprf,,elliprf,public,3,1,,0,scipy.special._ufuncs.elliprf,scipy/special/functions.json#L206
+scipy.special.elliprg,,elliprg,public,3,1,,0,scipy.special._ufuncs.elliprg,scipy/special/functions.json#L212
+scipy.special.elliprj,,elliprj,public,4,1,,0,scipy.special._ufuncs.elliprj,scipy/special/functions.json#L218
+scipy.special.entr,,entr,public,1,1,,0,scipy.special._ufuncs.entr,scipy/special/functions.json#L224
+scipy.special.erf,,erf,public,1,1,,None,scipy.special._special_ufuncs.erf scipy.special._ufuncs.erf,scipy/special/_special_ufuncs.cpp#L404
+scipy.special.erfc,,erfc,public,1,1,,None,scipy.special._special_ufuncs.erfc scipy.special._ufuncs.erfc,scipy/special/_special_ufuncs.cpp#L410
+scipy.special.erfcinv,,erfcinv,public,1,1,,0,scipy.special._ufuncs.erfcinv,scipy/special/functions.json#L235
+scipy.special.erfcx,,erfcx,public,1,1,,None,scipy.special._special_ufuncs.erfcx scipy.special._ufuncs.erfcx,scipy/special/_special_ufuncs.cpp#L416
+scipy.special.erfi,,erfi,public,1,1,,None,scipy.special._special_ufuncs.erfi scipy.special._ufuncs.erfi,scipy/special/_special_ufuncs.cpp#L422
+scipy.special.erfinv,,erfinv,public,1,1,,0,scipy.special._ufuncs.erfinv,scipy/special/functions.json#L229
+scipy.special.eval_chebyc,,eval_chebyc,public,2,1,,0,scipy.special._ufuncs.eval_chebyc,scipy/special/functions.json#L240
+scipy.special.eval_chebys,,eval_chebys,public,2,1,,0,scipy.special._ufuncs.eval_chebys,scipy/special/functions.json#L247
+scipy.special.eval_chebyt,,eval_chebyt,public,2,1,,0,scipy.special._ufuncs.eval_chebyt,scipy/special/functions.json#L254
+scipy.special.eval_chebyu,,eval_chebyu,public,2,1,,0,scipy.special._ufuncs.eval_chebyu,scipy/special/functions.json#L261
+scipy.special.eval_gegenbauer,,eval_gegenbauer,public,3,1,,0,scipy.special._ufuncs.eval_gegenbauer,scipy/special/functions.json#L268
+scipy.special.eval_genlaguerre,,eval_genlaguerre,public,3,1,,0,scipy.special._ufuncs.eval_genlaguerre,scipy/special/functions.json#L275
+scipy.special.eval_hermite,,eval_hermite,public,2,1,,0,scipy.special._ufuncs.eval_hermite,scipy/special/functions.json#L282
+scipy.special.eval_hermitenorm,,eval_hermitenorm,public,2,1,,0,scipy.special._ufuncs.eval_hermitenorm,scipy/special/functions.json#L287
+scipy.special.eval_jacobi,,eval_jacobi,public,4,1,,0,scipy.special._ufuncs.eval_jacobi,scipy/special/functions.json#L292
+scipy.special.eval_laguerre,,eval_laguerre,public,2,1,,0,scipy.special._ufuncs.eval_laguerre,scipy/special/functions.json#L299
+scipy.special.eval_legendre,,eval_legendre,public,2,1,,0,scipy.special._ufuncs.eval_legendre,scipy/special/functions.json#L306
+scipy.special.eval_sh_chebyt,,eval_sh_chebyt,public,2,1,,0,scipy.special._ufuncs.eval_sh_chebyt,scipy/special/functions.json#L313
+scipy.special.eval_sh_chebyu,,eval_sh_chebyu,public,2,1,,0,scipy.special._ufuncs.eval_sh_chebyu,scipy/special/functions.json#L320
+scipy.special.eval_sh_jacobi,,eval_sh_jacobi,public,4,1,,0,scipy.special._ufuncs.eval_sh_jacobi,scipy/special/functions.json#L327
+scipy.special.eval_sh_legendre,,eval_sh_legendre,public,2,1,,0,scipy.special._ufuncs.eval_sh_legendre,scipy/special/functions.json#L334
+scipy.special.exp1,,exp1,public,1,1,,None,scipy.special._special_ufuncs.exp1 scipy.special._ufuncs.exp1,scipy/special/_special_ufuncs.cpp#L369
+scipy.special.exp10,,exp10,public,1,1,,None,scipy.special._special_ufuncs.exp10 scipy.special._ufuncs.exp10,scipy/special/_special_ufuncs.cpp#L399
+scipy.special.exp2,,exp2,public,1,1,,None,scipy.special._special_ufuncs.exp2 scipy.special._ufuncs.exp2,scipy/special/_special_ufuncs.cpp#L395
+scipy.special.expi,,expi,public,1,1,,None,scipy.special._special_ufuncs.expi scipy.special._ufuncs.expi,scipy/special/_special_ufuncs.cpp#L375
+scipy.special.expit,,expit,public,1,1,,None,scipy.special._special_ufuncs.expit scipy.special._ufuncs.expit,scipy/special/_special_ufuncs.cpp#L381
+scipy.special.expm1,,expm1,public,1,1,,None,scipy.special._special_ufuncs.expm1 scipy.special._ufuncs.expm1,scipy/special/_special_ufuncs.cpp#L391
+scipy.special.expn,,expn,public,2,1,,0,scipy.special._ufuncs.expn,scipy/special/functions.json#L341
+scipy.special.exprel,,exprel,public,1,1,,None,scipy.special._special_ufuncs.exprel scipy.special._ufuncs.exprel,scipy/special/_special_ufuncs.cpp#L385
+scipy.special.fdtr,,fdtr,public,3,1,,0,scipy.special._ufuncs.fdtr,scipy/special/functions.json#L349
+scipy.special.fdtrc,,fdtrc,public,3,1,,0,scipy.special._ufuncs.fdtrc,scipy/special/functions.json#L355
+scipy.special.fdtri,,fdtri,public,3,1,,0,scipy.special._ufuncs.fdtri,scipy/special/functions.json#L361
+scipy.special.fdtridfd,,fdtridfd,public,3,1,,0,scipy.special._ufuncs.fdtridfd,scipy/special/functions.json#L367
+scipy.special.fresnel,,fresnel,public,1,2,,None,scipy.special._special_ufuncs.fresnel scipy.special._ufuncs.fresnel,scipy/special/_special_ufuncs.cpp#L455
+scipy.special.gamma,,gamma,public,1,1,,None,scipy.special._special_ufuncs.gamma scipy.special._ufuncs.gamma,scipy/special/_special_ufuncs.cpp#L461
+scipy.special.gammainc,,gammainc,public,2,1,,None,scipy.special._special_ufuncs.gammainc scipy.special._ufuncs.gammainc,scipy/special/_special_ufuncs.cpp#L466
+scipy.special.gammaincc,,gammaincc,public,2,1,,None,scipy.special._special_ufuncs.gammaincc scipy.special._ufuncs.gammaincc,scipy/special/_special_ufuncs.cpp#L476
+scipy.special.gammainccinv,,gammainccinv,public,2,1,,None,scipy.special._special_ufuncs.gammainccinv scipy.special._ufuncs.gammainccinv,scipy/special/_special_ufuncs.cpp#L481
+scipy.special.gammaincinv,,gammaincinv,public,2,1,,None,scipy.special._special_ufuncs.gammaincinv scipy.special._ufuncs.gammaincinv,scipy/special/_special_ufuncs.cpp#L471
+scipy.special.gammaln,,gammaln,public,1,1,,None,scipy.special._special_ufuncs.gammaln scipy.special._ufuncs.gammaln,scipy/special/_special_ufuncs.cpp#L486
+scipy.special.gammasgn,,gammasgn,public,1,1,,None,scipy.special._special_ufuncs.gammasgn scipy.special._ufuncs.gammasgn,scipy/special/_special_ufuncs.cpp#L491
+scipy.special.gdtr,,gdtr,public,3,1,,0,scipy.special._ufuncs.gdtr,scipy/special/functions.json#L371
+scipy.special.gdtrc,,gdtrc,public,3,1,,0,scipy.special._ufuncs.gdtrc,scipy/special/functions.json#L376
+scipy.special.gdtria,,gdtria,public,3,1,,0,scipy.special._ufuncs.gdtria,scipy/special/functions.json#L381
+scipy.special.gdtrib,,gdtrib,public,3,1,,0,scipy.special._ufuncs.gdtrib,scipy/special/functions.json#L386
+scipy.special.gdtrix,,gdtrix,public,3,1,,0,scipy.special._ufuncs.gdtrix,scipy/special/functions.json#L391
+scipy.special.hankel1,,hankel1,public,2,1,,None,scipy.special._special_ufuncs.hankel1 scipy.special._ufuncs.hankel1,scipy/special/_special_ufuncs.cpp#L502
+scipy.special.hankel1e,,hankel1e,public,2,1,,None,scipy.special._special_ufuncs.hankel1e scipy.special._ufuncs.hankel1e,scipy/special/_special_ufuncs.cpp#L507
+scipy.special.hankel2,,hankel2,public,2,1,,None,scipy.special._special_ufuncs.hankel2 scipy.special._ufuncs.hankel2,scipy/special/_special_ufuncs.cpp#L512
+scipy.special.hankel2e,,hankel2e,public,2,1,,None,scipy.special._special_ufuncs.hankel2e scipy.special._ufuncs.hankel2e,scipy/special/_special_ufuncs.cpp#L517
+scipy.special.huber,,huber,public,2,1,,0,scipy.special._ufuncs.huber,scipy/special/functions.json#L396
+scipy.special.hyp0f1,,hyp0f1,public,2,1,,0,scipy.special._ufuncs.hyp0f1,scipy/special/functions.json#L401
+scipy.special.hyp1f1,,hyp1f1,public,3,1,,0,scipy.special._ufuncs.hyp1f1,scipy/special/functions.json#L407
+scipy.special.hyp2f1,,hyp2f1,public,4,1,,None,scipy.special._special_ufuncs.hyp2f1 scipy.special._ufuncs.hyp2f1,scipy/special/_special_ufuncs.cpp#L497
+scipy.special.hyperu,,hyperu,public,3,1,,0,scipy.special._ufuncs.hyperu,scipy/special/functions.json#L415
+scipy.special.i0,,i0,public,1,1,,None,scipy.special._special_ufuncs.i0 scipy.special._ufuncs.i0,scipy/special/_special_ufuncs.cpp#L562
+scipy.special.i0e,,i0e,public,1,1,,None,scipy.special._special_ufuncs.i0e scipy.special._ufuncs.i0e,scipy/special/_special_ufuncs.cpp#L567
+scipy.special.i1,,i1,public,1,1,,None,scipy.special._special_ufuncs.i1 scipy.special._ufuncs.i1,scipy/special/_special_ufuncs.cpp#L572
+scipy.special.i1e,,i1e,public,1,1,,None,scipy.special._special_ufuncs.i1e scipy.special._ufuncs.i1e,scipy/special/_special_ufuncs.cpp#L577
+scipy.special.inv_boxcox,,inv_boxcox,public,2,1,,0,scipy.special._ufuncs.inv_boxcox,scipy/special/functions.json#L420
+scipy.special.inv_boxcox1p,,inv_boxcox1p,public,2,1,,0,scipy.special._ufuncs.inv_boxcox1p,scipy/special/functions.json#L425
+scipy.special.it2i0k0,,it2i0k0,public,1,2,,None,scipy.special._special_ufuncs.it2i0k0 scipy.special._ufuncs.it2i0k0,scipy/special/_special_ufuncs.cpp#L522
+scipy.special.it2j0y0,,it2j0y0,public,1,2,,None,scipy.special._special_ufuncs.it2j0y0 scipy.special._ufuncs.it2j0y0,scipy/special/_special_ufuncs.cpp#L527
+scipy.special.it2struve0,,it2struve0,public,1,1,,None,scipy.special._special_ufuncs.it2struve0 scipy.special._ufuncs.it2struve0,scipy/special/_special_ufuncs.cpp#L532
+scipy.special.itairy,,itairy,public,1,4,,None,scipy.special._special_ufuncs.itairy scipy.special._ufuncs.itairy,scipy/special/_special_ufuncs.cpp#L537
+scipy.special.iti0k0,,iti0k0,public,1,2,,None,scipy.special._special_ufuncs.iti0k0 scipy.special._ufuncs.iti0k0,scipy/special/_special_ufuncs.cpp#L542
+scipy.special.itj0y0,,itj0y0,public,1,2,,None,scipy.special._special_ufuncs.itj0y0 scipy.special._ufuncs.itj0y0,scipy/special/_special_ufuncs.cpp#L547
+scipy.special.itmodstruve0,,itmodstruve0,public,1,1,,None,scipy.special._special_ufuncs.itmodstruve0 scipy.special._ufuncs.itmodstruve0,scipy/special/_special_ufuncs.cpp#L552
+scipy.special.itstruve0,,itstruve0,public,1,1,,None,scipy.special._special_ufuncs.itstruve0 scipy.special._ufuncs.itstruve0,scipy/special/_special_ufuncs.cpp#L557
+scipy.special.iv,,iv,public,2,1,,None,scipy.special._special_ufuncs.iv scipy.special._ufuncs.iv,scipy/special/_special_ufuncs.cpp#L583
+scipy.special.ive,,ive,public,2,1,,None,scipy.special._special_ufuncs.ive scipy.special._ufuncs.ive,scipy/special/_special_ufuncs.cpp#L599
+scipy.special.j0,,j0,public,1,1,,None,scipy.special._special_ufuncs.j0 scipy.special._ufuncs.j0,scipy/special/_special_ufuncs.cpp#L604
+scipy.special.j1,,j1,public,1,1,,None,scipy.special._special_ufuncs.j1 scipy.special._ufuncs.j1,scipy/special/_special_ufuncs.cpp#L609
+scipy.special.jn,,jv,public,2,1,,None,scipy.special._special_ufuncs.jv scipy.special._ufuncs.jv scipy.special._ufuncs.jn,scipy/special/_special_ufuncs.cpp#L615
+scipy.special.jv,,jv,public,2,1,,None,scipy.special._special_ufuncs.jv scipy.special._ufuncs.jv scipy.special._ufuncs.jn,scipy/special/_special_ufuncs.cpp#L615
+scipy.special.jve,,jve,public,2,1,,None,scipy.special._special_ufuncs.jve scipy.special._ufuncs.jve,scipy/special/_special_ufuncs.cpp#L621
+scipy.special.k0,,k0,public,1,1,,None,scipy.special._special_ufuncs.k0 scipy.special._ufuncs.k0,scipy/special/_special_ufuncs.cpp#L647
+scipy.special.k0e,,k0e,public,1,1,,None,scipy.special._special_ufuncs.k0e scipy.special._ufuncs.k0e,scipy/special/_special_ufuncs.cpp#L652
+scipy.special.k1,,k1,public,1,1,,None,scipy.special._special_ufuncs.k1 scipy.special._ufuncs.k1,scipy/special/_special_ufuncs.cpp#L657
+scipy.special.k1e,,k1e,public,1,1,,None,scipy.special._special_ufuncs.k1e scipy.special._ufuncs.k1e,scipy/special/_special_ufuncs.cpp#L662
+scipy.special.kei,,kei,public,1,1,,None,scipy.special._special_ufuncs.kei scipy.special._ufuncs.kei,scipy/special/_special_ufuncs.cpp#L625
+scipy.special.keip,,keip,public,1,1,,None,scipy.special._special_ufuncs.keip scipy.special._ufuncs.keip,scipy/special/_special_ufuncs.cpp#L629
+scipy.special.kelvin,,kelvin,public,1,4,,None,scipy.special._special_ufuncs.kelvin scipy.special._ufuncs.kelvin,scipy/special/_special_ufuncs.cpp#L634
+scipy.special.ker,,ker,public,1,1,,None,scipy.special._special_ufuncs.ker scipy.special._ufuncs.ker,scipy/special/_special_ufuncs.cpp#L638
+scipy.special.kerp,,kerp,public,1,1,,None,scipy.special._special_ufuncs.kerp scipy.special._ufuncs.kerp,scipy/special/_special_ufuncs.cpp#L642
+scipy.special.kl_div,,kl_div,public,2,1,,0,scipy.special._ufuncs.kl_div,scipy/special/functions.json#L430
+scipy.special.kn,,kn,public,2,1,,0,scipy.special._ufuncs.kn,scipy/special/functions.json#L435
+scipy.special.kolmogi,,kolmogi,public,1,1,,0,scipy.special._ufuncs.kolmogi,scipy/special/functions.json#L453
+scipy.special.kolmogorov,,kolmogorov,public,1,1,,0,scipy.special._ufuncs.kolmogorov,scipy/special/functions.json#L463
+scipy.special.kv,,kv,public,2,1,,None,scipy.special._special_ufuncs.kv scipy.special._ufuncs.kv,scipy/special/_special_ufuncs.cpp#L668
+scipy.special.kve,,kve,public,2,1,,None,scipy.special._special_ufuncs.kve scipy.special._ufuncs.kve,scipy/special/_special_ufuncs.cpp#L674
+scipy.special.legendre_p,diff_n=0,legendre_p,public,2,1,"(),()->(1)",None,scipy.special._special_ufuncs.legendre_p,scipy/special/_special_ufuncs.cpp#L741
+scipy.special.legendre_p,diff_n=1,legendre_p,public,2,1,"(),()->(2)",None,scipy.special._special_ufuncs.legendre_p,scipy/special/_special_ufuncs.cpp#L741
+scipy.special.legendre_p,diff_n=2,legendre_p,public,2,1,"(),()->(3)",None,scipy.special._special_ufuncs.legendre_p,scipy/special/_special_ufuncs.cpp#L741
+scipy.special.legendre_p_all,diff_n=0,legendre_p_all,public,1,1,"()->(np1,1)",None,scipy.special._gufuncs.legendre_p_all,scipy/special/_gufuncs.cpp#L158
+scipy.special.legendre_p_all,diff_n=1,legendre_p_all,public,1,1,"()->(np1,2)",None,scipy.special._gufuncs.legendre_p_all,scipy/special/_gufuncs.cpp#L158
+scipy.special.legendre_p_all,diff_n=2,legendre_p_all,public,1,1,"()->(np1,3)",None,scipy.special._gufuncs.legendre_p_all,scipy/special/_gufuncs.cpp#L158
+scipy.special.log1p,,log1p,public,1,1,,None,scipy.special._special_ufuncs.log1p scipy.special._ufuncs.log1p,scipy/special/_special_ufuncs.cpp#L680
+scipy.special.log_expit,,log_expit,public,1,1,,None,scipy.special._special_ufuncs.log_expit scipy.special._ufuncs.log_expit,scipy/special/_special_ufuncs.cpp#L708
+scipy.special.log_ndtr,,log_ndtr,public,1,1,,None,scipy.special._special_ufuncs.log_ndtr scipy.special._ufuncs.log_ndtr,scipy/special/_special_ufuncs.cpp#L449
+scipy.special.log_wright_bessel,,log_wright_bessel,public,3,1,,None,scipy.special._special_ufuncs.log_wright_bessel scipy.special._ufuncs.log_wright_bessel,scipy/special/_special_ufuncs.cpp#L713
+scipy.special.loggamma,,loggamma,public,1,1,,None,scipy.special._special_ufuncs.loggamma scipy.special._ufuncs.loggamma,scipy/special/_special_ufuncs.cpp#L725
+scipy.special.logit,,logit,public,1,1,,None,scipy.special._special_ufuncs.logit scipy.special._ufuncs.logit,scipy/special/_special_ufuncs.cpp#L719
+scipy.special.lpmv,,lpmv,public,3,1,,0,scipy.special._ufuncs.lpmv,scipy/special/functions.json#L498
+scipy.special.mathieu_a,,mathieu_a,public,2,1,,None,scipy.special._special_ufuncs.mathieu_a scipy.special._ufuncs.mathieu_a,scipy/special/_special_ufuncs.cpp#L845
+scipy.special.mathieu_b,,mathieu_b,public,2,1,,None,scipy.special._special_ufuncs.mathieu_b scipy.special._ufuncs.mathieu_b,scipy/special/_special_ufuncs.cpp#L850
+scipy.special.mathieu_cem,,mathieu_cem,public,3,2,,None,scipy.special._special_ufuncs.mathieu_cem scipy.special._ufuncs.mathieu_cem,scipy/special/_special_ufuncs.cpp#L855
+scipy.special.mathieu_modcem1,,mathieu_modcem1,public,3,2,,None,scipy.special._special_ufuncs.mathieu_modcem1 scipy.special._ufuncs.mathieu_modcem1,scipy/special/_special_ufuncs.cpp#L860
+scipy.special.mathieu_modcem2,,mathieu_modcem2,public,3,2,,None,scipy.special._special_ufuncs.mathieu_modcem2 scipy.special._ufuncs.mathieu_modcem2,scipy/special/_special_ufuncs.cpp#L865
+scipy.special.mathieu_modsem1,,mathieu_modsem1,public,3,2,,None,scipy.special._special_ufuncs.mathieu_modsem1 scipy.special._ufuncs.mathieu_modsem1,scipy/special/_special_ufuncs.cpp#L870
+scipy.special.mathieu_modsem2,,mathieu_modsem2,public,3,2,,None,scipy.special._special_ufuncs.mathieu_modsem2 scipy.special._ufuncs.mathieu_modsem2,scipy/special/_special_ufuncs.cpp#L875
+scipy.special.mathieu_sem,,mathieu_sem,public,3,2,,None,scipy.special._special_ufuncs.mathieu_sem scipy.special._ufuncs.mathieu_sem,scipy/special/_special_ufuncs.cpp#L880
+scipy.special.modfresnelm,,modfresnelm,public,1,2,,None,scipy.special._special_ufuncs.modfresnelm scipy.special._ufuncs.modfresnelm,scipy/special/_special_ufuncs.cpp#L885
+scipy.special.modfresnelp,,modfresnelp,public,1,2,,None,scipy.special._special_ufuncs.modfresnelp scipy.special._ufuncs.modfresnelp,scipy/special/_special_ufuncs.cpp#L890
+scipy.special.modstruve,,modstruve,public,2,1,,None,scipy.special._special_ufuncs.modstruve scipy.special._ufuncs.modstruve,scipy/special/_special_ufuncs.cpp#L895
+scipy.special.nbdtr,,nbdtr,public,3,1,,0,scipy.special._ufuncs.nbdtr,scipy/special/functions.json#L503
+scipy.special.nbdtrc,,nbdtrc,public,3,1,,0,scipy.special._ufuncs.nbdtrc,scipy/special/functions.json#L511
+scipy.special.nbdtri,,nbdtri,public,3,1,,0,scipy.special._ufuncs.nbdtri,scipy/special/functions.json#L519
+scipy.special.nbdtrik,,nbdtrik,public,3,1,,0,scipy.special._ufuncs.nbdtrik,scipy/special/functions.json#L527
+scipy.special.nbdtrin,,nbdtrin,public,3,1,,0,scipy.special._ufuncs.nbdtrin,scipy/special/functions.json#L533
+scipy.special.ncfdtr,,ncfdtr,public,4,1,,0,scipy.special._ufuncs.ncfdtr,scipy/special/functions.json#L539
+scipy.special.ncfdtri,,ncfdtri,public,4,1,,0,scipy.special._ufuncs.ncfdtri,scipy/special/functions.json#L545
+scipy.special.ncfdtridfd,,ncfdtridfd,public,4,1,,0,scipy.special._ufuncs.ncfdtridfd,scipy/special/functions.json#L551
+scipy.special.ncfdtridfn,,ncfdtridfn,public,4,1,,0,scipy.special._ufuncs.ncfdtridfn,scipy/special/functions.json#L556
+scipy.special.ncfdtrinc,,ncfdtrinc,public,4,1,,0,scipy.special._ufuncs.ncfdtrinc,scipy/special/functions.json#L560
+scipy.special.nctdtr,,nctdtr,public,3,1,,0,scipy.special._ufuncs.nctdtr,scipy/special/functions.json#L564
+scipy.special.nctdtridf,,nctdtridf,public,3,1,,0,scipy.special._ufuncs.nctdtridf,scipy/special/functions.json#L569
+scipy.special.nctdtrinc,,nctdtrinc,public,3,1,,0,scipy.special._ufuncs.nctdtrinc,scipy/special/functions.json#L574
+scipy.special.nctdtrit,,nctdtrit,public,3,1,,0,scipy.special._ufuncs.nctdtrit,scipy/special/functions.json#L579
+scipy.special.ndtr,,ndtr,public,1,1,,None,scipy.special._special_ufuncs.ndtr scipy.special._ufuncs.ndtr,scipy/special/_special_ufuncs.cpp#L443
+scipy.special.ndtri,,ndtri,public,1,1,,0,scipy.special._ufuncs.ndtri,scipy/special/functions.json#L585
+scipy.special.ndtri_exp,,ndtri_exp,public,1,1,,0,scipy.special._ufuncs.ndtri_exp,scipy/special/functions.json#L756
+scipy.special.nrdtrimn,,nrdtrimn,public,3,1,,0,scipy.special._ufuncs.nrdtrimn,scipy/special/functions.json#L590
+scipy.special.nrdtrisd,,nrdtrisd,public,3,1,,0,scipy.special._ufuncs.nrdtrisd,scipy/special/functions.json#L595
+scipy.special.obl_ang1,,obl_ang1,public,4,2,,None,scipy.special._special_ufuncs.obl_ang1 scipy.special._ufuncs.obl_ang1,scipy/special/_special_ufuncs.cpp#L900
+scipy.special.obl_ang1_cv,,obl_ang1_cv,public,5,2,,None,scipy.special._special_ufuncs.obl_ang1_cv scipy.special._ufuncs.obl_ang1_cv,scipy/special/_special_ufuncs.cpp#L905
+scipy.special.obl_cv,,obl_cv,public,3,1,,None,scipy.special._special_ufuncs.obl_cv scipy.special._ufuncs.obl_cv,scipy/special/_special_ufuncs.cpp#L910
+scipy.special.obl_rad1,,obl_rad1,public,4,2,,None,scipy.special._special_ufuncs.obl_rad1 scipy.special._ufuncs.obl_rad1,scipy/special/_special_ufuncs.cpp#L915
+scipy.special.obl_rad1_cv,,obl_rad1_cv,public,5,2,,None,scipy.special._special_ufuncs.obl_rad1_cv scipy.special._ufuncs.obl_rad1_cv,scipy/special/_special_ufuncs.cpp#L920
+scipy.special.obl_rad2,,obl_rad2,public,4,2,,None,scipy.special._special_ufuncs.obl_rad2 scipy.special._ufuncs.obl_rad2,scipy/special/_special_ufuncs.cpp#L925
+scipy.special.obl_rad2_cv,,obl_rad2_cv,public,5,2,,None,scipy.special._special_ufuncs.obl_rad2_cv scipy.special._ufuncs.obl_rad2_cv,scipy/special/_special_ufuncs.cpp#L930
+scipy.special.owens_t,,owens_t,public,2,1,,0,scipy.special._ufuncs.owens_t,scipy/special/functions.json#L600
+scipy.special.pbdv,,pbdv,public,2,2,,None,scipy.special._special_ufuncs.pbdv scipy.special._ufuncs.pbdv,scipy/special/_special_ufuncs.cpp#L934
+scipy.special.pbvv,,pbvv,public,2,2,,None,scipy.special._special_ufuncs.pbvv scipy.special._ufuncs.pbvv,scipy/special/_special_ufuncs.cpp#L938
+scipy.special.pbwa,,pbwa,public,2,2,,None,scipy.special._special_ufuncs.pbwa scipy.special._ufuncs.pbwa,scipy/special/_special_ufuncs.cpp#L942
+scipy.special.pdtr,,pdtr,public,2,1,,0,scipy.special._ufuncs.pdtr,scipy/special/functions.json#L605
+scipy.special.pdtrc,,pdtrc,public,2,1,,0,scipy.special._ufuncs.pdtrc,scipy/special/functions.json#L610
+scipy.special.pdtri,,pdtri,public,2,1,,0,scipy.special._ufuncs.pdtri,scipy/special/functions.json#L615
+scipy.special.pdtrik,,pdtrik,public,2,1,,0,scipy.special._ufuncs.pdtrik,scipy/special/functions.json#L623
+scipy.special.poch,,poch,public,2,1,,0,scipy.special._ufuncs.poch,scipy/special/functions.json#L629
+scipy.special.powm1,,powm1,public,2,1,,0,scipy.special._ufuncs.powm1,scipy/special/functions.json#L634
+scipy.special.pro_ang1,,pro_ang1,public,4,2,,None,scipy.special._special_ufuncs.pro_ang1 scipy.special._ufuncs.pro_ang1,scipy/special/_special_ufuncs.cpp#L947
+scipy.special.pro_ang1_cv,,pro_ang1_cv,public,5,2,,None,scipy.special._special_ufuncs.pro_ang1_cv scipy.special._ufuncs.pro_ang1_cv,scipy/special/_special_ufuncs.cpp#L952
+scipy.special.pro_cv,,pro_cv,public,3,1,,None,scipy.special._special_ufuncs.pro_cv scipy.special._ufuncs.pro_cv,scipy/special/_special_ufuncs.cpp#L957
+scipy.special.pro_rad1,,pro_rad1,public,4,2,,None,scipy.special._special_ufuncs.pro_rad1 scipy.special._ufuncs.pro_rad1,scipy/special/_special_ufuncs.cpp#L962
+scipy.special.pro_rad1_cv,,pro_rad1_cv,public,5,2,,None,scipy.special._special_ufuncs.pro_rad1_cv scipy.special._ufuncs.pro_rad1_cv,scipy/special/_special_ufuncs.cpp#L967
+scipy.special.pro_rad2,,pro_rad2,public,4,2,,None,scipy.special._special_ufuncs.pro_rad2 scipy.special._ufuncs.pro_rad2,scipy/special/_special_ufuncs.cpp#L972
+scipy.special.pro_rad2_cv,,pro_rad2_cv,public,5,2,,None,scipy.special._special_ufuncs.pro_rad2_cv scipy.special._ufuncs.pro_rad2_cv,scipy/special/_special_ufuncs.cpp#L977
+scipy.special.pseudo_huber,,pseudo_huber,public,2,1,,0,scipy.special._ufuncs.pseudo_huber,scipy/special/functions.json#L640
+scipy.special.psi,,psi,public,1,1,,None,scipy.special._special_ufuncs.psi scipy.special._ufuncs.psi,scipy/special/_special_ufuncs.cpp#L983
+scipy.special.radian,,radian,public,3,1,,None,scipy.special._special_ufuncs.radian scipy.special._ufuncs.radian,scipy/special/_special_ufuncs.cpp#L988
+scipy.special.rel_entr,,rel_entr,public,2,1,,0,scipy.special._ufuncs.rel_entr,scipy/special/functions.json#L645
+scipy.special.rgamma,,rgamma,public,1,1,,None,scipy.special._special_ufuncs.rgamma scipy.special._ufuncs.rgamma,scipy/special/_special_ufuncs.cpp#L994
+scipy.special.round,,round,public,1,1,,0,scipy.special._ufuncs.round,scipy/special/functions.json#L650
+scipy.special.shichi,,shichi,public,1,2,,0,scipy.special._ufuncs.shichi,scipy/special/functions.json#L655
+scipy.special.sici,,sici,public,1,2,,0,scipy.special._ufuncs.sici,scipy/special/functions.json#L661
+scipy.special.sindg,,sindg,public,1,1,,None,scipy.special._special_ufuncs.sindg scipy.special._ufuncs.sindg,scipy/special/_special_ufuncs.cpp#L1004
+scipy.special.smirnov,,smirnov,public,2,1,,0,scipy.special._ufuncs.smirnov,scipy/special/functions.json#L667
+scipy.special.smirnovi,,smirnovi,public,2,1,,0,scipy.special._ufuncs.smirnovi,scipy/special/functions.json#L691
+scipy.special.spence,,spence,public,1,1,,0,scipy.special._ufuncs.spence,scipy/special/functions.json#L707
+scipy.special.sph_harm_y,diff_n=0,sph_harm_y,public,4,1,"(),(),(),()->(1,1)",None,scipy.special._special_ufuncs.sph_harm_y,scipy/special/_special_ufuncs.cpp#L1088
+scipy.special.sph_harm_y,diff_n=1,sph_harm_y,public,4,1,"(),(),(),()->(2,2)",None,scipy.special._special_ufuncs.sph_harm_y,scipy/special/_special_ufuncs.cpp#L1088
+scipy.special.sph_harm_y,diff_n=2,sph_harm_y,public,4,1,"(),(),(),()->(3,3)",None,scipy.special._special_ufuncs.sph_harm_y,scipy/special/_special_ufuncs.cpp#L1088
+scipy.special.sph_harm_y_all,diff_n=0,sph_harm_y_all,public,2,1,"(),()->(np1,mpmp1,1,1)",None,scipy.special._gufuncs.sph_harm_y_all,scipy/special/_gufuncs.cpp#L296
+scipy.special.sph_harm_y_all,diff_n=1,sph_harm_y_all,public,2,1,"(),()->(np1,mpmp1,2,2)",None,scipy.special._gufuncs.sph_harm_y_all,scipy/special/_gufuncs.cpp#L296
+scipy.special.sph_harm_y_all,diff_n=2,sph_harm_y_all,public,2,1,"(),()->(np1,mpmp1,3,3)",None,scipy.special._gufuncs.sph_harm_y_all,scipy/special/_gufuncs.cpp#L296
+scipy.special.sph_legendre_p,diff_n=0,sph_legendre_p,public,3,1,"(),(),()->(1)",None,scipy.special._special_ufuncs.sph_legendre_p,scipy/special/_special_ufuncs.cpp#L1069
+scipy.special.sph_legendre_p,diff_n=1,sph_legendre_p,public,3,1,"(),(),()->(2)",None,scipy.special._special_ufuncs.sph_legendre_p,scipy/special/_special_ufuncs.cpp#L1069
+scipy.special.sph_legendre_p,diff_n=2,sph_legendre_p,public,3,1,"(),(),()->(3)",None,scipy.special._special_ufuncs.sph_legendre_p,scipy/special/_special_ufuncs.cpp#L1069
+scipy.special.sph_legendre_p_all,diff_n=0,sph_legendre_p_all,public,1,1,"()->(np1,mpmp1,1)",None,scipy.special._gufuncs.sph_legendre_p_all,scipy/special/_gufuncs.cpp#L268
+scipy.special.sph_legendre_p_all,diff_n=1,sph_legendre_p_all,public,1,1,"()->(np1,mpmp1,2)",None,scipy.special._gufuncs.sph_legendre_p_all,scipy/special/_gufuncs.cpp#L268
+scipy.special.sph_legendre_p_all,diff_n=2,sph_legendre_p_all,public,1,1,"()->(np1,mpmp1,3)",None,scipy.special._gufuncs.sph_legendre_p_all,scipy/special/_gufuncs.cpp#L268
+scipy.special.stdtr,,stdtr,public,2,1,,0,scipy.special._ufuncs.stdtr,scipy/special/functions.json#L715
+scipy.special.stdtridf,,stdtridf,public,2,1,,0,scipy.special._ufuncs.stdtridf,scipy/special/functions.json#L721
+scipy.special.stdtrit,,stdtrit,public,2,1,,0,scipy.special._ufuncs.stdtrit,scipy/special/functions.json#L726
+scipy.special.struve,,struve,public,2,1,,None,scipy.special._special_ufuncs.struve scipy.special._ufuncs.struve,scipy/special/_special_ufuncs.cpp#L1093
+scipy.special.tandg,,tandg,public,1,1,,None,scipy.special._special_ufuncs.tandg scipy.special._ufuncs.tandg,scipy/special/_special_ufuncs.cpp#L1097
+scipy.special.tklmbda,,tklmbda,public,2,1,,0,scipy.special._ufuncs.tklmbda,scipy/special/functions.json#L737
+scipy.special.voigt_profile,,voigt_profile,public,3,1,,None,scipy.special._special_ufuncs.voigt_profile scipy.special._ufuncs.voigt_profile,scipy/special/_special_ufuncs.cpp#L427
+scipy.special.wofz,,wofz,public,1,1,,None,scipy.special._special_ufuncs.wofz scipy.special._ufuncs.wofz,scipy/special/_special_ufuncs.cpp#L431
+scipy.special.wright_bessel,,wright_bessel,public,3,1,,None,scipy.special._special_ufuncs.wright_bessel scipy.special._ufuncs.wright_bessel,scipy/special/_special_ufuncs.cpp#L1102
+scipy.special.wrightomega,,wrightomega,public,1,1,,0,scipy.special._ufuncs.wrightomega,scipy/special/functions.json#L742
+scipy.special.xlog1py,,xlog1py,public,2,1,,None,scipy.special._special_ufuncs.xlog1py scipy.special._ufuncs.xlog1py,scipy/special/_special_ufuncs.cpp#L702
+scipy.special.xlogy,,xlogy,public,2,1,,None,scipy.special._special_ufuncs.xlogy scipy.special._ufuncs.xlogy,scipy/special/_special_ufuncs.cpp#L696
+scipy.special.y0,,y0,public,1,1,,None,scipy.special._special_ufuncs.y0 scipy.special._ufuncs.y0,scipy/special/_special_ufuncs.cpp#L1107
+scipy.special.y1,,y1,public,1,1,,None,scipy.special._special_ufuncs.y1 scipy.special._ufuncs.y1,scipy/special/_special_ufuncs.cpp#L1112
+scipy.special.yn,,yn,public,2,1,,0,scipy.special._ufuncs.yn,scipy/special/functions.json#L748
+scipy.special.yv,,yv,public,2,1,,None,scipy.special._special_ufuncs.yv scipy.special._ufuncs.yv,scipy/special/_special_ufuncs.cpp#L1118
+scipy.special.yve,,yve,public,2,1,,None,scipy.special._special_ufuncs.yve scipy.special._ufuncs.yve,scipy/special/_special_ufuncs.cpp#L1124
+scipy.special.zetac,,zetac,public,1,1,,None,scipy.special._special_ufuncs.zetac scipy.special._ufuncs.zetac,scipy/special/_special_ufuncs.cpp#L1128

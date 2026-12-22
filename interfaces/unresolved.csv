@@ -1,0 +1,3 @@
+symbol,declaration,source,reference
+scipy.spatial.Delaunay.vertices,type stub,scipy/spatial/_qhull.pyi#L96,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.spatial.Delaunay.html#scipy.spatial.Delaunay
+scipy.stats.sampling.FastGeneratorInversion.cdf,manual,scipy/stats/_sampling.py#L423,https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.sampling.FastGeneratorInversion.html#scipy.stats.sampling.FastGeneratorInversion
